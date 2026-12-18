@@ -1,0 +1,23 @@
+{
+ "columns": [
+  "departement",
+  "ville",
+  "titre",
+  "periodicite",
+  "prix_abonnement1",
+  "prix_abonnement2",
+  "prix_numero",
+  "orientation_pol",
+  "specialite",
+  "redacteur",
+  "directeur",
+  "gerant",
+  "imprimeur",
+  "agence_pub",
+  "prix_ann",
+  "prix_recl",
+  "tirage",
+  "fondation",
+  "description"
+ ]
+}

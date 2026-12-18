@@ -1,0 +1,14 @@
+Commentaire majeurs:
+_Certaines pages ne sont pas lus par les LLM alors qu'elles contiennent des observations
+_Lorsque les années sont écrits en nombre d'années ("3e année") et non sous forme de de date ("1899") alors elles ne sont pas comptabilisées
+
+Commentaires mineurs:
+_Les 1 sont parfois lus comme des 4
+_Seules erreurs dans les titres liées aux articles placés devant le nom au lieu d'être à la fin en paranthèses (ex: LE PROGRES (LE))
+_Noms du personnel: quelques mélanges entre directeur, gérant, rédacteur et imprimeur
+_Imprimeur: Imprimeur mal reconnu si inclus avec autre poste (ex: imp.-ger ou imp.-dir)
+_Annonces/réclames: les prix ne sont pas toujours harmonisés (parfois exprimés en franc (0.25), parfois en centimes (25))
+_La date de fondation est parfois décalée au tirage (avant) ou en description (après)
+_Parfois spécialité et description sont confondues
+
+_Très peu d'erreurs/typos dans la ville, nom des titres, la périodicité, les prix d'abonnement et de numéro, l'orientation politique les noms du personnel

@@ -1,0 +1,747 @@
+{
+ "sample_seed": 42,
+ "position": 12,
+ "pages": {
+  "1884_Loiret_3_True": {
+   "opened_at": "2026-11-25T09:12:44.562Z",
+   "status": "validated",
+   "edited": false,
+   "n_rows": 10,
+   "comment": "Journal du Loiret, je ne comprends pas l'orientation politique. toutes les orientations politiques ont disparus, à part la première (républicain)",
+   "updated": "2026-11-25T17:06:37.848Z"
+  },
+  "1885_Eure_1_False": {
+   "opened_at": "2026-11-25T15:41:50.021Z",
+   "status": "validated",
+   "edited": false,
+   "n_rows": 4,
+   "comment": "Pour le \"l'\" disparait dans courrier de eure .",
+   "updated": "2026-11-25T17:10:51.942Z"
+  },
+  "1880_Charente_1_True": {
+   "opened_at": "2026-11-25T15:45:04.820Z",
+   "status": "validated",
+   "edited": false,
+   "n_rows": 11,
+   "comment": "Pour le tirage, il faut faire quelque chose pour les valeurs comme \"1500-2000\"",
+   "updated": "2026-11-25T17:13:15.449Z"
+  },
+  "1881_Charente-Inférieure_4_True": {
+   "opened_at": "2026-11-25T15:48:02.092Z",
+   "status": "validated",
+   "edited": false,
+   "n_rows": 7,
+   "comment": "Comment la premiere observation peut etre centriste ? Parce que progrès = centriste ? Pourquoi le deuxieme n'est pas républicain ? Pourquoi l'union union conservatrice (5eme) est legistisme ?",
+   "updated": "2026-11-25T17:22:32.418Z"
+  },
+  "1886_Calvados_8_True": {
+   "opened_at": "2026-11-25T15:57:34.261Z",
+   "status": "validated",
+   "edited": false,
+   "n_rows": 9,
+   "comment": "",
+   "updated": "2026-11-25T17:22:37.000Z"
+  },
+  "1897_Gironde_2_False": {
+   "opened_at": "2026-11-25T15:59:30.455Z",
+   "status": "validated",
+   "edited": false,
+   "n_rows": 14,
+   "comment": "pourquoi la derniere observation est nationaliste ? \"antisem\"?",
+   "updated": "2026-11-25T17:24:36.095Z"
+  },
+  "1893_Vienne (Haute-)_1_False": {
+   "opened_at": "2026-11-25T16:11:49.736Z",
+   "status": "validated",
+   "edited": false,
+   "n_rows": 12,
+   "comment": "2eme observation (pareil pour le sport du centre) ? centriste à cause du titre ? pourquoi le saint hubert est conservateur ?",
+   "updated": "2026-11-25T17:29:00.592Z"
+  },
+  "1900_Maine-et-Loire_1_False": {
+   "opened_at": "2026-11-25T16:27:39.389Z",
+   "status": "validated",
+   "edited": false,
+   "n_rows": 5,
+   "comment": "problème 4eme obs",
+   "updated": "2026-11-25T17:31:16.264Z"
+  },
+  "1895_Nord_8_False": {
+   "opened_at": "2026-11-25T16:29:20.741Z",
+   "status": "validated",
+   "edited": false,
+   "n_rows": 10,
+   "comment": "probleme periode à la derniere obs",
+   "updated": "2026-11-25T17:32:44.210Z"
+  },
+  "1911_Vendée_2_True": {
+   "opened_at": "2026-11-25T16:29:56.946Z",
+   "status": "validated",
+   "edited": false,
+   "n_rows": 11,
+   "comment": "manque l'orientation du journal des sables",
+   "updated": "2026-11-25T17:34:23.046Z"
+  },
+  "1909_Ain_1_False": {
+   "opened_at": "2026-11-25T16:29:57.220Z",
+   "status": "validated",
+   "edited": true,
+   "n_rows": 11,
+   "comment": "",
+   "updated": "2026-11-25T18:59:29.033Z"
+  },
+  "1914_Orne_2_False": {
+   "opened_at": "2026-11-25T16:29:57.352Z",
+   "status": "validated",
+   "edited": false,
+   "n_rows": 14,
+   "comment": "",
+   "updated": "2026-11-25T16:29:57.934Z"
+  },
+  "1881_Bouches-du-Rhône_6_False": {
+   "opened_at": "2026-11-25T16:29:57.965Z"
+  }
+ },
+ "log": [
+  {
+   "time": "2026-11-25T09:12:44.562Z",
+   "page": "1884_Loiret_3_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T09:12:54.785Z",
+   "page": "1884_Loiret_3_True",
+   "action": "raw_output"
+  },
+  {
+   "time": "2026-11-25T09:13:01.550Z",
+   "page": "1884_Loiret_3_True",
+   "action": "raw_output"
+  },
+  {
+   "time": "2026-11-25T15:21:39.239Z",
+   "page": "1884_Loiret_3_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T15:22:00.129Z",
+   "page": "1884_Loiret_3_True",
+   "action": "raw_output"
+  },
+  {
+   "time": "2026-11-25T15:22:01.596Z",
+   "page": "1884_Loiret_3_True",
+   "action": "raw_output"
+  },
+  {
+   "time": "2026-11-25T15:22:09.309Z",
+   "page": "1884_Loiret_3_True",
+   "action": "raw_output"
+  },
+  {
+   "time": "2026-11-25T15:34:44.247Z",
+   "page": "1884_Loiret_3_True",
+   "action": "raw_output"
+  },
+  {
+   "time": "2026-11-25T15:39:34.964Z",
+   "page": "1884_Loiret_3_True",
+   "action": "raw_output"
+  },
+  {
+   "time": "2026-11-25T15:41:50.000Z",
+   "page": "1884_Loiret_3_True",
+   "action": "validate"
+  },
+  {
+   "time": "2026-11-25T15:41:50.021Z",
+   "page": "1885_Eure_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T15:42:12.601Z",
+   "page": "1885_Eure_1_False",
+   "action": "raw_output"
+  },
+  {
+   "time": "2026-11-25T15:45:04.800Z",
+   "page": "1885_Eure_1_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-11-25T15:45:04.820Z",
+   "page": "1880_Charente_1_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T15:48:02.069Z",
+   "page": "1880_Charente_1_True",
+   "action": "validate"
+  },
+  {
+   "time": "2026-11-25T15:48:02.092Z",
+   "page": "1881_Charente-Inférieure_4_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T15:54:18.502Z",
+   "page": "1881_Charente-Inférieure_4_True",
+   "action": "raw_output"
+  },
+  {
+   "time": "2026-11-25T15:57:28.854Z",
+   "page": "1881_Charente-Inférieure_4_True",
+   "action": "raw_output"
+  },
+  {
+   "time": "2026-11-25T15:57:34.240Z",
+   "page": "1881_Charente-Inférieure_4_True",
+   "action": "validate"
+  },
+  {
+   "time": "2026-11-25T15:57:34.261Z",
+   "page": "1886_Calvados_8_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T15:59:30.437Z",
+   "page": "1886_Calvados_8_True",
+   "action": "validate"
+  },
+  {
+   "time": "2026-11-25T15:59:30.455Z",
+   "page": "1897_Gironde_2_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T16:11:49.701Z",
+   "page": "1897_Gironde_2_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-11-25T16:11:49.736Z",
+   "page": "1893_Vienne (Haute-)_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T16:27:39.372Z",
+   "page": "1893_Vienne (Haute-)_1_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-11-25T16:27:39.390Z",
+   "page": "1900_Maine-et-Loire_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T16:29:20.719Z",
+   "page": "1900_Maine-et-Loire_1_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-11-25T16:29:20.741Z",
+   "page": "1895_Nord_8_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T16:29:30.943Z",
+   "page": "1900_Maine-et-Loire_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T16:29:31.107Z",
+   "page": "1893_Vienne (Haute-)_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T16:29:31.271Z",
+   "page": "1897_Gironde_2_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T16:29:31.491Z",
+   "page": "1886_Calvados_8_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T16:29:31.663Z",
+   "page": "1881_Charente-Inférieure_4_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T16:29:31.843Z",
+   "page": "1880_Charente_1_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T16:29:32.359Z",
+   "page": "1885_Eure_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T16:29:33.437Z",
+   "page": "1884_Loiret_3_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T16:29:37.446Z",
+   "page": "1884_Loiret_3_True",
+   "action": "validate"
+  },
+  {
+   "time": "2026-11-25T16:29:37.467Z",
+   "page": "1885_Eure_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T16:29:44.205Z",
+   "page": "1884_Loiret_3_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T16:29:47.081Z",
+   "page": "1884_Loiret_3_True",
+   "action": "validate"
+  },
+  {
+   "time": "2026-11-25T16:29:47.106Z",
+   "page": "1885_Eure_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T16:29:48.270Z",
+   "page": "1885_Eure_1_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-11-25T16:29:48.289Z",
+   "page": "1880_Charente_1_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T16:29:50.113Z",
+   "page": "1880_Charente_1_True",
+   "action": "validate"
+  },
+  {
+   "time": "2026-11-25T16:29:50.135Z",
+   "page": "1881_Charente-Inférieure_4_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T16:29:52.547Z",
+   "page": "1881_Charente-Inférieure_4_True",
+   "action": "validate"
+  },
+  {
+   "time": "2026-11-25T16:29:52.569Z",
+   "page": "1886_Calvados_8_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T16:29:53.618Z",
+   "page": "1886_Calvados_8_True",
+   "action": "validate"
+  },
+  {
+   "time": "2026-11-25T16:29:53.640Z",
+   "page": "1897_Gironde_2_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T16:29:56.309Z",
+   "page": "1897_Gironde_2_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-11-25T16:29:56.330Z",
+   "page": "1893_Vienne (Haute-)_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T16:29:56.596Z",
+   "page": "1893_Vienne (Haute-)_1_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-11-25T16:29:56.617Z",
+   "page": "1900_Maine-et-Loire_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T16:29:56.768Z",
+   "page": "1900_Maine-et-Loire_1_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-11-25T16:29:56.789Z",
+   "page": "1895_Nord_8_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T16:29:56.926Z",
+   "page": "1895_Nord_8_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-11-25T16:29:56.946Z",
+   "page": "1911_Vendée_2_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T16:29:57.081Z",
+   "page": "1911_Vendée_2_True",
+   "action": "validate"
+  },
+  {
+   "time": "2026-11-25T16:29:57.220Z",
+   "page": "1909_Ain_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T16:29:57.237Z",
+   "page": "1909_Ain_1_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-11-25T16:29:57.352Z",
+   "page": "1914_Orne_2_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T16:29:57.934Z",
+   "page": "1914_Orne_2_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-11-25T16:29:57.965Z",
+   "page": "1881_Bouches-du-Rhône_6_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T16:29:59.125Z",
+   "page": "1914_Orne_2_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T16:29:59.273Z",
+   "page": "1909_Ain_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T16:29:59.429Z",
+   "page": "1911_Vendée_2_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T16:29:59.939Z",
+   "page": "1895_Nord_8_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T16:30:00.931Z",
+   "page": "1895_Nord_8_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-11-25T16:30:00.952Z",
+   "page": "1911_Vendée_2_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T16:30:01.061Z",
+   "page": "1911_Vendée_2_True",
+   "action": "validate"
+  },
+  {
+   "time": "2026-11-25T16:30:01.084Z",
+   "page": "1909_Ain_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T16:30:01.272Z",
+   "page": "1909_Ain_1_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-11-25T16:30:01.296Z",
+   "page": "1914_Orne_2_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T16:30:02.483Z",
+   "page": "1909_Ain_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T16:30:04.669Z",
+   "page": "1911_Vendée_2_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T16:30:04.973Z",
+   "page": "1895_Nord_8_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T16:30:05.715Z",
+   "page": "1900_Maine-et-Loire_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T16:30:07.915Z",
+   "page": "1900_Maine-et-Loire_1_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-11-25T16:30:07.934Z",
+   "page": "1895_Nord_8_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T16:30:54.745Z",
+   "page": "1895_Nord_8_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-11-25T16:30:54.770Z",
+   "page": "1911_Vendée_2_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T16:34:50.562Z",
+   "page": "1911_Vendée_2_True",
+   "action": "validate"
+  },
+  {
+   "time": "2026-11-25T16:34:50.598Z",
+   "page": "1909_Ain_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T16:36:04.446Z",
+   "page": "1911_Vendée_2_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T16:36:04.587Z",
+   "page": "1895_Nord_8_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T16:36:04.746Z",
+   "page": "1900_Maine-et-Loire_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T16:36:04.896Z",
+   "page": "1893_Vienne (Haute-)_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T16:36:05.047Z",
+   "page": "1897_Gironde_2_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T16:36:05.188Z",
+   "page": "1886_Calvados_8_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T16:36:05.344Z",
+   "page": "1881_Charente-Inférieure_4_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T16:36:05.494Z",
+   "page": "1880_Charente_1_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T16:36:05.690Z",
+   "page": "1885_Eure_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T16:36:06.032Z",
+   "page": "1884_Loiret_3_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T16:51:50.441Z",
+   "page": "1884_Loiret_3_True",
+   "action": "raw_output"
+  },
+  {
+   "time": "2026-11-25T17:03:14.957Z",
+   "page": "1884_Loiret_3_True",
+   "action": "raw_output"
+  },
+  {
+   "time": "2026-11-25T17:06:37.848Z",
+   "page": "1884_Loiret_3_True",
+   "action": "validate"
+  },
+  {
+   "time": "2026-11-25T17:06:37.875Z",
+   "page": "1885_Eure_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T17:08:15.001Z",
+   "page": "1885_Eure_1_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-11-25T17:08:15.025Z",
+   "page": "1880_Charente_1_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T17:08:17.282Z",
+   "page": "1885_Eure_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T17:08:29.818Z",
+   "page": "1885_Eure_1_False",
+   "action": "raw_output"
+  },
+  {
+   "time": "2026-11-25T17:10:51.942Z",
+   "page": "1885_Eure_1_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-11-25T17:10:51.967Z",
+   "page": "1880_Charente_1_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T17:13:15.449Z",
+   "page": "1880_Charente_1_True",
+   "action": "validate"
+  },
+  {
+   "time": "2026-11-25T17:13:15.470Z",
+   "page": "1881_Charente-Inférieure_4_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T17:16:44.524Z",
+   "page": "1881_Charente-Inférieure_4_True",
+   "action": "raw_output"
+  },
+  {
+   "time": "2026-11-25T17:22:32.418Z",
+   "page": "1881_Charente-Inférieure_4_True",
+   "action": "validate"
+  },
+  {
+   "time": "2026-11-25T17:22:32.440Z",
+   "page": "1886_Calvados_8_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T17:22:37.000Z",
+   "page": "1886_Calvados_8_True",
+   "action": "validate"
+  },
+  {
+   "time": "2026-11-25T17:22:37.019Z",
+   "page": "1897_Gironde_2_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T17:23:38.194Z",
+   "page": "1897_Gironde_2_False",
+   "action": "raw_output"
+  },
+  {
+   "time": "2026-11-25T17:24:36.095Z",
+   "page": "1897_Gironde_2_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-11-25T17:24:36.118Z",
+   "page": "1893_Vienne (Haute-)_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T17:29:00.592Z",
+   "page": "1893_Vienne (Haute-)_1_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-11-25T17:29:00.615Z",
+   "page": "1900_Maine-et-Loire_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T17:29:42.025Z",
+   "page": "1900_Maine-et-Loire_1_False",
+   "action": "raw_output"
+  },
+  {
+   "time": "2026-11-25T17:31:16.264Z",
+   "page": "1900_Maine-et-Loire_1_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-11-25T17:31:16.283Z",
+   "page": "1895_Nord_8_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T17:32:44.210Z",
+   "page": "1895_Nord_8_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-11-25T17:32:44.233Z",
+   "page": "1911_Vendée_2_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T17:32:52.081Z",
+   "page": "1911_Vendée_2_True",
+   "action": "raw_output"
+  },
+  {
+   "time": "2026-11-25T17:34:23.046Z",
+   "page": "1911_Vendée_2_True",
+   "action": "validate"
+  },
+  {
+   "time": "2026-11-25T17:34:23.074Z",
+   "page": "1909_Ain_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T18:10:38.951Z",
+   "page": "1909_Ain_1_False",
+   "action": "raw_output"
+  },
+  {
+   "time": "2026-11-25T18:59:29.033Z",
+   "page": "1909_Ain_1_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-11-25T18:59:29.055Z",
+   "page": "1914_Orne_2_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-25T18:59:30.754Z",
+   "page": "1909_Ain_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-30T14:04:02.209Z",
+   "page": "1881_Bouches-du-Rhône_6_False",
+   "action": "open"
+  }
+ ]
+}

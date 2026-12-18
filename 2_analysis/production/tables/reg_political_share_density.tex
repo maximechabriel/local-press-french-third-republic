@@ -1,0 +1,30 @@
+\begin{table}
+\centering
+\begin{talltblr}[         %% tabularray outer open
+entry=none,label=none,
+note{}={+ p \num{< 0.1}, * p \num{< 0.05}, ** p \num{< 0.01}, *** p \num{< 0.001}},
+]                     %% tabularray outer close
+{                     %% tabularray inner open
+colspec={Q[]Q[]Q[]},
+column{2,3}={}{halign=c,},
+column{1}={}{halign=l,},
+hline{6}={1,2,3}{solid, black, 0.05em},
+}                     %% tabularray inner close
+\toprule
+& Share of political newspapers & Share of political newspapers  \\ \midrule %% TinyTableHeader
+Number of newspapers (log) &                  & \num{-5.950}*** \\
+&                  & (\num{1.198})   \\
+Population density (log)   & \num{-8.896}*** & \num{-4.138}**  \\
+& (\num{1.479})   & (\num{1.455})   \\
+Num.Obs.                   & \num{9097}      & \num{9097}      \\
+R2                         & \num{0.062}     & \num{0.107}     \\
+R2 Adj.                    & \num{0.059}     & \num{0.104}     \\
+R2 Within                  & \num{0.050}     & \num{0.096}     \\
+R2 Within Adj.             & \num{0.050}     & \num{0.096}     \\
+AIC                        & \num{83118.1}   & \num{82668.0}   \\
+BIC                        & \num{83345.8}   & \num{82902.8}   \\
+RMSE                       & \num{23.24}     & \num{22.67}     \\
+FE: year                   & X                & X                \\
+\bottomrule
+\end{talltblr}
+\end{table}

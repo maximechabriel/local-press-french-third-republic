@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Local Newspapers in Third Republic France: Online Appendix</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&amp;family=Lora:ital,wght@0,400;0,700;1,400&amp;display=swap"/>
+<style>
+/* Colours, fonts, tiles and cards of maximechabriel.github.io */
+:root { --navy: rgba(0, 49, 60, 1); --navy-light: rgba(0, 49, 60, 0.4); --tint: rgba(0, 49, 60, 0.045); --line: rgba(0, 0, 0, 0.1); --text: rgba(0, 0, 0, 0.8); --screen-zoom: 1; }
+@media screen and (min-width: 1800px) { :root { --screen-zoom: 1.1; } }
+@media screen and (min-width: 2000px) { :root { --screen-zoom: 1.2; } }
+@media screen and (min-width: 2200px) { :root { --screen-zoom: 1.3; } }
+@media screen and (min-width: 2500px) { :root { --screen-zoom: 1.4; } }
+html { zoom: var(--screen-zoom); scroll-behavior: smooth; scroll-padding-top: 16px; }
+* { box-sizing: border-box; }
+body { margin: 0; background: white; color: var(--text); font-family: "Lora", serif; font-size: 16px; line-height: 1.6; }
+h1, h2, h3 { font-family: "Lato", sans-serif; font-variant: small-caps; color: var(--navy); line-height: 1.25; text-wrap: balance; }
+a { color: inherit; text-decoration: none; border-bottom: 1px solid rgba(0, 0, 0, 0.4); }
+a:hover { color: var(--navy-light); }
+a:focus-visible, .table-scroll:focus-visible { outline: 2px solid var(--navy); outline-offset: 2px; }
+strong { color: var(--navy); }
+
+.page { max-width: 1140px; margin: 0 auto; padding: 12px 34px 60px; }
+h1 { margin: 0; padding: 14px 24px 24px; font-size: 34px; }
+
+.section-tile, .contents { background: var(--tint); border-radius: 6px; padding: 22px 24px 24px; }
+.section-tile h2, .contents h2 { margin: 0 0 0.8em; padding-bottom: 0.6em; border-bottom: 1px solid var(--line); font-size: 30px; }
+.contents { margin-bottom: 28px; }
+.contents ol { list-style: none; margin: 0; padding: 0; }
+.contents li + li { margin-top: 0.5em; }
+.contents a { border: 0; font-family: "Lato", sans-serif; font-weight: 700; line-height: 1.35; color: var(--navy); }
+.contents a:hover { color: var(--navy-light); }
+.sections { display: grid; grid-template-columns: minmax(0, 1fr); gap: 28px; min-width: 0; }
+
+.card { margin: 0; padding: 18px 20px 16px; background: white; border: 1px solid rgba(0, 0, 0, 0.08); border-radius: 4px; }
+.card + .card { margin-top: 20px; }
+.card figcaption { margin-bottom: 1em; line-height: 1.5; text-wrap: pretty; }
+.card .zoom { display: block; margin: 0 auto; border: 0; cursor: zoom-in; }
+.card .zoom.landscape { max-width: 940px; }
+.card .zoom.portrait { max-width: 760px; }
+.card img { display: block; width: 100%; height: auto; }
+.card .notes { margin: 1em 0 0; font-size: 0.84em; line-height: 1.6; }
+
+.table-scroll { overflow-x: auto; }
+table { margin: 0 auto; border-collapse: collapse; border-top: 2px solid var(--navy); border-bottom: 2px solid var(--navy); font-size: 0.86em; line-height: 1.35; font-variant-numeric: lining-nums tabular-nums; }
+th, td { padding: 3px 13px; text-align: center; white-space: nowrap; font-weight: 400; }
+th:first-child, td:first-child { padding-left: 4px; text-align: left; }
+thead th { font-family: "Lato", sans-serif; color: var(--navy); padding-top: 5px; padding-bottom: 5px; }
+thead th[scope="colgroup"], thead .ruled { font-weight: 700; }
+thead tr:last-child > * { border-bottom: 1px solid var(--navy); }
+thead .ruled { display: block; padding-bottom: 4px; border-bottom: 1px solid var(--navy-light); }
+tbody tr.rule > * { border-top: 1px solid var(--navy-light); padding-top: 6px; }
+tbody tr.gap > * { padding-top: 10px; }
+tbody tr:last-child > * { padding-bottom: 6px; }
+tbody tr:first-child > * { padding-top: 6px; }
+table.descriptive th, table.descriptive td { padding-left: 30px; text-align: right; }
+table.descriptive th:first-child { padding-left: 4px; text-align: left; }
+table.descriptive tbody tr:hover > * { background: var(--tint); }
+sup { font-size: 0.75em; line-height: 0; }
+td sup { display: inline-block; width: 0; overflow: visible; } /* the stars do not shift the figures */
+
+.veil { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; padding: 20px; background: rgba(255, 255, 255, 0.96); cursor: zoom-out; }
+.veil img { max-width: 100%; max-height: 100%; border: 1px solid var(--line); }
+
+@media screen and (max-width: 600px) {
+  .page { padding: 6px 12px 40px; }
+  h1 { padding: 10px 4px 18px; font-size: 26px; }
+  .section-tile, .contents { padding: 16px 12px; }
+  .section-tile h2 { font-size: 24px; }
+  .card { padding: 14px 12px; }
+  table.descriptive th, table.descriptive td { padding-left: 14px; padding-right: 4px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+@media print { .contents { display: none; } .section-tile { background: none; padding: 0; } .card { break-inside: avoid; } }
+</style>
+</head>
+<body>
+<main class="page">
+<header><h1>Local Newspapers in Third Republic France: Online Appendix</h1></header>
+<nav class="contents" aria-label="Contents">
+<h2>Contents</h2>
+<ol>
+<li><a href="#section-1">1. Dynamics of Newspapers</a></li>
+<li><a href="#section-2">2. Geographical Distribution</a></li>
+<li><a href="#section-3">3. Newspapers and Politics</a></li>
+<li><a href="#section-4">4. Additional Maps on Newspapers Categories</a></li>
+</ol>
+</nav>
+<div class="sections">
+<section class="section-tile" id="section-1">
+<h2>1. Dynamics of Newspapers</h2>
+<figure class="card" id="figure-1">
+<figcaption><strong>Figure&nbsp;1.</strong> Circulation Area Inferred from the Title, by Source (1871–1914)</figcaption>
+<a href="2_analysis/production/figures/geo_scope2_shares.png" class="zoom landscape" title="Click to enlarge"><img src="2_analysis/production/figures/geo_scope2_shares.png" width="3000" height="2250" loading="lazy" alt="Circulation Area Inferred from the Title, by Source (1871–1914)"/></a>
+<p class="notes"><em>Notes</em>: This figure shows, for each year, the distribution of the circulation area of newspapers among the newspaper-years with an identified area, in the <em>PLA</em> (top panel) and the <em>FND</em> (bottom panel). The geographical market is inferred from the title alone.</p>
+</figure>
+<figure class="card" id="figure-2">
+<figcaption><strong>Figure&nbsp;2.</strong> Circulation Area Inferred from the Title and Subtitle, PLA (1871–1914)</figcaption>
+<a href="2_analysis/production/figures/geo_scope_st_shares.png" class="zoom landscape" title="Click to enlarge"><img src="2_analysis/production/figures/geo_scope_st_shares.png" width="3000" height="2250" loading="lazy" alt="Circulation Area Inferred from the Title and Subtitle, PLA (1871–1914)"/></a>
+<p class="notes"><em>Notes</em>: This figure shows, for each year, the distribution of the circulation area of newspapers among the newspaper-years with an identified area in the <em>PLA</em>. The geographical market is inferred from the title and subtitle, using only explicit scope words (top panel) or the full set of rules (bottom panel).</p>
+</figure>
+<figure class="card" id="table-1">
+<figcaption><strong>Table&nbsp;1.</strong> Annual Newspaper Subscription Prices over the Period</figcaption>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Table 1">
+<table class="descriptive">
+<thead>
+<tr><td></td><th scope="col">Mean</th><th scope="col">Median</th><th scope="col">Std. Dev.</th><th scope="col">Max</th><th scope="col">N</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">1879</th><td>15.19</td><td>12.00</td><td>11.47</td><td>60</td><td>399</td></tr>
+<tr><th scope="row">1880</th><td>13.82</td><td>10.00</td><td>10.72</td><td>60</td><td>1,048</td></tr>
+<tr><th scope="row">1881</th><td>13.60</td><td>10.00</td><td>10.88</td><td>80</td><td>1,205</td></tr>
+<tr><th scope="row">1882</th><td>12.76</td><td>9.00</td><td>10.78</td><td>100</td><td>1,524</td></tr>
+<tr><th scope="row">1883</th><td>11.83</td><td>8.00</td><td>10.32</td><td>130</td><td>1,707</td></tr>
+<tr><th scope="row">1884</th><td>11.18</td><td>8.00</td><td>8.80</td><td>60</td><td>1,760</td></tr>
+<tr><th scope="row">1885</th><td>10.51</td><td>7.00</td><td>8.35</td><td>60</td><td>2,063</td></tr>
+<tr><th scope="row">1886</th><td>10.43</td><td>7.00</td><td>8.84</td><td>100</td><td>2,189</td></tr>
+<tr><th scope="row">1887</th><td>10.09</td><td>6.30</td><td>8.53</td><td>60</td><td>2,349</td></tr>
+<tr><th scope="row">1888</th><td>9.43</td><td>6.00</td><td>7.52</td><td>60</td><td>2,406</td></tr>
+<tr><th scope="row">1889</th><td>9.41</td><td>6.00</td><td>7.28</td><td>60</td><td>2,260</td></tr>
+<tr><th scope="row">1890</th><td>8.94</td><td>6.00</td><td>7.12</td><td>50</td><td>2,365</td></tr>
+<tr><th scope="row">1891</th><td>8.56</td><td>6.00</td><td>6.74</td><td>50</td><td>2,613</td></tr>
+<tr><th scope="row">1892</th><td>8.23</td><td>6.00</td><td>6.59</td><td>50</td><td>2,790</td></tr>
+<tr><th scope="row">1893</th><td>8.02</td><td>6.00</td><td>6.49</td><td>52</td><td>2,849</td></tr>
+<tr><th scope="row">1894</th><td>8.12</td><td>6.00</td><td>6.49</td><td>52</td><td>2,572</td></tr>
+<tr><th scope="row">1895</th><td>7.88</td><td>6.00</td><td>6.37</td><td>52</td><td>2,669</td></tr>
+<tr><th scope="row">1896</th><td>7.81</td><td>6.00</td><td>6.18</td><td>52</td><td>2,732</td></tr>
+<tr><th scope="row">1897</th><td>7.57</td><td>6.00</td><td>5.98</td><td>52</td><td>2,915</td></tr>
+<tr><th scope="row">1898</th><td>7.42</td><td>6.00</td><td>5.76</td><td>52</td><td>2,957</td></tr>
+<tr><th scope="row">1899</th><td>7.38</td><td>6.00</td><td>5.87</td><td>52</td><td>3,016</td></tr>
+<tr><th scope="row">1900</th><td>7.31</td><td>6.00</td><td>5.81</td><td>52</td><td>2,914</td></tr>
+<tr><th scope="row">1902</th><td>7.25</td><td>6.00</td><td>5.80</td><td>50</td><td>2,939</td></tr>
+<tr><th scope="row">1904</th><td>7.42</td><td>6.00</td><td>5.95</td><td>90</td><td>2,786</td></tr>
+<tr><th scope="row">1906</th><td>7.12</td><td>5.00</td><td>5.96</td><td>50</td><td>3,200</td></tr>
+<tr><th scope="row">1907</th><td>7.56</td><td>5.00</td><td>7.71</td><td>49</td><td>2,988</td></tr>
+<tr><th scope="row">1908</th><td>7.42</td><td>5.00</td><td>7.90</td><td>80</td><td>3,307</td></tr>
+<tr><th scope="row">1909</th><td>6.87</td><td>5.00</td><td>6.12</td><td>60</td><td>3,133</td></tr>
+<tr><th scope="row">1910</th><td>6.80</td><td>5.00</td><td>6.00</td><td>60</td><td>3,190</td></tr>
+<tr><th scope="row">1911</th><td>6.95</td><td>5.00</td><td>6.54</td><td>90</td><td>3,090</td></tr>
+<tr><th scope="row">1912</th><td>6.73</td><td>5.00</td><td>5.81</td><td>60</td><td>3,047</td></tr>
+<tr><th scope="row">1913</th><td>6.90</td><td>5.00</td><td>6.02</td><td>60</td><td>2,926</td></tr>
+<tr class="rule"><th scope="row">Total</th><td>8.33</td><td>6.00</td><td>7.31</td><td>130</td><td>79,908</td></tr>
+</tbody>
+</table>
+</div>
+<p class="notes"><em>Notes:</em> Prices are in francs (annual subscription within the department). Figures are derived using the <em>FND</em> database.</p>
+</figure>
+<figure class="card" id="table-2">
+<figcaption><strong>Table&nbsp;2.</strong> Newspaper Single-Issue Prices over the Period</figcaption>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Table 2">
+<table class="descriptive">
+<thead>
+<tr><td></td><th scope="col">Mean</th><th scope="col">Median</th><th scope="col">Std. Dev.</th><th scope="col">Max</th><th scope="col">N</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">1879</th><td>0.244</td><td>0.05</td><td>0.368</td><td>1.50</td><td>16</td></tr>
+<tr><th scope="row">1880</th><td>0.362</td><td>0.15</td><td>0.452</td><td>2.00</td><td>36</td></tr>
+<tr><th scope="row">1881</th><td>0.530</td><td>0.20</td><td>0.948</td><td>4.00</td><td>50</td></tr>
+<tr><th scope="row">1882</th><td>0.193</td><td>0.10</td><td>0.346</td><td>2.50</td><td>89</td></tr>
+<tr><th scope="row">1883</th><td>0.163</td><td>0.05</td><td>0.382</td><td>3.00</td><td>135</td></tr>
+<tr><th scope="row">1884</th><td>0.126</td><td>0.05</td><td>0.252</td><td>2.50</td><td>114</td></tr>
+<tr><th scope="row">1885</th><td>0.156</td><td>0.10</td><td>0.277</td><td>3.50</td><td>801</td></tr>
+<tr><th scope="row">1886</th><td>0.167</td><td>0.10</td><td>0.322</td><td>4.25</td><td>1,109</td></tr>
+<tr><th scope="row">1887</th><td>0.156</td><td>0.10</td><td>0.263</td><td>4.00</td><td>1,329</td></tr>
+<tr><th scope="row">1888</th><td>0.153</td><td>0.10</td><td>0.271</td><td>4.00</td><td>1,477</td></tr>
+<tr><th scope="row">1889</th><td>0.151</td><td>0.10</td><td>0.267</td><td>3.50</td><td>1,583</td></tr>
+<tr><th scope="row">1890</th><td>0.148</td><td>0.10</td><td>0.259</td><td>3.50</td><td>1,754</td></tr>
+<tr><th scope="row">1891</th><td>0.151</td><td>0.10</td><td>0.282</td><td>3.50</td><td>1,988</td></tr>
+<tr><th scope="row">1892</th><td>0.149</td><td>0.10</td><td>0.269</td><td>3.50</td><td>2,167</td></tr>
+<tr><th scope="row">1893</th><td>0.144</td><td>0.10</td><td>0.262</td><td>4.50</td><td>2,265</td></tr>
+<tr><th scope="row">1894</th><td>0.156</td><td>0.10</td><td>0.303</td><td>4.50</td><td>1,991</td></tr>
+<tr><th scope="row">1895</th><td>0.154</td><td>0.10</td><td>0.308</td><td>4.50</td><td>2,116</td></tr>
+<tr><th scope="row">1896</th><td>0.148</td><td>0.10</td><td>0.276</td><td>4.00</td><td>2,180</td></tr>
+<tr><th scope="row">1897</th><td>0.149</td><td>0.10</td><td>0.281</td><td>4.00</td><td>2,329</td></tr>
+<tr><th scope="row">1898</th><td>0.147</td><td>0.10</td><td>0.286</td><td>4.00</td><td>2,394</td></tr>
+<tr><th scope="row">1899</th><td>0.145</td><td>0.10</td><td>0.279</td><td>4.00</td><td>2,433</td></tr>
+<tr><th scope="row">1900</th><td>0.148</td><td>0.10</td><td>0.292</td><td>4.50</td><td>2,354</td></tr>
+<tr><th scope="row">1902</th><td>0.150</td><td>0.10</td><td>0.308</td><td>4.50</td><td>2,368</td></tr>
+<tr><th scope="row">1904</th><td>0.140</td><td>0.10</td><td>0.275</td><td>4.00</td><td>2,229</td></tr>
+<tr><th scope="row">1906</th><td>0.148</td><td>0.10</td><td>0.293</td><td>4.00</td><td>2,632</td></tr>
+<tr><th scope="row">1907</th><td>0.165</td><td>0.10</td><td>0.339</td><td>4.50</td><td>2,372</td></tr>
+<tr><th scope="row">1908</th><td>0.172</td><td>0.10</td><td>0.342</td><td>4.25</td><td>2,686</td></tr>
+<tr><th scope="row">1909</th><td>0.146</td><td>0.05</td><td>0.280</td><td>4.00</td><td>2,649</td></tr>
+<tr><th scope="row">1910</th><td>0.145</td><td>0.05</td><td>0.281</td><td>4.50</td><td>2,698</td></tr>
+<tr><th scope="row">1911</th><td>0.145</td><td>0.05</td><td>0.281</td><td>4.50</td><td>2,625</td></tr>
+<tr><th scope="row">1912</th><td>0.147</td><td>0.05</td><td>0.292</td><td>4.50</td><td>2,585</td></tr>
+<tr><th scope="row">1913</th><td>0.146</td><td>0.05</td><td>0.295</td><td>4.00</td><td>2,507</td></tr>
+<tr class="rule"><th scope="row">Total</th><td>0.151</td><td>0.10</td><td>0.292</td><td>4.50</td><td>56,061</td></tr>
+</tbody>
+</table>
+</div>
+<p class="notes"><em>Notes:</em> Prices are in francs (price of a single issue). Before 1885, fewer than 150 newspapers report a single-issue price each year. Figures are derived using the <em>FND</em> database.</p>
+</figure>
+</section>
+
+<section class="section-tile" id="section-2">
+<h2>2. Geographical Distribution</h2>
+<figure class="card" id="figure-3">
+<figcaption><strong>Figure&nbsp;3.</strong> Distribution of <em>Arrondissements</em> by Number of Newspapers (<em>FND</em>), 1880–1913</figcaption>
+<a href="2_analysis/production/figures/arrondissement_newspapers_count_fnd.png" class="zoom landscape" title="Click to enlarge"><img src="2_analysis/production/figures/arrondissement_newspapers_count_fnd.png" width="2700" height="1650" loading="lazy" alt="Distribution of Arrondissements by Number of Newspapers (FND), 1880–1913"/></a>
+<p class="notes"><em>Notes</em>: The figure reports the shares of the 259 <em>arrondissements</em> classified into seven categories according to the number of newspapers, for each of the eight time periods. Figures are computed using the <em>FND</em> database and 2014 INSEE administrative boundaries.</p>
+</figure>
+<figure class="card" id="figure-4">
+<figcaption><strong>Figure&nbsp;4.</strong> Distribution of <em>Arrondissements</em> by Number of Newspapers (geographical market - title), 1871–1914</figcaption>
+<a href="2_analysis/production/figures/arrondissement_newspapers_count_geo_scope1.png" class="zoom landscape" title="Click to enlarge"><img src="2_analysis/production/figures/arrondissement_newspapers_count_geo_scope1.png" width="2700" height="1650" loading="lazy" alt="Distribution of Arrondissements by Number of Newspapers (geographical market - title), 1871–1914"/></a>
+<p class="notes"><em>Notes</em>: The figure reports the shares of the 259 <em>arrondissements</em> classified into seven categories according to the number of newspapers, for each of the eight time periods. Figures are computed using the <em>PLA</em> database and 2014 INSEE administrative boundaries.</p>
+</figure>
+<figure class="card" id="figure-5">
+<figcaption><strong>Figure&nbsp;5.</strong> Distribution of <em>Arrondissements</em> by Number of Newspapers (geographical market - title and subtitle), 1871–1914</figcaption>
+<a href="2_analysis/production/figures/arrondissement_newspapers_count_geo_scope1_st.png" class="zoom landscape" title="Click to enlarge"><img src="2_analysis/production/figures/arrondissement_newspapers_count_geo_scope1_st.png" width="2700" height="1650" loading="lazy" alt="Distribution of Arrondissements by Number of Newspapers (geographical market - title and subtitle), 1871–1914"/></a>
+<p class="notes"><em>Notes</em>: The figure reports the shares of the 259 <em>arrondissements</em> classified into seven categories according to the number of newspapers, for each of the eight time periods. Figures are computed using the <em>PLA</em> database and 2014 INSEE administrative boundaries.</p>
+</figure>
+<figure class="card" id="table-3">
+<figcaption><strong>Table&nbsp;3.</strong> Correlation Coefficients between Newspaper Density (per 10,000 inhabitants) over the Period</figcaption>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Table 3">
+<table class="regression">
+<thead>
+<tr><td></td><th scope="col">1871</th><th scope="col">1885</th><th scope="col">1900</th><th scope="col">1914</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">1871</th><td>1</td><td></td><td></td><td></td></tr>
+<tr><th scope="row">1885</th><td>0.775<sup>***</sup></td><td>1</td><td></td><td></td></tr>
+<tr><th scope="row">1900</th><td>0.716<sup>***</sup></td><td>0.832<sup>***</sup></td><td>1</td><td></td></tr>
+<tr><th scope="row">1914</th><td>0.670<sup>***</sup></td><td>0.751<sup>***</sup></td><td>0.868<sup>***</sup></td><td>1</td></tr>
+</tbody>
+</table>
+</div>
+<p class="notes"><em>Notes:</em> This table shows the correlation coefficients between the measures of newspaper density (per 10,000 inhabitants) over the period, across the 259 <em>arrondissements</em>. Newspapers listed in several municipalities are split across them, so that each newspaper counts once. Figures are computed using the <em>PLA</em> database and 2014 INSEE administrative boundaries. <sup>*</sup>&nbsp;<em>p</em>&nbsp;&lt;&nbsp;0.10, <sup>**</sup>&nbsp;<em>p</em>&nbsp;&lt;&nbsp;0.05, <sup>***</sup>&nbsp;<em>p</em>&nbsp;&lt;&nbsp;0.01.</p>
+</figure>
+<figure class="card" id="table-4">
+<figcaption><strong>Table&nbsp;4.</strong> Number of Newspapers and Socio-demographic Characteristics, at the Arrondissement-Level</figcaption>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Table 4">
+<table class="regression">
+<thead>
+<tr><td></td><th scope="colgroup" colspan="6">Newspapers (count)</th></tr>
+<tr><td></td><th scope="colgroup" colspan="5"><span class="ruled">Pooled Cross-Section</span></th><th scope="col"><span class="ruled">Panel</span></th></tr>
+<tr><td></td><th scope="col">(1)</th><th scope="col">(2)</th><th scope="col">(3)</th><th scope="col">(4)</th><th scope="col">(5)</th><th scope="col">(6)</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">Population (log)</th><td>1.345<sup>***</sup></td><td>1.083<sup>***</sup></td><td>0.917<sup>***</sup></td><td>0.917<sup>***</sup></td><td>0.927<sup>***</sup></td><td>0.257<sup>*</sup></td></tr>
+<tr><td></td><td>(0.079)</td><td>(0.071)</td><td>(0.064)</td><td>(0.062)</td><td>(0.058)</td><td>(0.153)</td></tr>
+<tr class="gap"><th scope="row">Share of Literate</th><td></td><td>0.483<sup>***</sup></td><td>0.449<sup>***</sup></td><td>0.449<sup>***</sup></td><td>0.459<sup>***</sup></td><td>0.071</td></tr>
+<tr><td></td><td></td><td>(0.027)</td><td>(0.027)</td><td>(0.027)</td><td>(0.027)</td><td>(0.046)</td></tr>
+<tr class="gap"><th scope="row">Share of Foreigners</th><td></td><td>0.111<sup>**</sup></td><td>0.105<sup>**</sup></td><td>0.105<sup>**</sup></td><td>0.097<sup>**</sup></td><td>-0.013</td></tr>
+<tr><td></td><td></td><td>(0.050)</td><td>(0.043)</td><td>(0.043)</td><td>(0.043)</td><td>(0.023)</td></tr>
+<tr class="gap"><th scope="row">Share living in a Village</th><td></td><td></td><td>-0.217<sup>***</sup></td><td>-0.217<sup>***</sup></td><td>-0.148<sup>***</sup></td><td>-0.185<sup>*</sup></td></tr>
+<tr><td></td><td></td><td></td><td>(0.042)</td><td>(0.043)</td><td>(0.045)</td><td>(0.095)</td></tr>
+<tr class="gap"><th scope="row">Share living in a Town</th><td></td><td></td><td>-0.103<sup>***</sup></td><td>-0.103<sup>***</sup></td><td>-0.060<sup>*</sup></td><td>0.027</td></tr>
+<tr><td></td><td></td><td></td><td>(0.034)</td><td>(0.035)</td><td>(0.033)</td><td>(0.044)</td></tr>
+<tr class="gap"><th scope="row">Share living in a Suburb</th><td></td><td></td><td>-0.177<sup>***</sup></td><td>-0.177<sup>***</sup></td><td>-0.131<sup>**</sup></td><td>0.075</td></tr>
+<tr><td></td><td></td><td></td><td>(0.052)</td><td>(0.052)</td><td>(0.051)</td><td>(0.125)</td></tr>
+<tr class="gap"><th scope="row">Income per Capita</th><td></td><td></td><td></td><td>-0.001</td><td>0.068</td><td>0.098<sup>*</sup></td></tr>
+<tr><td></td><td></td><td></td><td></td><td>(0.032)</td><td>(0.044)</td><td>(0.058)</td></tr>
+<tr class="gap"><th scope="row">Distance to Paris (log)</th><td></td><td></td><td></td><td></td><td>0.199<sup>***</sup></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td>(0.072)</td><td></td></tr>
+<tr class="rule"><th scope="row">Mean outcome</th><td>10.542</td><td>10.542</td><td>10.542</td><td>10.542</td><td>10.542</td><td>10.542</td></tr>
+<tr class="rule"><th scope="row">Year FE</th><td></td><td></td><td></td><td></td><td></td><td>✓</td></tr>
+<tr><th scope="row">Arrondissement FE</th><td></td><td></td><td></td><td></td><td></td><td>✓</td></tr>
+<tr class="rule"><th scope="row">Observations</th><td>11,396</td><td>11,396</td><td>11,396</td><td>11,396</td><td>11,396</td><td>11,396</td></tr>
+<tr><th scope="row">Pseudo R2</th><td>0.455</td><td>0.585</td><td>0.602</td><td>0.602</td><td>0.606</td><td>0.731</td></tr>
+<tr><th scope="row">Within pseudo R2</th><td></td><td></td><td></td><td></td><td></td><td>0.003</td></tr>
+</tbody>
+</table>
+</div>
+<p class="notes"><em>Notes:</em> Pseudo Maximum Likelihood Estimator (PPML) regressions. The dependent variable is the number of newspapers of the <em>PLA</em> database in the <em>arrondissement</em> and year (1871–1914, 259 <em>arrondissements</em>); newspapers listed in several municipalities are split across them, so that each newspaper counts once. All variables are expressed as z-scores, except population and distance to Paris, which are log-transformed. The reference category for the territory bins is the share of individuals living in a metropole (<em>Village</em> = communes belonging to agglomerations with fewer than 2,000 inhabitants, <em>Town</em> = communes belonging to agglomerations between 2,000 and 100,000 inhabitants, <em>Suburb</em> = secondary communes of agglomerations with more than 100,000 inhabitants, <em>Metropole</em> = main communes of agglomerations with more than 100,000 inhabitants.) The <em>Income per Capita</em> variable is defined as the average per capita income of the arrondissement, expressed as a ratio of the average per capita income of metropolitan France. <em>Distance to Paris</em> is the log of the distance (km) between the centroid of the arrondissement and Paris; being time-invariant, it is absorbed by the arrondissement fixed effects in the panel specification. Standard errors are reported in parentheses and are clustered at the arrondissement level. <sup>*</sup>&nbsp;<em>p</em>&nbsp;&lt;&nbsp;0.10, <sup>**</sup>&nbsp;<em>p</em>&nbsp;&lt;&nbsp;0.05, <sup>***</sup>&nbsp;<em>p</em>&nbsp;&lt;&nbsp;0.01.</p>
+</figure>
+<figure class="card" id="table-5">
+<figcaption><strong>Table&nbsp;5.</strong> Number of Newspapers and Socio-demographic Characteristics, at the Department-Level</figcaption>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Table 5">
+<table class="regression">
+<thead>
+<tr><td></td><th scope="colgroup" colspan="7">Newspapers (count)</th></tr>
+<tr><td></td><th scope="colgroup" colspan="6"><span class="ruled">Pooled Cross-Section</span></th><th scope="col"><span class="ruled">Panel</span></th></tr>
+<tr><td></td><th scope="col">(1)</th><th scope="col">(2)</th><th scope="col">(3)</th><th scope="col">(4)</th><th scope="col">(5)</th><th scope="col">(6)</th><th scope="col">(7)</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">Population (log)</th><td>1.034<sup>***</sup></td><td>1.087<sup>***</sup></td><td>0.980<sup>***</sup></td><td>0.820<sup>***</sup></td><td>0.816<sup>***</sup></td><td>0.816<sup>***</sup></td><td>0.243</td></tr>
+<tr><td></td><td>(0.078)</td><td>(0.112)</td><td>(0.061)</td><td>(0.069)</td><td>(0.074)</td><td>(0.074)</td><td>(0.218)</td></tr>
+<tr class="gap"><th scope="row">Share of Women</th><td></td><td>0.021</td><td>0.081<sup>**</sup></td><td>0.062<sup>*</sup></td><td>0.061<sup>*</sup></td><td>0.061<sup>*</sup></td><td>-0.038</td></tr>
+<tr><td></td><td></td><td>(0.040)</td><td>(0.032)</td><td>(0.032)</td><td>(0.031)</td><td>(0.032)</td><td>(0.027)</td></tr>
+<tr class="gap"><th scope="row">Share aged 0-14</th><td></td><td>-0.179<sup>**</sup></td><td>-0.094<sup>**</sup></td><td>-0.147<sup>***</sup></td><td>-0.144<sup>**</sup></td><td>-0.149<sup>**</sup></td><td>-0.035</td></tr>
+<tr><td></td><td></td><td>(0.073)</td><td>(0.048)</td><td>(0.048)</td><td>(0.057)</td><td>(0.059)</td><td>(0.037)</td></tr>
+<tr class="gap"><th scope="row">Share aged 15-39</th><td></td><td>0.094</td><td>-0.057</td><td>-0.161<sup>***</sup></td><td>-0.162<sup>***</sup></td><td>-0.158<sup>***</sup></td><td>0.170</td></tr>
+<tr><td></td><td></td><td>(0.080)</td><td>(0.044)</td><td>(0.050)</td><td>(0.049)</td><td>(0.047)</td><td>(0.303)</td></tr>
+<tr class="gap"><th scope="row">Share aged 40-59</th><td></td><td>0.071</td><td>0.113<sup>***</sup></td><td>0.035</td><td>0.038</td><td>0.047</td><td>-0.214</td></tr>
+<tr><td></td><td></td><td>(0.096)</td><td>(0.036)</td><td>(0.041)</td><td>(0.047)</td><td>(0.044)</td><td>(0.314)</td></tr>
+<tr class="gap"><th scope="row">Share of Literate</th><td></td><td></td><td>0.388<sup>***</sup></td><td>0.383<sup>***</sup></td><td>0.383<sup>***</sup></td><td>0.380<sup>***</sup></td><td>-0.007</td></tr>
+<tr><td></td><td></td><td></td><td>(0.032)</td><td>(0.029)</td><td>(0.029)</td><td>(0.029)</td><td>(0.067)</td></tr>
+<tr class="gap"><th scope="row">Share of Foreigners</th><td></td><td></td><td>0.140<sup>***</sup></td><td>0.093<sup>***</sup></td><td>0.092<sup>***</sup></td><td>0.093<sup>***</sup></td><td>0.013</td></tr>
+<tr><td></td><td></td><td></td><td>(0.019)</td><td>(0.024)</td><td>(0.026)</td><td>(0.025)</td><td>(0.037)</td></tr>
+<tr class="gap"><th scope="row">Share living in a Village</th><td></td><td></td><td></td><td>-0.159<sup>***</sup></td><td>-0.157<sup>***</sup></td><td>-0.174<sup>***</sup></td><td>-0.021</td></tr>
+<tr><td></td><td></td><td></td><td></td><td>(0.040)</td><td>(0.040)</td><td>(0.053)</td><td>(0.139)</td></tr>
+<tr class="gap"><th scope="row">Share living in a Town</th><td></td><td></td><td></td><td>-0.050</td><td>-0.047</td><td>-0.057</td><td>0.062</td></tr>
+<tr><td></td><td></td><td></td><td></td><td>(0.038)</td><td>(0.038)</td><td>(0.044)</td><td>(0.046)</td></tr>
+<tr class="gap"><th scope="row">Share living in a Suburb</th><td></td><td></td><td></td><td>0.018</td><td>0.019</td><td>0.009</td><td>0.094</td></tr>
+<tr><td></td><td></td><td></td><td></td><td>(0.028)</td><td>(0.029)</td><td>(0.035)</td><td>(0.069)</td></tr>
+<tr class="gap"><th scope="row">Income per Capita</th><td></td><td></td><td></td><td></td><td>0.008</td><td>-0.017</td><td>0.070</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td>(0.041)</td><td>(0.052)</td><td>(0.066)</td></tr>
+<tr class="gap"><th scope="row">Distance to Paris (log)</th><td></td><td></td><td></td><td></td><td></td><td>-0.058</td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td>(0.090)</td><td></td></tr>
+<tr class="rule"><th scope="row">Mean outcome</th><td>35.005</td><td>35.005</td><td>35.005</td><td>35.005</td><td>35.005</td><td>35.005</td><td>35.005</td></tr>
+<tr class="rule"><th scope="row">Year FE</th><td></td><td></td><td></td><td></td><td></td><td></td><td>✓</td></tr>
+<tr><th scope="row">Department FE</th><td></td><td></td><td></td><td></td><td></td><td></td><td>✓</td></tr>
+<tr class="rule"><th scope="row">Observations</th><td>3,432</td><td>3,432</td><td>3,432</td><td>3,432</td><td>3,432</td><td>3,432</td><td>3,432</td></tr>
+<tr><th scope="row">Pseudo R2</th><td>0.392</td><td>0.495</td><td>0.662</td><td>0.676</td><td>0.676</td><td>0.677</td><td>0.773</td></tr>
+<tr><th scope="row">Within pseudo R2</th><td></td><td></td><td></td><td></td><td></td><td></td><td>0.005</td></tr>
+</tbody>
+</table>
+</div>
+<p class="notes"><em>Notes:</em> Pseudo Maximum Likelihood Estimator (PPML) regressions. The dependent variable is the number of newspapers of the <em>PLA</em> database in the department and year (1871–1914, 78 departments); newspapers listed in several municipalities are split across them, so that each newspaper counts once. All variables are expressed as z-scores, except population and distance to Paris, which are log-transformed. The reference category for the age bins is the share of individuals aged 60 and over. The reference category for the territory bins is the share of individuals living in a metropole (<em>Village</em> = communes belonging to agglomerations with fewer than 2,000 inhabitants, <em>Town</em> = communes belonging to agglomerations between 2,000 and 100,000 inhabitants, <em>Suburb</em> = secondary communes of agglomerations with more than 100,000 inhabitants, <em>Metropole</em> = main communes of agglomerations with more than 100,000 inhabitants.) The <em>Income per Capita</em> variable is defined as the average per capita income of the department, expressed as a ratio of the average per capita income of metropolitan France. <em>Distance to Paris</em> is the log of the distance (km) between the centroid of the department and Paris; being time-invariant, it is absorbed by the department fixed effects in the panel specification. Standard errors are reported in parentheses and are clustered at the department level. <sup>*</sup>&nbsp;<em>p</em>&nbsp;&lt;&nbsp;0.10, <sup>**</sup>&nbsp;<em>p</em>&nbsp;&lt;&nbsp;0.05, <sup>***</sup>&nbsp;<em>p</em>&nbsp;&lt;&nbsp;0.01.</p>
+</figure>
+<figure class="card" id="figure-6">
+<figcaption><strong>Figure&nbsp;6.</strong> Concentration in Local Newspaper Markets over Time</figcaption>
+<a href="2_analysis/production/figures/competition_indices.png" class="zoom landscape" title="Click to enlarge"><img src="2_analysis/production/figures/competition_indices.png" width="3000" height="1950" loading="lazy" alt="Concentration in Local Newspaper Markets over Time"/></a>
+<p class="notes"><em>Notes</em>: The figure reports annual averages of the effective number of newspapers and the Herfindahl–Hirschman Index (HHI) computed from circulation shares at the department level. Higher values of the effective number indicate less concentrated markets, while higher HHI values indicate greater concentration. Figures are derived from the FND database.</p>
+</figure>
+</section>
+
+<section class="section-tile" id="section-3">
+<h2>3. Newspapers and Politics</h2>
+<figure class="card" id="table-6">
+<figcaption><strong>Table&nbsp;6.</strong> Local Newspaper Political Composition and Voting Patterns</figcaption>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Table 6">
+<table class="regression">
+<thead>
+<tr><td></td><th scope="colgroup" colspan="3"><span class="ruled">Republican %</span></th><th scope="colgroup" colspan="3"><span class="ruled">Conservative %</span></th><th scope="colgroup" colspan="3"><span class="ruled">Socialist %</span></th></tr>
+<tr><td></td><th scope="col">(1)</th><th scope="col">(2)</th><th scope="col">(3)</th><th scope="col">(4)</th><th scope="col">(5)</th><th scope="col">(6)</th><th scope="col">(7)</th><th scope="col">(8)</th><th scope="col">(9)</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">News. Count (log)</th><td>0.986</td><td>0.472</td><td>1.255</td><td>-1.854<sup>**</sup></td><td>-1.245</td><td>0.561</td><td>0.836</td><td>0.311</td><td>-3.884<sup>**</sup></td></tr>
+<tr><td></td><td>(0.808)</td><td>(0.852)</td><td>(1.337)</td><td>(0.734)</td><td>(0.808)</td><td>(1.047)</td><td>(0.820)</td><td>(0.870)</td><td>(1.510)</td></tr>
+<tr class="gap"><th scope="row">News. (%) Conservative</th><td>-0.319<sup>***</sup></td><td>-0.180<sup>***</sup></td><td>-0.039</td><td>0.315<sup>***</sup></td><td>0.174<sup>***</sup></td><td>0.042<sup>*</sup></td><td>-0.165<sup>***</sup></td><td>0.002</td><td>0.032</td></tr>
+<tr><td></td><td>(0.030)</td><td>(0.035)</td><td>(0.027)</td><td>(0.030)</td><td>(0.034)</td><td>(0.022)</td><td>(0.028)</td><td>(0.028)</td><td>(0.024)</td></tr>
+<tr class="gap"><th scope="row">News. (%) Socialist</th><td>0.190<sup>***</sup></td><td>-0.027</td><td>-0.087</td><td>-0.355<sup>***</sup></td><td>-0.147<sup>***</sup></td><td>0.095<sup>*</sup></td><td>0.965<sup>***</sup></td><td>0.671<sup>***</sup></td><td>0.268<sup>***</sup></td></tr>
+<tr><td></td><td>(0.059)</td><td>(0.053)</td><td>(0.064)</td><td>(0.047)</td><td>(0.041)</td><td>(0.049)</td><td>(0.106)</td><td>(0.102)</td><td>(0.078)</td></tr>
+<tr class="rule"><th scope="row">Mean outcome</th><td>77.3</td><td>77.3</td><td>77.3</td><td>16.9</td><td>16.9</td><td>16.9</td><td>17.2</td><td>17.2</td><td>17.1</td></tr>
+<tr class="rule"><th scope="row">Year FE</th><td></td><td>✓</td><td>✓</td><td></td><td>✓</td><td>✓</td><td></td><td>✓</td><td>✓</td></tr>
+<tr><th scope="row"><em>Arrondissement</em> FE</th><td></td><td></td><td>✓</td><td></td><td></td><td>✓</td><td></td><td></td><td>✓</td></tr>
+<tr class="rule"><th scope="row">Observations</th><td>2,076</td><td>2,076</td><td>2,074</td><td>2,076</td><td>2,076</td><td>2,074</td><td>2,076</td><td>2,076</td><td>2,074</td></tr>
+<tr><th scope="row">R2</th><td>0.124</td><td>0.280</td><td>0.597</td><td>0.160</td><td>0.364</td><td>0.705</td><td>0.178</td><td>0.348</td><td>0.632</td></tr>
+<tr><th scope="row">Within R2</th><td></td><td>0.035</td><td>0.004</td><td></td><td>0.049</td><td>0.005</td><td></td><td>0.075</td><td>0.020</td></tr>
+</tbody>
+</table>
+</div>
+<p class="notes"><em>Notes:</em> Observations are at the <em>arrondissement</em> × legislative election level (1881, 1885, 1889, 1893, 1898, 1902, 1906, 1910, 1914), for <em>arrondissements</em> with at least one political newspaper in the <em>FND</em> in the election year (1913 for the 1914 election). The outcomes are the Republican, Conservative and Socialist vote shares at the election. Newspaper shares are computed among political newspapers; newspapers with several orientations are split equally across them. Conservative newspapers include Monarchist ones, as Conservative votes include Monarchist candidates. The omitted category is Republican, Centrist and Nationalist newspapers. Standard errors are reported in parentheses and are clustered at the <em>arrondissement</em> level. Source: <em>FND</em>. <sup>*</sup>&nbsp;<em>p</em>&nbsp;&lt;&nbsp;0.10, <sup>**</sup>&nbsp;<em>p</em>&nbsp;&lt;&nbsp;0.05, <sup>***</sup>&nbsp;<em>p</em>&nbsp;&lt;&nbsp;0.01.</p>
+</figure>
+<figure class="card" id="table-7">
+<figcaption><strong>Table&nbsp;7.</strong> Newspaper Share and Vote Share of the Same Political Group</figcaption>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Table 7">
+<table class="regression">
+<thead>
+<tr><td></td><th scope="colgroup" colspan="3"><span class="ruled">Vote share of the family (%)</span></th></tr>
+<tr><td></td><th scope="col">(1)</th><th scope="col">(2)</th><th scope="col">(3)</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">News. (%) same family</th><td>0.339<sup>***</sup></td><td>0.189<sup>***</sup></td><td>0.049<sup>**</sup></td></tr>
+<tr><td></td><td>(0.027)</td><td>(0.029)</td><td>(0.021)</td></tr>
+<tr class="gap"><th scope="row">News. Count (log)</th><td>0.885<sup>***</sup></td><td>0.245</td><td>-0.654</td></tr>
+<tr><td></td><td>(0.233)</td><td>(0.232)</td><td>(0.465)</td></tr>
+<tr class="rule"><th scope="row">Mean outcome</th><td>37.1</td><td>37.1</td><td>37.1</td></tr>
+<tr class="rule"><th scope="row">Family FE</th><td>✓</td><td></td><td></td></tr>
+<tr><th scope="row">Family × Year FE</th><td></td><td>✓</td><td>✓</td></tr>
+<tr><th scope="row">Family × <em>Arrondissement</em> FE</th><td></td><td></td><td>✓</td></tr>
+<tr class="rule"><th scope="row">Observations</th><td>6,228</td><td>6,228</td><td>6,222</td></tr>
+<tr><th scope="row">R2</th><td>0.621</td><td>0.717</td><td>0.852</td></tr>
+<tr><th scope="row">Within R2</th><td>0.082</td><td>0.031</td><td>0.002</td></tr>
+</tbody>
+</table>
+</div>
+<p class="notes"><em>Notes:</em> Observations are at the <em>arrondissement</em> × legislative election × political family level, for the Republican, Conservative and Socialist families. The sample is the one of Table <a href="#table-6">6</a>. The outcome is the vote share of the family at the election; the main regressor is the share of political newspapers of the same family in the <em>FND</em> in the election year (1913 for the 1914 election). Newspapers with several orientations are split equally across them. Conservative newspapers include Monarchist ones. Standard errors are reported in parentheses and are clustered at the <em>arrondissement</em> level. Source: <em>FND</em>. <sup>*</sup>&nbsp;<em>p</em>&nbsp;&lt;&nbsp;0.10, <sup>**</sup>&nbsp;<em>p</em>&nbsp;&lt;&nbsp;0.05, <sup>***</sup>&nbsp;<em>p</em>&nbsp;&lt;&nbsp;0.01.</p>
+</figure>
+</section>
+
+<section class="section-tile" id="section-4">
+<h2>4. Additional Maps on Newspapers Categories</h2>
+<figure class="card" id="figure-7">
+<figcaption><strong>Figure&nbsp;7.</strong> Share of Newspapers Affiliated as “Republican” (1880–1913), at the <em>Arrondissement</em> Level</figcaption>
+<a href="2_analysis/production/figures/map_republican_share.png" class="zoom portrait" title="Click to enlarge"><img src="2_analysis/production/figures/map_republican_share.png" width="3000" height="3150" loading="lazy" alt="Share of Newspapers Affiliated as “Republican” (1880–1913), at the Arrondissement Level"/></a>
+<p class="notes"><em>Notes</em>: This figure maps, for each <em>arrondissement</em>, the share of newspapers affiliated with the given orientation among all political newspapers listed in the <em>FND</em> (Centrist newspapers included), in 1880, 1891, 1902 and 1913. Medium gray: <em>arrondissements</em> with no political newspaper that year. Dark gray (missing data): the former Seine <em>département</em> (Paris and its inner suburbs), excluded from the sample. Administrative borders are based on the 2014 INSEE geography.</p>
+</figure>
+<figure class="card" id="figure-8">
+<figcaption><strong>Figure&nbsp;8.</strong> Share of Newspapers Affiliated as “Conservative” (1880–1913), at the <em>Arrondissement</em> Level</figcaption>
+<a href="2_analysis/production/figures/map_conservative_share.png" class="zoom portrait" title="Click to enlarge"><img src="2_analysis/production/figures/map_conservative_share.png" width="3000" height="3150" loading="lazy" alt="Share of Newspapers Affiliated as “Conservative” (1880–1913), at the Arrondissement Level"/></a>
+<p class="notes"><em>Notes</em>: See Figure&nbsp;<a href="#figure-7">7</a>.</p>
+</figure>
+<figure class="card" id="figure-9">
+<figcaption><strong>Figure&nbsp;9.</strong> Share of Newspapers Affiliated as “Monarchist” (1880–1913), at the <em>Arrondissement</em> Level</figcaption>
+<a href="2_analysis/production/figures/map_monarchist_share.png" class="zoom portrait" title="Click to enlarge"><img src="2_analysis/production/figures/map_monarchist_share.png" width="3000" height="3150" loading="lazy" alt="Share of Newspapers Affiliated as “Monarchist” (1880–1913), at the Arrondissement Level"/></a>
+<p class="notes"><em>Notes</em>: See Figure&nbsp;<a href="#figure-7">7</a>. Monarchist newspapers include those classified as Monarchist, Orleanist, Legitimist or Bonapartist.</p>
+</figure>
+<figure class="card" id="figure-10">
+<figcaption><strong>Figure&nbsp;10.</strong> Share of Newspapers Affiliated as “Nationalist” (1880–1913), at the <em>Arrondissement</em> Level</figcaption>
+<a href="2_analysis/production/figures/map_nationalist_share.png" class="zoom portrait" title="Click to enlarge"><img src="2_analysis/production/figures/map_nationalist_share.png" width="3000" height="3150" loading="lazy" alt="Share of Newspapers Affiliated as “Nationalist” (1880–1913), at the Arrondissement Level"/></a>
+<p class="notes"><em>Notes</em>: See Figure&nbsp;<a href="#figure-7">7</a>.</p>
+</figure>
+<figure class="card" id="figure-11">
+<figcaption><strong>Figure&nbsp;11.</strong> Share of Newspapers Affiliated as “Socialist” (1880–1913), at the <em>Arrondissement</em> Level</figcaption>
+<a href="2_analysis/production/figures/map_socialist_share.png" class="zoom portrait" title="Click to enlarge"><img src="2_analysis/production/figures/map_socialist_share.png" width="3000" height="3150" loading="lazy" alt="Share of Newspapers Affiliated as “Socialist” (1880–1913), at the Arrondissement Level"/></a>
+<p class="notes"><em>Notes</em>: See Figure&nbsp;<a href="#figure-7">7</a>.</p>
+</figure>
+</section>
+</div>
+</main>
+<script>
+// A picture opens large over the page on a click; a click anywhere, or Escape,
+// closes it.
+document.querySelectorAll("a.zoom").forEach(function (link) {
+  link.addEventListener("click", function (event) {
+    if (event.ctrlKey || event.metaKey || event.shiftKey) return;
+    event.preventDefault();
+    var veil = document.createElement("div"), picture = document.createElement("img");
+    veil.className = "veil";
+    picture.src = link.href;
+    picture.alt = link.querySelector("img").alt;
+    veil.appendChild(picture);
+    function close() { veil.remove(); document.removeEventListener("keydown", onKey); }
+    function onKey(e) { if (e.key === "Escape") close(); }
+    veil.addEventListener("click", close);
+    document.addEventListener("keydown", onKey);
+    document.body.appendChild(veil);
+  });
+});
+</script>
+</body>
+</html>

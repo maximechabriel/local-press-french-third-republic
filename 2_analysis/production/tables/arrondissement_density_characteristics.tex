@@ -1,0 +1,50 @@
+\begin{table}[!htbp]\centering
+\def\sym#1{\ifmmode^{#1}\else\(^{#1}\)\fi}
+\caption{Newspaper Density and Socio-demographic Characteristics, at the Arrondissement-Level}
+\small
+\begin{threeparttable}
+\begin{tabular}{l*{5}{c}}
+\hline\hline
+ & \multicolumn{5}{c}{Newspaper density (per 10,000 inhabitants)} \\
+ & \multicolumn{4}{c}{Pooled Cross-Section} & Panel \\
+\cline{2-5} \cline{6-6}
+ & (1) & (2) & (3) & (4) & (5) \\
+\hline
+Share of Literate & 0.323\sym{***} & 0.295\sym{***} & 0.301\sym{***} & 0.312\sym{***} & -0.160\sym{***} \\
+ & (0.020) & (0.019) & (0.021) & (0.022) & (0.053) \\
+[0.5em]
+Share of Foreigners & 0.109\sym{*} & 0.100\sym{*} & 0.101\sym{*} & 0.076 & 0.119\sym{*} \\
+ & (0.062) & (0.060) & (0.060) & (0.059) & (0.064) \\
+[0.5em]
+Share living in a Village &  & -0.289\sym{***} & -0.292\sym{***} & -0.245\sym{***} & -0.168 \\
+ &  & (0.064) & (0.064) & (0.069) & (0.128) \\
+[0.5em]
+Share living in a Town &  & -0.196\sym{***} & -0.198\sym{***} & -0.168\sym{***} & -0.110 \\
+ &  & (0.061) & (0.061) & (0.064) & (0.077) \\
+[0.5em]
+Share living in a Suburb &  & -0.240\sym{***} & -0.239\sym{***} & -0.207\sym{**} & -0.188 \\
+ &  & (0.086) & (0.085) & (0.088) & (0.264) \\
+[0.5em]
+Income per Capita &  &  & -0.015 & 0.063\sym{*} & 0.041 \\
+ &  &  & (0.027) & (0.033) & (0.076) \\
+[0.5em]
+Distance to Paris (log) &  &  &  & 0.191\sym{***} &  \\
+ &  &  &  & (0.060) &  \\
+\hline
+Mean outcome & 0.794 & 0.794 & 0.794 & 0.794 & 0.794 \\
+\hline
+Year FE &  &  &  &  & \ding{51} \\
+Arrondissement FE &  &  &  &  & \ding{51} \\
+\hline
+Observations & 11,396 & 11,396 & 11,396 & 11,396 & 11,396 \\
+R2 & 0.327 & 0.390 & 0.390 & 0.407 & 0.826 \\
+Within R2 &  &  &  &  & 0.040 \\
+\hline\hline
+\end{tabular}
+\begin{tablenotes}
+\tiny
+\item \textit{Notes:} OLS regressions. The dependent variable is the number of newspapers per 10,000 inhabitants of the \textit{PLA} database in the \textit{arrondissement} and year (1871--1914, 259 \textit{arrondissements}); newspapers listed in several municipalities are split across them, so that each newspaper counts once. All variables are expressed as z-scores, except distance to Paris, which is log-transformed. The reference category for the territory bins is the share of individuals living in a metropole (\textit{Village} = communes belonging to agglomerations with fewer than 2,000 inhabitants, \textit{Town} = communes belonging to agglomerations between 2,000 and 100,000 inhabitants, \textit{Suburb} = secondary communes of agglomerations with more than 100,000 inhabitants, \textit{Metropole} = main communes of agglomerations with more than 100,000 inhabitants.) The \textit{Income per Capita} variable is defined as the average per capita income of the arrondissement, expressed as a ratio of the average per capita income of metropolitan France. \textit{Distance to Paris} is the log of the distance (km) between the centroid of the arrondissement and Paris; being time-invariant, it is absorbed by the arrondissement fixed effects in the panel specification. Standard errors are reported in parentheses and are clustered at the arrondissement level. \sym{*} \(p<0.10\), \sym{**} \(p<0.05\), \sym{***} \(p<0.01\).
+\end{tablenotes}
+\end{threeparttable}
+\label{tab:arrondissement-density-characteristics}
+\end{table}

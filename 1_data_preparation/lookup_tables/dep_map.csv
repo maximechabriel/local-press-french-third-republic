@@ -1,0 +1,164 @@
+raw_name,dep,dep_num
+63,,
+actually adjust 10th line accordingly.,,
+afrique equatoriale francaise,Colonies,99
+afrique occidentale francaise,Colonies,99
+ain,Ain,1
+aisne,Aisne,2
+algerie,Colonies,99
+allier,Allier,3
+alpes (basses-),Alpes-de-Haute-Provence,4
+alpes (hautes-),Hautes-Alpes,5
+alpes-maritimes,Alpes-Maritimes,6
+ardeche,Ardèche,7
+ardennes,Ardennes,8
+ariege,Ariège,9
+aube,Aube,10
+aude,Aude,11
+aveyron,Aveyron,12
+basses-alpes,Alpes-de-Haute-Provence,4
+basses-pyrenees,Basses-Pyrénées,64
+bouches-du-rhone,Bouches-du-Rhône,13
+calvados,Calvados,14
+cantal,Cantal,15
+charente,Charente,16
+charente-inferieure,Charente-Inférieure,17
+cher,Cher,18
+cochinchine,Colonies,99
+cochinchine francaise,Colonies,99
+colonie,Colonies,99
+colonie francaise de l'afrique occidentale,Colonies,99
+colonies,Colonies,99
+constantine,Colonies,99
+correze,Corrèze,19
+corse,Corse,20
+cote d'ivoire,Colonies,99
+cote-d'or,Côte-d'Or,21
+cotes-du-nor,Côtes-du-Nord,22
+cotes-du-nord,Côtes-du-Nord,22
+creuse,Creuse,23
+dahomey,Colonies,99
+deux-sevres,Deux-Sèvres,79
+dordogne,Dordogne,24
+doubs,Doubs,25
+drome,Drôme,26
+drone,Drôme,26
+etablissements francais de l'oceanie,Colonies,99
+eure,Eure,27
+eure-et-loir,Eure-et-Loir,28
+finistere,Finistère,29
+franche-comte (la),Doubs,25
+gard,Gard,30
+garonne (haute-),Haute-Garonne,31
+garonne (haute),Haute-Garonne,31
+gers,Gers,32
+gironde,Gironde,33
+gouvernement general de l'afrique equatoriale francaise,Colonies,99
+guadeloupe,Colonies,99
+guelma,Colonies,99
+guinee francaise,Colonies,99
+guyane,Colonies,99
+guyane francaise,Colonies,99
+haut-rhin,Haut-Rhin,68
+haut-senegal et niger,Colonies,99
+haute-garonne,Haute-Garonne,31
+haute-loire,Haute-Loire,43
+haute-marne,Haute-Marne,52
+haute-saone,Haute-Saône,70
+haute-savoie,Haute-Savoie,74
+haute-vienne,Haute-Vienne,87
+hautes-alpes,Hautes-Alpes,5
+hautes-pyrenees,Hautes-Pyrénées,65
+herault,Hérault,34
+ile de la reunion,Colonies,99
+ille-et-vilaine,Ille-et-Vilaine,35
+ille-et-vilaine;rennes;bonhomme breton (le);hebd.;4;5;0.05;republicain de gauche;null;null;null;null;crepin-leblond;null;null;null;null;1882;le plus grand format des hebdomadaires de bretagne,Ille-et-Vilaine,35
+ille-et-vilaine;rennes;courrier de rennes (le);hebd.;4;null;0.05;conservateur;journal politique,Ille-et-Vilaine,35
+inde,Colonies,99
+indes,Colonies,99
+indo-chine francaise,Colonies,99
+indre,Indre,36
+indre-et-loire,Indre-et-Loire,37
+isere,Isère,38
+jemmappes,Etranger,999
+jura,Jura,39
+la guadeloupe,Colonies,99
+la guyane,Colonies,99
+la martinique,Colonies,99
+la reunion,Colonies,99
+landes,Landes,40
+laos,Colonies,99
+le senegal,Colonies,99
+les colonies,Colonies,99
+loir-et-cher,Loir-et-Cher,41
+loire,Loire,42
+loire (haute-),Haute-Loire,43
+loire-inferieure,Loire-Inférieure,44
+loiret,Loiret,45
+lot,Lot,46
+lot-et-garonne,Lot-et-Garonne,47
+lozere,Lozère,48
+madagascar,Colonies,99
+maine-et-loire,Maine-et-Loire,49
+manche,Manche,50
+marne,Marne,51
+marne (haute-),Haute-Marne,52
+martinique,Colonies,99
+mayenne,Mayenne,53
+meurthe-et-moselle,Meurthe-et-Moselle,54
+meuse,Meuse,55
+monaco,Etranger,999
+morbihan,Morbihan,56
+nievre,Nièvre,58
+nord,Nord,59
+nouvelle-caledonie,Colonies,99
+oceanie,Colonies,99
+oise,Oise,60
+oran,Colonies,99
+orne,Orne,61
+paris,Paris,75
+pas-de-calais,Pas-de-Calais,62
+philippeville,Etranger,999
+pondichery,Colonies,99
+principaute de monaco,Etranger,999
+protectorat du cambodge,Colonies,99
+puy-de-dome,Puy-de-Dôme,63
+pyrenees (basses-),Basses-Pyrénées,64
+pyrenees (hautes-),Hautes-Pyrénées,65
+pyrenees-orientales,Pyrénées-Orientales,66
+reunion,Colonies,99
+rhin (haut-),Haut-Rhin,68
+rhone,Rhône,69
+saint-pierre et miquelon,Colonies,99
+saone (haute-),Haute-Saône,70
+saone (haute),Haute-Saône,70
+saone-et-loire,Saône-et-Loire,71
+sarthe,Sarthe,72
+savoie,Savoie,73
+savoie (haute-),Haute-Savoie,74
+savoie (haute),Haute-Savoie,74
+savoie (la),Savoie,73
+seine,Seine,75
+seine-et-marne,Seine-et-Marne,77
+seine-et-oise,Seine-et-Oise,78
+seine-inferieure,Seine-Inférieure,76
+senegal,Colonies,99
+sevres (deux-),Deux-Sèvres,79
+somme,Somme,80
+somne,Somme,80
+tahiti (ile de),Colonies,99
+tarn,Tarn,81
+tarn-et-garonne,Tarn-et-Garonne,82
+territoire de belfort,Territoire de Belfort,90
+tonkin,Colonies,99
+tunisie,Colonies,99
+var,Var,83
+var;supra;petit var (le);quot.;20;28;0.05;republicain radical;;h. dutasta;c. dapele;;;;35000;;veritable organe populaire de la democratie du var. a suivi une augmentation rapide et croissante de tirage,Var,83
+var;supra;touteno facido toutei lei dissatos (la);;7.50;;0.10;;ramen;bezard;;;;;;non politique; litteraire; redige par les felibres. brochure hebd.,Var,83
+vaucluse,Vaucluse,84
+vendee,Vendée,85
+vienne,Vienne,86
+vienne (haute-),Haute-Vienne,87
+vienne (haute),Haute-Vienne,87
+vosges,Vosges,88
+yonne,Yonne,89

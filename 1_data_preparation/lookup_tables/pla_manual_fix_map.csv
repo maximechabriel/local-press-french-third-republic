@@ -1,0 +1,2831 @@
+step,pass,segment,match,if_departement,if_issn,value,source
+end_year,1,,838,,,1838,1.b:54 2.f:84
+end_year,1,,881,,,1881,1.b:55 2.f:85
+end_year,1,,885,,,1885,1.b:56 2.f:86
+end_year,1,,897,,,1897,1.b:57 2.f:87
+end_year,1,,899,,,1899,1.b:58 2.f:88
+end_year,1,,905,,,1905,1.b:59 2.f:89
+end_year,1,,919,,,1919,1.b:60 2.f:90
+end_year,1,,927,,,1927,1.b:61 2.f:91
+end_year,1,,936,,,1936,1.b:62 2.f:92
+end_year,1,,938,,,1938,1.b:63 2.f:93
+city,1,10,"Kerliézec, Dirinon",,,Dirinon,2.a:65 2.b:66 2.c:68
+city,1,10,"Camp du Ruchard, Villaines",,,Villaines-les-Rochers,2.a:66 2.b:67 2.c:69
+city,1,10,"Grand-Jouan, commune de Nozay",,,Nozay,2.a:67 2.b:68 2.c:70
+city,1,10,"Shaerbeech [i.e. Schaerbeek, Belgique]",,,Shaerbeech,2.a:68 2.b:69 2.c:71
+city,1,10,"Graville-L'Heure, Parc-aux-Huîtres",,,Le Havre,2.a:69 2.b:70 2.c:72
+city,1,10,"Châtellerault,",,,Châtellerault,2.a:70 2.b:71 2.c:73
+city,1,10,Minorque [i. e. Lyon],,,Lyon,2.a:73 2.b:74 2.c:76
+city,1,10,A Chalon S. S.,,,Chalon-sur-Saône,2.a:74 2.b:75 2.c:77
+city,1,10,Lyon etc.,,,Lyon,2.a:75 2.b:76 2.c:78
+city,1,10,St. Avold,,,Saint-Avold,2.a:76 2.b:77 2.c:79
+city,1,10,[Lille.],,,Lille,2.a:77 2.b:78 2.c:80
+city,1,10,Milano [i. e. Marsiglia],,,Marseille,2.a:78 2.b:79 2.c:81
+city,1,10,Roma [i. e. Marsiglia],,,Marseille,2.a:79 2.b:80 2.c:82
+city,1,10,A Lucerne [i. e. Bordeaux],,,Bordeaux,2.a:80 2.b:81 2.c:83
+city,1,11,Valence-s/-Rhône,,,Valence,2.a:84 2.b:85 2.c:87
+city,1,18,Alger,,,,2.a:102 2.b:103 2.c:117
+city,1,18,Constantine,,,,2.a:103 2.b:104 2.c:118
+city,1,18,Genève,,,,2.a:104 2.b:105 2.c:119
+city,1,18,Hanoï,,,,2.a:105 2.b:106 2.c:120
+city,1,18,Livorno,,,,2.a:106 2.b:107 2.c:121
+city,1,18,Liège,,,,2.a:107 2.b:108 2.c:122
+city,1,18,London,,,,2.a:108 2.b:109 2.c:123
+city,1,18,Manchester,,,,2.a:109 2.b:110 2.c:124
+city,1,18,Monaco,,,,2.a:110 2.b:111 2.c:125
+city,1,18,Monte-Carlo,,,,2.a:111 2.b:112 2.c:126
+city,1,18,Oran,,,,2.a:112 2.b:113 2.c:127
+city,1,18,Roma,,,,2.a:113 2.b:114 2.c:128
+city,1,18,Torino,,,,2.a:114 2.b:115 2.c:129
+city,1,18,Tunis,,,,2.a:115 2.b:116 2.c:130
+city,1,18,Turin,,,,2.a:116 2.b:117 2.c:131
+city,1,18,Benevento,,,,2.a:117 2.b:118 2.c:132
+city,1,18,Bordighera,,,,2.a:118 2.b:119 2.c:133
+city,1,18,Bouillon,,,,2.a:119 2.b:120 2.c:134
+city,1,18,Bruxelles,,,,2.a:120 2.b:121 2.c:135
+city,1,18,Kaiserslautern,,,,2.a:121 2.b:122 2.c:136
+city,1,18,Deutsch-Oth,,,,2.a:122 2.b:123 2.c:137
+city,1,18,Folkestone,,,,2.a:123 2.b:124 2.c:138
+city,1,18,France,,,,2.a:124 2.b:125 2.c:139
+city,1,18,Gent,,,,2.a:125 2.b:126 2.c:140
+city,1,18,Hayingen,,,,2.a:126 2.b:127 2.c:141
+city,1,18,Casablanca,,,,2.a:127 2.b:128 2.c:142
+city,1,18,Mazy,,,,2.a:128 2.b:129 2.c:143
+city,1,18,Neustadt-an-der-Weinstrasse,,,,2.a:129 2.b:130 2.c:144
+city,1,18,Saarbrücken,,,,2.a:130 2.b:131 2.c:145
+city,1,18,Saarburg,,,,2.a:131 2.b:132 2.c:146
+city,1,18,Saïgon,,,,2.a:132 2.b:133 2.c:147
+city,1,18,Zweibrücken,,,,2.a:133 2.b:134 2.c:148
+city,1,18,Los Angeles,,,,2.a:134 2.b:135 2.c:149
+city,1,18,Ludwigshafen,,,,2.a:135 2.b:136 2.c:150
+city,1,18,Ludwigshafen-am-Rhein,,,,2.a:136 2.b:137 2.c:151
+departement,1,18,Agen,,,47,2.a:142 2.c:180
+departement,1,18,Aix-en-Provence,,,13,2.a:143 2.c:181
+departement,1,18,Albi,,,81,2.a:144 2.c:182
+departement,1,18,Alençon,,,61,2.a:145 2.c:183
+departement,1,18,Amiens,,,80,2.a:146 2.c:184
+departement,1,18,Angers,,,49,2.a:147 2.c:185
+departement,1,18,Angoulême,,,16,2.a:148 2.c:186
+departement,1,18,Annecy,,,74,2.a:149 2.c:187
+departement,1,18,Annemasse,,,74,2.a:150 2.c:188
+departement,1,18,Arles,,,13,2.a:151 2.c:189
+departement,1,18,Auch,,,32,2.a:152 2.c:190
+departement,1,18,Auxerre,,,89,2.a:153 2.c:191
+departement,1,18,Belfort,,,90,2.a:154 2.c:192
+departement,1,18,Bergerac,,,24,2.a:155 2.c:193
+departement,1,18,Besançon,,,25,2.a:156 2.c:194
+departement,1,18,Blois,,,41,2.a:157 2.c:195
+departement,1,18,Bordeaux,,,33,2.a:158 2.c:196 2.c:1589
+departement,1,18,Boulogne-sur-Mer,,,62,2.a:159 2.c:197
+departement,1,18,Bourges,,,18,2.a:160 2.c:198
+departement,1,18,Brest,,,29,2.a:161 2.c:199
+departement,1,18,Béziers,,,34,2.a:162 2.c:200
+departement,1,18,Caen,,,14,2.a:163 2.c:201
+departement,1,18,Cahors,,,46,2.a:164 2.c:202
+departement,1,18,Cannes,,,6,2.a:165 2.c:203
+departement,1,18,Chambéry,,,73,2.a:166 2.c:204
+departement,1,18,Cherbourg,,,50,2.a:167 2.c:205
+departement,1,18,Châteauroux,,,36,2.a:168 2.c:206
+departement,1,18,Clermont-Ferrand,,,63,2.a:169 2.c:207
+departement,1,18,Dijon,,,21,2.a:170 2.c:208
+departement,1,18,Gap,,,5,2.a:171 2.c:209
+departement,1,18,Givors,,,69,2.a:172 2.c:210
+departement,1,18,Grenoble,,,38,2.a:173 2.c:211
+departement,1,18,La Rochelle,,,17,2.a:174 2.c:212
+departement,1,18,Laval,,,53,2.a:175 2.c:213
+departement,1,18,Le Havre,,,76,2.a:176 2.c:214
+departement,1,18,Levallois-Perret,,,92,2.a:177 2.c:215
+departement,1,18,Lille,,,59,2.a:178 2.c:216
+departement,1,18,Limoges,,,87,2.a:179 2.c:217
+departement,1,18,Lisieux,,,14,2.a:180 2.c:218
+departement,1,18,Luchon,,,31,2.a:181 2.c:219
+departement,1,18,Lyon,,,69,2.a:182 2.c:220 2.c:1632
+departement,1,18,Marseille,,,13,2.a:183 2.c:221
+departement,1,18,Metz,,,57,2.a:184 2.c:222
+departement,1,18,Millau,,,12,2.a:185 2.c:223
+departement,1,18,Montauban,,,82,2.a:186 2.c:224
+departement,1,18,Montceau-les-Mines,,,71,2.a:187 2.c:225
+departement,1,18,Montluçon,,,3,2.a:188 2.c:226
+departement,1,18,Montpellier,,,34,2.a:189 2.c:227
+departement,1,18,Moulins,,,3,2.a:190 2.c:228
+departement,1,18,Mâcon,,,71,2.a:191 2.c:229
+departement,1,18,Nancy,,,54,2.a:192 2.c:230
+departement,1,18,Nanterre,,,92,2.a:193 2.c:231
+departement,1,18,Nantes,,,44,2.a:194 2.c:232
+departement,1,18,Narbonne,,,11,2.a:195 2.c:233 2.c:1541
+departement,1,18,Nevers,,,58,2.a:196 2.c:234
+departement,1,18,Nice,,,6,2.a:197 2.c:235
+departement,1,18,Nîmes,,,30,2.a:198 2.c:236
+departement,1,18,Niort,,,79,2.a:199 2.c:237
+departement,1,18,Orléans,,,45,2.a:200 2.c:238
+departement,1,18,Oyonnax,,,1,2.a:201 2.c:239
+departement,1,18,Paris,,,75,2.a:202 2.c:240 2.c:1766
+departement,1,18,Pau,,,64,2.a:203 2.c:241
+departement,1,18,Perpignan,,,66,2.a:204 2.c:242
+departement,1,18,Poitiers,,,86,2.a:205 2.c:243
+departement,1,18,Puteaux,,,92,2.a:206 2.c:244
+departement,1,18,Périgueux,,,24,2.a:207 2.c:245
+departement,1,18,Quimper,,,29,2.a:208 2.c:246
+departement,1,18,Reims,,,51,2.a:209 2.c:247
+departement,1,18,Rennes,,,35,2.a:210 2.c:248
+departement,1,18,Roanne,,,42,2.a:211 2.c:249
+departement,1,18,Rodez,,,12,2.a:212 2.c:250
+departement,1,18,Romans-sur-Isère,,,26,2.a:213 2.c:251 2.c:1575
+departement,1,18,Rouen,,,76,2.a:214 2.c:252
+departement,1,18,Saint-Brieuc,,,22,2.a:215 2.c:253
+departement,1,18,Saint-Étienne,,,42,2.a:216 2.a:393 2.c:254 2.c:423
+departement,1,18,Saint-Etienne,,,42,2.a:217 2.c:255
+departement,1,18,Saintes,,,17,2.a:218 2.c:256
+departement,1,18,Senlis,,,60,2.a:219 2.c:257
+departement,1,18,Strasbourg,,,67,2.a:220 2.a:1120 2.c:258
+departement,1,18,Tarbes,,,65,2.a:221 2.c:259
+departement,1,18,Toulon,,,83,2.a:222 2.c:260
+departement,1,18,Toulouse,,,31,2.a:223 2.c:261
+departement,1,18,Tournus,,,71,2.a:224 2.c:262
+departement,1,18,Tours,,,37,2.a:225 2.c:263
+departement,1,18,Troyes,,,10,2.a:226 2.c:264
+departement,1,18,Tulle,,,19,2.a:227 2.c:265
+departement,1,18,Valence,,,26,2.a:228 2.c:266
+departement,1,18,Vals-les-Bains,,,7,2.a:229 2.c:267
+departement,1,18,Versailles,,,78,2.a:230 2.c:268
+departement,1,18,Vesoul,,,70,2.a:231 2.c:269
+departement,1,18,Vincennes,,,94,2.a:232 2.c:270
+departement,1,18,Épernay,,,51,2.a:233 2.c:271
+departement,1,18,Argelliers,,,34,2.a:236 2.c:272
+departement,1,18,Avignon,,,84,2.a:237 2.a:240 2.c:273 2.c:276 2.c:1754
+departement,1,18,Argentan,,,61,2.a:238 2.c:274
+departement,1,18,Aurillac,,,15,2.a:239 2.a:244 2.c:275 2.c:280
+departement,1,18,Astaffort,,,47,2.a:241 2.c:277
+departement,1,18,Autun,,,71,2.a:242 2.a:243 2.a:247 2.c:278 2.c:279 2.c:283
+departement,1,18,Alais,,,30,2.a:245 2.c:281
+departement,1,18,Alès,,,30,2.a:246 2.c:282
+departement,1,18,Avallon,,,89,2.a:248 2.c:284
+departement,1,18,Arras,,,62,2.a:249 2.c:285
+departement,1,18,Arles-sur-Rhône,,,13,2.a:250 2.c:286
+departement,1,18,Aix-les-Bains,,,73,2.a:251 2.c:287
+departement,1,18,Abbeville,,,80,2.a:252 2.c:288
+departement,1,18,Ault,,,80,2.a:253 2.c:289
+departement,1,18,Belleville-sur-Saône,,,69,2.a:257 2.a:323 2.c:290 2.c:356
+departement,1,18,Digoin,,,71,2.a:258 2.c:291
+departement,1,18,Draguignan,,,83,2.a:259 2.a:322 2.c:292 2.c:355
+departement,1,18,Brienne-Napoléon,,,10,2.a:260 2.a:295 2.a:296 2.c:293 2.c:328 2.c:329
+departement,1,18,Joigny,,,89,2.a:261 2.c:294
+departement,1,18,Carmaux,,,81,2.a:262 2.a:283 2.c:295 2.c:316
+departement,1,18,Bernay,,,27,2.a:263 2.a:328 2.c:296 2.c:361
+departement,1,18,Conches,,,27,2.a:264 2.a:293 2.a:309 2.a:329 2.c:297 2.c:326 2.c:342 2.c:362
+departement,1,18,Elbeuf,,,76,2.a:265 2.a:278 2.c:298 2.c:311
+departement,1,18,Flers,,,61,2.a:266 2.c:299
+departement,1,18,Flers-de-l'Orne,,,61,2.a:267 2.c:300
+departement,1,18,Blaye,,,33,2.a:268 2.c:301
+departement,1,18,Cognac,,,16,2.a:269 2.c:302
+departement,1,18,Issoudun,,,36,2.a:270 2.a:304 2.c:303 2.c:337
+departement,1,18,Belley,,,1,2.a:271 2.c:304
+departement,1,18,Bordeaux-Bastide,,,33,2.a:272 2.c:305
+departement,1,18,Châlons-sur-Marne,,,51,2.a:273 2.c:306
+departement,1,18,Colmar,,,68,2.a:274 2.c:307
+departement,1,18,Bolbec,,,76,2.a:275 2.c:308
+departement,1,18,Caudebec-lès-Elbeuf,,,76,2.a:276 2.c:309
+departement,1,18,Dreux,,,28,2.a:277 2.c:310
+departement,1,18,Honfleur,,,14,2.a:279 2.c:312
+departement,1,18,Gournay-en-Bray,,,76,2.a:280 2.c:313
+departement,1,18,Bagnères-de-Bigorre,,,65,2.a:281 2.a:317 2.c:314 2.c:350
+departement,1,18,Dax,,,40,2.a:282 2.a:318 2.c:315 2.c:351
+departement,1,18,Dinan,,,22,2.a:284 2.c:317
+departement,1,18,Bayonne,,,64,2.a:285 2.c:318
+departement,1,18,Gujan,,,33,2.a:286 2.c:319
+departement,1,18,Beaugency,,,45,2.a:287 2.c:320
+departement,1,18,Châteaudun,,,28,2.a:288 2.c:321
+departement,1,18,Josnes,,,41,2.a:289 2.c:322
+departement,1,18,Château-Gontier,,,53,2.a:290 2.a:326 2.c:323 2.c:359
+departement,1,18,Châteaubriant,,,44,2.a:291 2.c:324
+departement,1,18,Châtellerault,,,86,2.a:292 2.a:336 2.c:325 2.c:369
+departement,1,18,Domfront,,,61,2.a:294 2.a:297 2.c:327 2.c:330
+departement,1,18,Bouligny,,,55,2.a:298 2.c:331
+departement,1,18,Charleville,,,8,2.a:299 2.c:332
+departement,1,18,Guingamp,,,22,2.a:300 2.c:333
+departement,1,18,Bort-les-Orgues,,,19,2.a:301 2.c:334
+departement,1,18,Château-Thierry,,,2,2.a:302 2.c:335
+departement,1,18,Guebwiller,,,68,2.a:303 2.c:336
+departement,1,18,Ivry-sur-Seine,,,94,2.a:305 2.c:338
+departement,1,18,Calais,,,62,2.a:306 2.c:339
+departement,1,18,Fouquières-lès-Lens,,,62,2.a:307 2.c:340
+departement,1,18,Chartres,,,28,2.a:308 2.c:341
+departement,1,18,Bourbourg,,,59,2.a:310 2.c:343
+departement,1,18,Cambrai,,,59,2.a:311 2.c:344
+departement,1,18,Douai,,,59,2.a:312 2.c:345
+departement,1,18,Dunkerque,,,59,2.a:313 2.c:346
+departement,1,18,Gravelines,,,59,2.a:314 2.c:347
+departement,1,18,Brioude,,,43,2.a:315 2.c:348
+departement,1,18,Gannat,,,3,2.a:316 2.c:349
+departement,1,18,Biarritz,,,64,2.a:319 2.c:352
+departement,1,18,Bourg-en-Bresse,,,1,2.a:320 2.c:353
+departement,1,18,Charlieu,,,42,2.a:321 2.a:324 2.c:354 2.c:357
+departement,1,18,Baugé,,,49,2.a:325 2.c:358
+departement,1,18,Corbeil,,,91,2.a:327 2.c:360
+departement,1,18,Formerie,,,60,2.a:330 2.c:363
+departement,1,18,Gamaches,,,80,2.a:331 2.c:364
+departement,1,18,Gisors,,,27,2.a:332 2.c:365
+departement,1,18,Boulogne-sur-Seine,,,92,2.a:333 2.c:366
+departement,1,18,Juvisy,,,91,2.a:334 2.c:367
+departement,1,18,Cholet,,,49,2.a:335 2.a:339 2.c:368 2.c:372
+departement,1,18,Castillon-en-Couserans,,,9,2.a:337 2.c:370
+departement,1,18,Châteaurenard-de-Provence,,,13,2.a:338 2.c:371
+departement,1,18,Chef-Boutonne,,,79,2.a:340 2.c:373
+departement,1,18,Brive,,,19,2.a:341 2.c:374
+departement,1,18,Saint-Amour,,,39,2.a:345 2.a:441 2.c:375 2.c:471
+departement,1,18,Saint-Claude,,,39,2.a:346 2.c:376
+departement,1,18,Thonon,,,74,2.a:347 2.a:445 2.c:377 2.c:475
+departement,1,18,Villefranche-sur-Saône,,,69,2.a:348 2.a:442 2.c:378 2.c:472
+departement,1,18,Serres,,,5,2.a:349 2.c:379
+departement,1,18,Saint-Fortunat,,,7,2.a:350 2.a:374 2.c:380 2.c:404
+departement,1,18,Saint-Martin-de-Nigelles,,,28,2.a:351 2.c:381
+departement,1,18,Évian-les-Bains,,,74,2.a:352 2.c:382
+departement,1,18,Montmédy,,,55,2.a:353 2.a:408 2.c:383 2.c:438
+departement,1,18,Sens,,,89,2.a:354 2.a:399 2.a:454 2.c:384 2.c:429 2.c:484
+departement,1,18,Mende,,,48,2.a:355 2.c:385
+departement,1,18,Orange,,,84,2.a:356 2.c:386
+departement,1,18,Mortain,,,50,2.a:357 2.a:426 2.c:387 2.c:456
+departement,1,18,Saint-Lô,,,50,2.a:358 2.a:386 2.c:388 2.c:416
+departement,1,18,Vimoutiers,,,61,2.a:359 2.c:389
+departement,1,18,Évreux,,,27,2.a:360 2.a:451 2.c:390 2.c:481
+departement,1,18,Saint-Germain Lembron,,,63,2.a:361 2.a:394 2.c:391 2.c:424
+departement,1,18,Rochefort,,,17,2.a:362 2.c:392 2.c:1550
+departement,1,18,Ruffec,,,16,2.a:363 2.a:419 2.a:455 2.a:461 2.c:393 2.c:449 2.c:485 2.c:491
+departement,1,18,Pouilly-sur-Loire,,,58,2.a:364 2.c:394
+departement,1,18,Saint-Céré,,,46,2.a:365 2.c:395
+departement,1,18,Miramas,,,13,2.a:366 2.c:396
+departement,1,18,Neuilly-sur-Seine,,,92,2.a:367 2.c:397
+departement,1,18,Morlaix,,,29,2.a:368 2.c:398
+departement,1,18,Saint-Malo,,,35,2.a:369 2.c:399
+departement,1,18,Saint-Servan,,,35,2.a:370 2.a:403 2.c:400 2.c:433
+departement,1,18,Saint-Maixent,,,79,2.a:371 2.c:401
+departement,1,18,Ronchamp,,,70,2.a:372 2.c:402
+departement,1,18,Vanves,,,92,2.a:373 2.c:403
+departement,1,18,Saint-Péray,,,7,2.a:375 2.c:405
+departement,1,18,Tournon,,,7,2.a:376 2.c:406
+departement,1,18,Valréas,,,84,2.a:377 2.c:407
+departement,1,18,Neufchâtel-en-Bray,,,76,2.a:378 2.c:408
+departement,1,18,Orbec,,,14,2.a:379 2.a:428 2.c:409 2.c:458
+departement,1,18,Mortagne,,,61,2.a:380 2.a:443 2.c:410 2.c:473
+departement,1,18,Vibraye,,,72,2.a:381 2.a:389 2.c:411 2.c:419
+departement,1,18,Tréguier,,,22,2.a:382 2.c:412
+departement,1,18,Murat,,,15,2.a:383 2.a:391 2.c:413 2.c:421
+departement,1,18,Tarascon,,,13,2.a:384 2.c:414
+departement,1,18,Saint-Girons,,,9,2.a:385 2.c:415
+departement,1,18,Mayet,,,72,2.a:387 2.c:417
+departement,1,18,Veynes,,,5,2.a:388 2.c:418
+departement,1,18,Vierzon,,,18,2.a:390 2.c:420
+departement,1,18,Rive-de-Gier,,,42,2.a:392 2.c:422
+departement,1,18,Saint-Rambert-sur-Loire,,,42,2.a:395 2.a:420 2.a:436 2.c:425 2.c:450 2.c:466
+departement,1,18,Vannes,,,56,2.a:396 2.c:426
+departement,1,18,Meaux,,,77,2.a:397 2.c:427
+departement,1,18,Nemours,,,77,2.a:398 2.a:463 2.c:428 2.c:493
+departement,1,18,Sarlat,,,24,2.a:400 2.c:430
+departement,1,18,Mérignac,,,33,2.a:401 2.c:431
+departement,1,18,Saint-Flour,,,15,2.a:402 2.c:432
+departement,1,18,Neufchâteau,,,88,2.a:404 2.a:409 2.c:434 2.c:439
+departement,1,18,Nogent-en-Bassigny,,,52,2.a:405 2.c:435
+departement,1,18,Segré,,,49,2.a:406 2.c:436
+departement,1,18,Sillé-le-Guillaume,,,72,2.a:407 2.c:437
+departement,1,18,Vic-sur-Seille,,,57,2.a:411 2.c:441
+departement,1,18,Épinal,,,88,2.a:412 2.a:414 2.c:442 2.c:444
+departement,1,18,Orquevaux,,,52,2.a:413 2.c:443
+departement,1,18,Mansle,,,16,2.a:415 2.c:445
+departement,1,18,Mulhouse,,,68,2.a:416 2.c:446
+departement,1,18,Paray-le-Monial,,,71,2.a:417 2.a:422 2.c:447 2.c:452
+departement,1,18,Riom,,,63,2.a:418 2.c:448
+departement,1,18,Vic,,,32,2.a:421 2.c:451
+departement,1,18,Saint-Romain par Meursault,,,21,2.a:423 2.c:453
+departement,1,18,Saint-Omer,,,62,2.a:424 2.c:454
+departement,1,18,Mayenne,,,53,2.a:425 2.c:455
+departement,1,18,Nogent-le-Rotrou,,,28,2.a:427 2.c:457
+departement,1,18,Passy,,,74,2.a:429 2.c:459
+departement,1,18,Rosendaël,,,59,2.a:430 2.c:460
+departement,1,18,Roubaix,,,59,2.a:431 2.c:461
+departement,1,18,Valenciennes,,,59,2.a:432 2.c:462
+departement,1,18,Riom-Montagne,,,15,2.a:433 2.c:463
+departement,1,18,Vichy,,,3,2.a:434 2.c:464
+departement,1,18,Montréjeau,,,31,2.a:435 2.c:465
+departement,1,18,Saint-Mandé,,,94,2.a:437 2.c:467
+departement,1,18,Trévoux,,,1,2.a:438 2.c:468
+departement,1,18,Vienne,,,38,2.a:439 2.c:469
+departement,1,18,Poligny,,,39,2.a:440 2.c:470
+departement,1,18,Rumilly,,,74,2.a:444 2.c:474
+departement,1,18,Thonon-les-Bains,,,74,2.a:446 2.c:476
+departement,1,18,Moûtiers,,,73,2.a:447 2.c:477
+departement,1,18,Pont-de-l'Arche,,,27,2.a:448 2.c:478
+departement,1,18,Trouville-sur-Mer,,,14,2.a:449 2.c:479
+departement,1,18,Vernon,,,27,2.a:450 2.c:480
+departement,1,18,Nogent-sur-Seine,,,10,2.a:452 2.c:482
+departement,1,18,Saint-Agnan,,,89,2.a:453 2.c:483
+departement,1,18,Saint-Vincent-sur-Jabron,,,4,2.a:456 2.c:486
+departement,1,18,Villeneuve-lès-Avignon,,,30,2.a:457 2.c:487
+departement,1,18,Villeneuve-lès-Avignon sic pour Avignon,,,30,2.a:458 2.c:488
+departement,1,18,Pamproux,,,79,2.a:459 2.c:489
+departement,1,18,Richelieu,,,37,2.a:460 2.c:490
+departement,1,18,Saumur,,,49,2.a:462 2.c:492
+departement,1,18,Montbéliard,,,25,2.a:464 2.c:494
+departement,1,18,La Valette,,,83,2.a:468 2.c:495
+departement,1,18,La Seyne-sur-Mer,,,83,2.a:469 2.c:496
+departement,1,18,Le Vigan,,,30,2.a:470 2.a:489 2.a:495 2.c:497 2.c:516 2.c:522
+departement,1,18,Luçon,,,85,2.a:471 2.a:472 2.c:498 2.c:499
+departement,1,18,La Charité,,,58,2.a:473 2.c:500
+departement,1,18,La Charité-sur-Loire,,,58,2.a:474 2.c:501
+departement,1,18,Le Perreux,,,94,2.a:475 2.c:502
+departement,1,18,Le Creusot,,,71,2.a:476 2.a:490 2.c:503 2.c:517
+departement,1,18,Landerneau,,,29,2.a:477 2.c:504
+departement,1,18,Le Teil,,,7,2.a:478 2.c:505
+departement,1,18,L'Aigle,,,61,2.a:479 2.a:497 2.c:506 2.c:524
+departement,1,18,Laigle,,,61,2.a:480 2.c:507
+departement,1,18,Le Mesnil-Esnard,,,76,2.a:481 2.c:508
+departement,1,18,Lillebonne,,,76,2.a:482 2.c:509
+departement,1,18,Le Mans,,,72,2.a:483 2.a:496 2.a:499 2.a:506 2.c:510 2.c:523 2.c:526 2.c:533
+departement,1,18,Largentière,,,7,2.a:484 2.c:511
+departement,1,18,Le Pré Saint-Gervais,,,93,2.a:485 2.c:512
+departement,1,18,Lunel,,,34,2.a:486 2.c:513
+departement,1,18,Lamalou-les-Bains,,,34,2.a:487 2.c:514
+departement,1,18,Le Fleix,,,24,2.a:488 2.a:492 2.c:515 2.c:519
+departement,1,18,Le Boucau,,,64,2.a:491 2.a:509 2.c:518 2.c:536
+departement,1,18,La Grand'Combe,,,30,2.a:493 2.c:520
+departement,1,18,Le Puy,,,43,2.a:494 2.c:521
+departement,1,18,La Ferté-Macé,,,61,2.a:498 2.c:525
+departement,1,18,Longuyon,,,54,2.a:500 2.a:501 2.c:527 2.c:528
+departement,1,18,La Chapelle-Hugon,,,18,2.a:502 2.c:529
+departement,1,18,Le Nouvion-en-Thiérache,,,2,2.a:503 2.c:530
+departement,1,18,Lens,,,62,2.a:504 2.c:531
+departement,1,18,La Loupe,,,28,2.a:505 2.c:532
+departement,1,18,La Madeleine,,,59,2.a:507 2.c:534
+departement,1,18,La Madeleine-lez-Lille,,,59,2.a:508 2.c:535
+departement,1,18,La Clayette,,,71,2.a:510 2.c:537
+departement,1,18,Les Andelys,,,27,2.a:511 2.c:538
+departement,1,18,Louviers,,,27,2.a:512 2.c:539
+departement,1,18,La Roche-sur-Yon,,,85,2.a:513 2.a:516 2.c:540 2.c:543
+departement,1,18,Les Sables d'Olonne,,,85,2.a:514 2.c:541
+departement,1,18,La Haye-Descartes,,,37,2.a:515 2.c:542
+departement,1,18,Lezay,,,79,2.a:517 2.c:544
+city,1,18,Arles-sur-Rhône,,,Arles,2.a:522 2.b:141 2.c:914
+city,1,18,Agay,,,Saint-Raphaël,2.a:523 2.b:142 2.c:915
+city,1,18,Aire,,,Aire-sur-la-Lys,2.a:524 2.b:143 2.c:916
+city,1,18,Aix,,,Aix-en-Provence,2.a:525 2.b:144 2.c:917
+city,1,18,Aix-en-Othe,,,Aix-Villemaur-Pâlis,2.a:526 2.b:145 2.c:918
+city,1,18,Aix-en-provence,,,Aix-en-Provence,2.a:527 2.b:146 2.c:919
+city,1,18,Aix-les-Bains Savoie,,,Aix-les-Bains,2.a:528 2.b:147 2.c:920
+city,1,18,Ajacciu,,,Ajaccio,2.a:529 2.b:148 2.c:921
+city,1,18,Alais,,,Alès,2.a:530 2.b:149 2.c:922
+city,1,18,Alais puis Alès,,,Alès,2.a:531 2.b:150 2.c:923
+city,1,18,"Alais ""puis"" Alès",,,Alès,"2.a:531 2.b:150 2.c:923 (BnF spelling of Nov 2026 for ""Alais puis Alès"")"
+city,1,18,Nice = Nizza,,,Nice,"2.a:531 2.b:149 2.c:848 (BnF spelling of Nov 2026 for ""Nice"", ""Nizza"")"
+city,1,18,Algringen,,,Algrange,2.a:532 2.b:151 2.c:924
+city,1,18,Allevard-les-Bains,,,Allevard,2.a:533 2.b:152 2.c:925
+city,1,18,Ambérieu,,,Ambérieu-en-Bugey,2.a:534 2.b:153 2.c:926
+city,1,18,Amélie-les-Bains,,,Amélie-les-Bains-Palalda,2.a:535 2.b:154 2.c:927
+city,1,18,Ancenis,,,Ancenis-Saint-Géréon,2.a:536 2.b:155 2.c:928
+city,1,18,Andernos,,,Andernos-les-Bains,2.a:537 2.b:156 2.c:929
+city,1,18,Angoulème,,,Angoulême,2.a:538 2.b:157 2.c:930
+city,1,18,Anzin-lez-Valenciennes,,,Anzin,2.a:539 2.b:158 2.c:931
+city,1,18,Argenton,,,Argenton-sur-Creuse,2.a:540 2.b:159 2.c:932
+city,1,18,Argèles-Gazost,,,Argelès-Gazost,2.a:541 2.b:160 2.c:933
+city,1,18,Arvant,,,Bournoncle-Saint-Pierre,2.a:542 2.b:161 2.c:934
+city,1,18,Aubevoye,,,Le Val d'Hazey,2.a:543 2.b:162 2.c:935
+city,1,18,Aubigny,,,Aubigny-sur-Nère,2.a:544 2.b:163 2.c:936
+city,1,18,Auchy-sous-Bois,,,Auchy-au-Bois,2.a:545 2.b:164 2.c:937
+city,1,18,Auffay,,,Val-de-Scie,2.a:546 2.b:165 2.c:938
+city,1,18,Aulus,,,Aulus-les-Bains,2.a:547 2.b:166 2.c:939
+city,1,18,Aunay-sur-Odon,,,Les Monts d'Aunay,2.a:548 2.b:167 2.c:940
+city,1,18,Avesnes,,,Avesnes-sur-Helpe,2.a:549 2.b:168 2.c:941
+city,1,18,Ay,,,Aÿ-Champagne,2.a:550 2.b:169 2.c:942
+city,1,18,Gap-Charance,,,Gap,2.a:555 2.b:170 2.c:943
+city,1,18,Dom-Le-Mesnil,,,Dom-le-Mesnil,2.a:556 2.b:171 2.c:944
+city,1,18,Berck-plage,,,Berck,2.a:557 2.b:172 2.c:945
+city,1,18,Bagnoles-de-l'Orne,,,Bagnoles de l'Orne Normandie,2.a:558 2.b:173 2.c:946
+city,1,18,Bagnols,,,Bagnols-sur-Cèze,2.a:559 2.b:174 2.c:947
+city,1,18,Bagnères,,,Bagnères-de-Luchon,2.a:560 2.b:175 2.c:948
+city,1,18,Bagé-Le-Châtel,,,Bâgé-le-Châtel,2.a:562 2.b:177 2.c:950
+city,1,18,Baignes,,,Baignes-Sainte-Radegonde,2.a:563 2.b:178 2.c:951
+city,1,18,Bains-les-Bains,,,La Vôge-les-Bains,2.a:564 2.b:179 2.c:952
+city,1,18,Balan-Sedan,,,Balan,2.a:565 2.b:180 2.c:953
+city,1,18,Bar-Le-Duc,,,Bar-le-Duc,2.a:566 2.b:181 2.c:954
+city,1,18,Barbazan-les-Eaux,,,Barbazan,2.a:567 2.b:182 2.c:955
+city,1,18,Barbezieux,,,Barbezieux-Saint-Hilaire,2.a:568 2.b:183 2.c:956
+city,1,18,Barbotan-les-Bains,,,Cazaubon,2.a:569 2.b:184 2.c:957
+city,1,18,Barneville-plage,,,Barneville-Carteret,2.a:570 2.b:185 2.c:958
+city,1,18,Basse-Yutz,,,Yutz,2.a:571 2.b:186 2.c:959
+city,1,18,Baugé,,,Baugé-en-Anjou,2.a:572 2.b:187 2.c:960
+city,1,18,Baume,,,Baume-les-Dames,2.a:573 2.b:188 2.c:961
+city,1,18,Beaucaire Gard,,,Beaucaire,2.a:574 2.b:189 2.c:962
+city,1,18,Beaulieu,,,Beaulieu-sur-Mer,2.a:575 2.b:190 2.c:963
+city,1,18,Beaulieu Auch,,,Auch,2.a:576 2.b:191 2.c:964
+city,1,18,Beaulieu Mandeure,,,Mandeure,2.a:577 2.b:192 2.c:965
+city,1,18,Beaulieu-Mandeure,,,Mandeure,2.a:578 2.b:193 2.c:966
+city,1,18,Beaulieu-sur-mer,,,Beaulieu-sur-Mer,2.a:579 2.b:194 2.c:967
+city,1,18,Beaumont Puy-de-Dôme,,,Beaumont,2.a:580 2.b:195 2.c:968
+city,1,18,Beaupréau,,,Beaupréau-en-Mauges,2.a:581 2.b:196 2.c:969
+city,1,18,Bellegarde,,,Valserhône,2.a:582 2.b:197 2.c:970
+city,1,18,Bellerive,,,Bellerive-sur-Allier,2.a:583 2.b:198 2.c:971
+city,1,18,Belleville-sur-Saône,,,Belleville-en-Beaujolais,2.a:584 2.b:199 2.c:972
+city,1,18,Bellevue par Limanton,,,Limanton,2.a:585 2.b:200 2.c:973
+city,1,18,Belvès,,,Pays de Belvès,2.a:586 2.b:201 2.c:974
+city,1,18,Bernay-de-l'Eure,,,Bernay,2.a:587 2.b:202 2.c:975
+city,1,18,Berre-des-Alpes,,,Berre-les-Alpes,2.a:588 2.b:203 2.c:976
+city,1,18,Besiès,,,Béziers,2.a:589 2.b:204 2.c:977
+city,1,18,Bitsch,,,Bitche,2.a:590 2.b:205 2.c:978
+city,1,18,Blanc-Misseron,,,Quiévrechain,2.a:591 2.b:206 2.c:979
+city,1,18,Bois-d'Oingt,,,Val d'Oingt,2.a:592 2.b:207 2.c:980
+city,1,18,Bordeaux-Bastide,,,Bordeaux,2.a:593 2.b:208 2.c:981
+city,1,18,Bosc-Roger-en-Roumois,,,Bosroumois,2.a:594 2.b:209 2.c:982
+city,1,18,Boulay,,,Boulay-Moselle,2.a:595 2.b:210 2.c:983
+city,1,18,Boulogne,,,Boulogne-sur-Mer,2.a:596 2.b:211 2.c:984
+city,1,18,Boulogne-sur-Seine,,,Boulogne-Billancourt,2.a:597 2.b:212 2.c:985
+city,1,18,Boulogne-sur-mer,,,Boulogne-sur-Mer,2.a:598 2.b:213 2.c:986
+city,1,18,Bourdeaux,,,Bordeaux,2.a:599 2.b:214 2.c:987
+city,1,18,Bourg,,,Bourg-en-Bresse,2.a:600 2.b:215 2.c:988
+city,1,18,Bourg-sur-Gironde,,,Bourg,2.a:601 2.b:216 2.c:989
+city,1,18,Bourgoin,,,Bourgoin-Jallieu,2.a:602 2.b:217 2.c:990
+city,1,18,Brantôme,,,Brantôme en Périgord,2.a:603 2.b:218 2.c:991
+city,1,18,Breteuil-sur-Iton,,,Breteuil,2.a:604 2.b:219 2.c:992
+city,1,18,Briançon-Sainte-Catherine,,,Briançon,2.a:605 2.b:220 2.c:993
+city,1,18,Bricquebec,,,Bricquebec-en-Cotentin,2.a:606 2.b:221 2.c:994
+city,1,18,Brienne-Napoléon,,,Brienne-le-Château,2.a:607 2.b:222 2.c:995
+city,1,18,Brienon,,,Brienon-sur-Armançon,2.a:608 2.b:223 2.c:996
+city,1,18,Briey,,,Val de Briey,2.a:609 2.b:224 2.c:997
+city,1,18,Brignogan,,,Plounéour-Brignogan-plages,2.a:610 2.b:225 2.c:998
+city,1,18,Brioux,,,Brioux-sur-Boutonne,2.a:611 2.b:226 2.c:999
+city,1,18,Brive,,,Brive-la-Gaillarde,2.a:612 2.b:227 2.c:1000
+city,1,18,Bruay,,,Bruay-la-Buissière,2.a:613 2.b:228 2.c:1001
+city,1,18,Bruay-en-Artois,,,Bruay-la-Buissière,2.a:614 2.b:229 2.c:1002
+city,1,18,Bully-Liévin,,,Bully-les-Mines,2.a:615 2.b:230 2.c:1003
+city,1,18,Cadillac,,,Cadillac-sur-Garonne,2.a:616 2.b:231 2.c:1004
+city,1,18,Cagnes,,,Cagnes-sur-Mer,2.a:617 2.b:232 2.c:1005
+city,1,18,Camaret,,,Camaret-sur-Mer,2.a:618 2.b:233 2.c:1006
+city,1,18,Cambo,,,Cambo-les-Bains,2.a:619 2.b:234 2.c:1007
+city,1,18,Canteleu-Lambersart,,,Lambersart,2.a:620 2.b:235 2.c:1008
+city,1,18,Cany,,,Cany-Barville,2.a:621 2.b:236 2.c:1009
+city,1,18,Capbreton-sur-Mer,,,Capbreton,2.a:622 2.b:237 2.c:1010
+city,1,18,Capdenac,,,Capdenac-Gare,2.a:623 2.b:238 2.c:1011
+city,1,18,Capvern-les-Bains,,,Capvern,2.a:624 2.b:239 2.c:1012
+city,1,18,Carentan,,,Carentan-les-Marais,2.a:625 2.b:240 2.c:1013
+city,1,18,Carhaix,,,Carhaix-Plouguer,2.a:626 2.b:241 2.c:1014
+city,1,18,Carnac-Plage,,,Carnac,2.a:627 2.b:242 2.c:1015
+city,1,18,Castel-Sarrasin,,,Castelsarrasin,2.a:628 2.b:243 2.c:1016
+city,1,18,Castillon-sur-Dordogne,,,Castillon-la-Bataille,2.a:629 2.b:244 2.c:1017
+city,1,18,Caudebec-en-Caux,,,Rives-en-Seine,2.a:630 2.b:245 2.c:1018
+city,1,18,Caudéran,,,Bordeaux,2.a:631 2.b:246 2.c:1019
+city,1,18,Caudéran-Bordeaux,,,Bordeaux,2.a:632 2.b:247 2.c:1020
+city,1,18,Cazouls-les-Béziers,,,Cazouls-lès-Béziers,2.a:633 2.b:248 2.c:1021
+city,1,18,Cels par Parnac,,,Parnac,2.a:634 2.b:249 2.c:1022
+city,1,18,Chaalons,,,Châlons-en-Champagne,2.a:635 2.b:250 2.c:1023
+city,1,18,Chambley,,,Chambley-Bussières,2.a:636 2.b:251 2.c:1024
+city,1,18,Charbonnières,,,Charbonnières-les-Bains,2.a:637 2.b:252 2.c:1025
+city,1,18,Charente,,,Angoulême,2.a:638 2.b:253 2.c:1026
+city,1,18,Charleville,,,Charleville-Mézières,2.a:639 2.b:254 2.c:1027
+city,1,18,Charleville-Méziéres,,,Charleville-Mézières,2.a:640 2.b:255 2.c:1028
+city,1,18,Chasseneuil,,,Chasseneuil-sur-Bonnieure,2.a:641 2.b:256 2.c:1029
+city,1,18,Chateaubriant,,,Châteaubriant,2.a:642 2.b:257 2.c:1030
+city,1,18,Chaudesaigues,,,Chaudes-Aigues,2.a:643 2.b:258 2.c:1031
+city,1,18,Chavannes,,,Chavannes-sur-Reyssouze,2.a:644 2.b:259 2.c:1032
+city,1,18,Cherbourg,,,Cherbourg-en-Cotentin,2.a:645 2.b:260 2.c:1033
+city,1,18,Châlon-sur-Saône,,,Chalon-sur-Saône,2.a:646 2.b:261 2.c:1034
+city,1,18,Châlons,,,Châlons-en-Champagne,2.a:647 2.b:262 2.c:1035
+city,1,18,Châlons-sur-Marne,,,Châlons-en-Champagne,2.a:648 2.b:263 2.c:1036
+city,1,18,Château-Chinon,,,Château-Chinon (Ville),2.a:649 2.b:264 2.c:1037
+city,1,18,Château-Gontier,,,Château-Gontier-sur-Mayenne,2.a:650 2.b:265 2.c:1038
+city,1,18,Château-Roux,,,Châteauroux,2.a:651 2.b:266 2.c:1039
+city,1,18,Château-d'Olonne,,,Les Sables-d'Olonne,2.a:652 2.b:267 2.c:1040
+city,1,18,Château-du-Loir,,,Montval-sur-Loir,2.a:653 2.b:268 2.c:1041
+city,1,18,Châteauneuf,,,Châteauneuf-en-Thymerais,2.a:654 2.b:269 2.c:1042
+city,1,18,Châteaurenard-de-Provence,,,Châteaurenard,2.a:655 2.b:270 2.c:1043
+city,1,18,Châtelaillon,,,Châtelaillon-Plage,2.a:656 2.b:271 2.c:1044
+city,1,18,Châtelguyon,,,Châtel-Guyon,2.a:657 2.b:272 2.c:1045
+city,1,18,Châtillon,,,Châtillon-sur-Seine,2.a:658 2.b:273 2.c:1046
+city,1,18,Cierp,,,Cierp-Gaud,2.a:659 2.b:274 2.c:1047
+city,1,18,Clairvivre par Salagnac,,,Salagnac,2.a:660 2.b:275 2.c:1048
+city,1,18,Clermont,,,Clermont-Ferrand,2.a:661 2.b:276 2.c:1049
+city,1,18,Clermont-L'Hérault,,,Clermont-l'Hérault,2.a:662 2.b:277 2.c:1050
+city,1,18,Cloyes,,,Cloyes-les-Trois-Rivières,2.a:663 2.b:278 2.c:1051
+city,1,18,Cloyes-sur-le-Loir,,,Cloyes-les-Trois-Rivières,2.a:664 2.b:279 2.c:1052
+city,1,18,Conches,,,Conches-en-Ouche,2.a:665 2.b:280 2.c:1053
+city,1,18,Condé,,,Condé-sur-l'Escaut,2.a:666 2.b:281 2.c:1054
+city,1,18,Condé-sur-Noireau,,,Condé-en-Normandie,2.a:667 2.b:282 2.c:1055
+city,1,18,Contres,,,Le Controis-en-Sologne,2.a:668 2.b:283 2.c:1056
+city,1,18,Corbeil,,,Corbeil-Essonnes,2.a:669 2.b:284 2.c:1057
+city,1,18,Cosne,,,Cosne-Cours-sur-Loire,2.a:670 2.b:285 2.c:1058
+city,1,18,Cosne-sur-Loire,,,Cosne-Cours-sur-Loire,2.a:671 2.b:286 2.c:1059
+city,1,18,Coudray-Plessé,,,Le Coudray,2.a:672 2.b:287 2.c:1060
+city,1,18,Couhé-Vérac,,,Valence-en-Poitou,2.a:673 2.b:288 2.c:1061
+city,1,18,Coutainville,,,Agon-Coutainville,2.a:674 2.b:289 2.c:1062
+city,1,18,Craponne,,,Craponne-sur-Arzon,2.a:675 2.b:290 2.c:1063
+city,1,18,Cravant,,,Deux Rivières,2.a:676 2.b:291 2.c:1064
+city,1,18,Cravant-Bazarnes,,,Deux Rivières,2.a:677 2.b:292 2.c:1065
+city,1,18,Crussol,,,Saint-Péray,2.a:678 2.b:293 2.c:1066
+city,1,18,Crécy-en-Brie,,,Crécy-la-Chapelle,2.a:679 2.b:294 2.c:1067
+city,1,18,Curcy,,,Thury-Harcourt-le-Hom,2.a:680 2.b:295 2.c:1068
+city,1,18,Cuse,,,Cuse-et-Adrisans,2.a:681 2.b:296 2.c:1069
+city,1,18,Cusset-Vichy,,,Cusset,2.a:682 2.b:297 2.c:1070
+city,1,18,Cuxac d'Aude,,,Cuxac-d'Aude,2.a:683 2.b:298 2.c:1071
+city,1,18,Côtes-du-Nord,,,Saint-Brieuc,2.a:684 2.b:299 2.c:1072
+city,1,18,Damery-Brunet,,,Damery,2.a:685 2.b:300 2.c:1073
+city,1,18,Dammartin,,,Dammartin-en-Goële,2.a:686 2.b:301 2.c:1074
+city,1,18,Damville,,,Mesnils-sur-Iton,2.a:687 2.b:302 2.c:1075
+city,1,18,Darnétal-lès-Rouen,,,Darnétal,2.a:688 2.a:689 2.b:303 2.b:304 2.c:1076 2.c:1077
+city,1,18,Demophilopolis,,,Rennes,2.a:690 2.b:305 2.c:1078
+city,1,18,Diedenhofen,,,Thionville,2.a:691 2.b:306 2.c:1079
+city,1,18,Digne,,,Digne-les-Bains,2.a:692 2.b:307 2.c:1080
+city,1,18,Dives,,,Dives-sur-Mer,2.a:693 2.b:308 2.c:1081
+city,1,18,Dol,,,Dol-de-Bretagne,2.a:694 2.b:309 2.c:1082
+city,1,18,Domfront,,,Domfront en Poiraie,2.a:695 2.b:310 2.c:1083
+city,1,18,Domrémy,,,Domrémy-la-Pucelle,2.a:696 2.b:311 2.c:1084
+city,1,18,Donville près Granville,,,Donville-les-Bains,2.a:697 2.b:312 2.c:1085
+city,1,18,Dordogne,,,Périgueux,2.a:698 2.b:313 2.c:1086
+city,1,18,Dorignies-lès-Douai,,,Douai,2.a:699 2.b:314 2.c:1087
+city,1,18,Doulon,,,Nantes,2.a:700 2.b:315 2.c:1088
+city,1,18,Dôle,,,Dole,2.a:701 2.b:316 2.c:1089
+city,1,18,Ecommoy,,,Écommoy,2.a:702 2.b:317 2.c:1090
+city,1,18,Ecoyeux,,,Écoyeux,2.a:703 2.b:318 2.c:1091
+city,1,18,Elbeuf-sur-Seine,,,Elbeuf,2.a:704 2.b:319 2.c:1092
+city,1,18,Eleu-dit-Leauwette,,,Éleu-dit-Leauwette,2.a:705 2.b:320 2.c:1093
+city,1,18,Ensuès,,,Ensuès-la-Redonne,2.a:706 2.b:321 2.c:1094
+city,1,18,Epernay,,,Épernay,2.a:707 2.b:322 2.c:1095
+city,1,18,Etaples,,,Étaples,2.a:708 2.b:323 2.c:1096
+city,1,18,Evreux,,,Évreux,2.a:709 2.b:324 2.c:1097
+city,1,18,Faches,,,Faches-Thumesnil,2.a:710 2.b:325 2.c:1098
+city,1,18,Faucogney,,,Faucogney-et-la-Mer,2.a:711 2.b:326 2.c:1099
+city,1,18,Fauville,,,Terres-de-Caux,2.a:712 2.b:327 2.c:1100
+city,1,18,Fives-Lille,,,Lille,2.a:713 2.b:328 2.c:1101
+city,1,18,Flacé-les-Mâcon,,,Mâcon,2.a:714 2.b:329 2.c:1102
+city,1,18,Flers-de-l'Orne,,,Flers,2.a:715 2.b:330 2.c:1103
+city,1,18,Flers-lez-Lille,,,Villeneuve-d'Ascq,2.a:716 2.b:331 2.c:1104
+city,1,18,Fleurac par Mérignac,,,Fleurac,2.a:717 2.b:332 2.c:1105
+city,1,18,Florac,,,Florac Trois Rivières,2.a:718 2.b:333 2.c:1106
+city,1,18,Fontenay,,,Fontenay-le-Comte,2.a:719 2.b:334 2.c:1107
+city,1,18,Fontenay le Comte,,,Fontenay-le-Comte,2.a:720 2.b:335 2.c:1108
+city,1,18,Fontgombaud,,,Fontgombault,2.a:721 2.b:336 2.c:1109
+city,1,18,Fournes,,,Fournes-en-Weppes,2.a:722 2.b:337 2.c:1110
+city,1,18,Fragny-près-Autun,,,Autun,2.a:723 2.b:338 2.c:1111
+city,1,18,Francardo,,,Omessa,2.a:724 2.b:339 2.c:1112
+city,1,18,Freyming,,,Freyming-Merlebach,2.a:725 2.b:340 2.c:1113
+city,1,18,Fromentine La Barre-de-Monts,,,La Barre-de-Monts,2.a:726 2.b:341 2.c:1114
+city,1,18,Fumades-les-Bains,,,Allègre-les-Fumades,2.a:727 2.b:342 2.c:1115
+city,1,18,Gaillac-sur-Tarn,,,Gaillac,2.a:728 2.b:343 2.c:1116
+city,1,18,Gazinet,,,Cestas,2.a:729 2.b:344 2.c:1117
+city,1,18,Gennes-sur-Seiches,,,Gennes-sur-Seiche,2.a:730 2.b:345 2.c:1118
+city,1,18,Givors-Montrond,,,Givors,2.a:731 2.b:346 2.c:1119
+city,1,18,Glane près Saint-Junien,,,Saint-Junien,2.a:732 2.b:347 2.c:1120
+city,1,18,Golfe-Juan,,,Vallauris,2.a:733 2.b:348 2.c:1121
+city,1,18,Gondrecourt area,,,Gondrecourt-le-Château,2.a:734 2.b:349 2.c:1122
+city,1,18,Grand-Pressigny,,,Le Grand-Pressigny,2.a:735 2.b:350 2.c:1123
+city,1,18,Grand-Quevilly,,,Le Grand-Quevilly,2.a:736 2.b:351 2.c:1124
+city,1,18,Grange-le-Bocage,,,Saint-Florentin,2.a:737 2.b:352 2.c:1125
+city,1,18,Graville,,,Le Havre,2.a:738 2.b:353 2.c:1126
+city,1,18,Graville-L'Eure,,,Le Havre,2.a:739 2.b:354 2.c:1127
+city,1,18,Gross-Moyeuvre,,,Moyeuvre-Grande,2.a:740 2.b:355 2.c:1128
+city,1,18,Gujan,,,Gujan-Mestras,2.a:741 2.b:356 2.c:1129
+city,1,18,Hauteville-Lompnes,,,Plateau d'Hauteville,2.a:742 2.b:357 2.c:1130
+city,1,18,Hellemmes,,,Lille,2.a:743 2.b:358 2.c:1131
+city,1,18,Hellemmes-Lille,,,Lille,2.a:744 2.b:359 2.c:1132
+city,1,18,Hellocourt,,,Maizières-lès-Vic,2.a:745 2.b:360 2.c:1133
+city,1,18,Hendaya,,,Hendaye,2.a:746 2.b:361 2.c:1134
+city,1,18,Hendaye-Plage,,,Hendaye,2.a:747 2.b:362 2.c:1135
+city,1,18,Hossegor,,,Soorts-Hossegor,2.a:748 2.b:363 2.c:1136
+city,1,18,Hunon près Noyant,,,Noyant,2.a:749 2.b:364 2.c:1137
+city,1,18,Hénin-Liétard,,,Hénin-Beaumont,2.a:750 2.b:365 2.c:1138
+city,1,18,Ile-Rousse,,,L'Île-Rousse,2.a:751 2.b:366 2.c:1139
+city,1,18,Isigny,14,,Isigny-sur-Mer,2.a:752 2.b:367 2.c:1140
+city,1,18,Isigny,50,,Isigny-le-Buat,2.a:753 2.b:368 2.c:1141
+city,1,18,Jallieu,,,Bourgoin-Jallieu,2.a:754 2.b:369 2.c:1142
+city,1,18,Joeuf,,,Jœuf,2.a:755 2.b:370 2.c:1143
+city,1,18,Joeuf-Homécourt,,,Jœuf,2.a:756 2.b:371 2.c:1144
+city,1,18,Jougne-le-Faubourg,,,Jougne,2.a:757 2.b:372 2.c:1145
+city,1,18,Juan-Les-Pins,,,Antibes,2.a:758 2.b:373 2.c:1146
+city,1,18,Juan-les-Pins,,,Antibes,2.a:759 2.b:374 2.c:1147
+city,1,18,Juvisy,,,Juvisy-sur-Orge,2.a:760 2.b:375 2.c:1148
+city,1,18,Magagnosc,,,Grasse,2.a:764 2.b:376 2.c:1149
+city,1,18,Malesherbes,,,Le Malesherbois,2.a:765 2.b:377 2.c:1150
+city,1,18,Malo-Terminus,,,Dunkerque,2.a:766 2.b:378 2.c:1151
+city,1,18,Malo-les-Bains,,,Dunkerque,2.a:767 2.b:379 2.c:1152
+city,1,18,Malroy par Dammartin-sur-Meuse,,,Dammartin-sur-Meuse,2.a:768 2.b:380 2.c:1153
+city,1,18,Malzéville-Nancy,,,Malzéville,2.a:769 2.b:381 2.c:1154
+city,1,18,Mansle,,,Mansle-les-Fontaines,2.a:770 2.b:382 2.c:1155
+city,1,18,Marennes,,,Marennes-Hiers-Brouage,2.a:771 2.b:383 2.c:1156
+city,1,18,Mareuil-sur-Ay,,,Aÿ-Champagne,2.a:772 2.b:384 2.c:1157
+city,1,18,Mareuil-sur-Belle,,,Mareuil en Périgord,2.a:773 2.b:385 2.c:1158
+city,1,18,Massalaz Chambéry,,,Chambéry,2.a:774 2.b:386 2.c:1159
+city,1,18,Mauléon,,,Mauléon-Licharre,2.a:775 2.b:387 2.c:1160
+city,1,18,Mazardie,,,Boulazac Isle Manoire,2.a:776 2.b:388 2.c:1161
+city,1,18,Merlebach,,,Freyming-Merlebach,2.a:777 2.b:389 2.c:1162
+city,1,18,Metz-Queuleu,,,Metz,2.a:778 2.b:390 2.c:1163
+city,1,18,Metz-Sablon,,,Metz,2.a:779 2.b:391 2.c:1164
+city,1,18,Miramont,,,Miramont-de-Guyenne,2.a:780 2.b:392 2.c:1165
+city,1,18,Mohon,,,Charleville-Mézières,2.a:781 2.b:393 2.c:1166
+city,1,18,Mons,,,Mons-en-Barœul,2.a:782 2.b:394 2.c:1167
+city,1,18,Mont-de Marsan,,,Mont-de-Marsan,2.a:783 2.b:395 2.c:1168
+city,1,18,Mont-sous-les-Côtes,,,Bonzée,2.a:784 2.b:396 2.c:1169
+city,1,18,Montalivet,,,Vendays-Montalivet,2.a:785 2.b:397 2.c:1170
+city,1,18,Montereau,,,Montereau-Fault-Yonne,2.a:786 2.b:398 2.c:1171
+city,1,18,Montferrand,,,Clermont-Ferrand,2.a:787 2.b:399 2.c:1172
+city,1,18,Montfort,,,Montfort-sur-Meu,2.a:788 2.b:400 2.c:1173
+city,1,18,Montgaillard,,,Montgailhard,2.a:789 2.b:401 2.c:1174
+city,1,18,Montignac,,,Montignac-Lascaux,2.a:790 2.b:402 2.c:1175
+city,1,18,Montignac-sur-Charente,,,Montignac-Charente,2.a:791 2.b:403 2.c:1176
+city,1,18,Montpon-sur-l'Isle,,,Montpon-Ménestérol,2.a:792 2.b:404 2.c:1177
+city,1,18,Montreuil,,,Montreuil-sur-Mer,2.a:793 2.b:405 2.c:1178
+city,1,18,Montreuil sur-mer,,,Montreuil-sur-Mer,2.a:794 2.b:406 2.c:1179
+city,1,18,Montreuil-sur-mer,,,Montreuil-sur-Mer,2.a:795 2.b:407 2.c:1180
+city,1,18,Montrevel,,,Montrevel-en-Bresse,2.a:796 2.b:408 2.c:1181
+city,1,18,Morcenx,,,Morcenx-la-Nouvelle,2.a:797 2.b:409 2.c:1182
+city,1,18,Moret,,,Moret-Loing-et-Orvanne,2.a:798 2.b:410 2.c:1183
+city,1,18,Moret-sur-Loing,,,Moret-Loing-et-Orvanne,2.a:799 2.b:411 2.c:1184
+city,1,18,Morez,,,Hauts de Bienne,2.a:800 2.b:412 2.c:1185
+city,1,18,Morez-du-Jura,,,Hauts de Bienne,2.a:801 2.b:413 2.c:1186
+city,1,18,Mortagne,,,Mortagne-au-Perche,2.a:802 2.b:414 2.c:1187
+city,1,18,Mortain,,,Mortain-Bocage,2.a:803 2.b:415 2.c:1188
+city,1,18,Moulicent,,,Longny les Villages,2.a:804 2.b:416 2.c:1189
+city,1,18,Moulins Allier,,,Moulins,2.a:805 2.b:417 2.c:1190
+city,1,18,Moulins-les-Metz,,,Moulins-lès-Metz,2.a:806 2.b:418 2.c:1191
+city,1,18,Moulins-sur-Allier,,,Moulins,2.a:807 2.b:419 2.c:1192
+city,1,18,Mountalba,,,Montauban,2.a:808 2.b:420 2.c:1193
+city,1,18,Mézières,,,Charleville-Mézières,2.a:809 2.b:421 2.c:1194
+city,1,18,Mörchingen,,,Morhange,2.a:810 2.b:422 2.c:1195
+city,1,18,Nantes-Chantenay,,,Nantes,2.a:811 2.b:423 2.c:1196
+city,1,18,Narbonne-Plage,,,Narbonne,2.a:812 2.b:424 2.c:1197
+city,1,18,Neufchâtel,,,Neufchâtel-en-Bray,2.a:813 2.b:425 2.c:1198
+city,1,18,Neuville,,,Neuville-lès-Decize,2.a:814 2.b:426 2.c:1199
+city,1,18,Neuville-lès-Dieppe,,,Dieppe,2.a:815 2.b:427 2.c:1200
+city,1,18,Nieul-Le-Dolent,,,Nieul-le-Dolent,2.a:816 2.b:428 2.c:1201
+city,1,18,Nimes,,,Nîmes,2.a:817 2.b:429 2.c:1202
+city,1,18,Nissa,,,Nice,2.a:818 2.b:430 2.c:1203
+city,1,18,Noeux-les-Mines,,,Nœux-les-Mines,2.a:819 2.b:431 2.c:1204
+city,1,18,Nogent-Le-Rotrou,,,Nogent-le-Rotrou,2.a:820 2.b:432 2.c:1205
+city,1,18,Notre-Dame de Celles Celles-sur-Belle,,,Celles-sur-Belle,2.a:821 2.b:433 2.c:1206
+city,1,18,Notre-Dame-de-Gravenchon,,,Port-Jérôme-sur-Seine,2.a:822 2.b:434 2.c:1207
+city,1,18,Nouzon,,,Nouzonville,2.a:823 2.b:435 2.c:1208
+city,1,18,Noyant,,,Noyant-Villages,2.a:824 2.b:436 2.c:1209
+city,1,18,Noyen,,,Noyen-sur-Sarthe,2.a:825 2.b:437 2.c:1210
+city,1,18,Oloron,,,Oloron-Sainte-Marie,2.a:826 2.b:438 2.c:1211
+city,1,18,On active service in France Saint-Jean-de-Monts,,,Saint-Jean-de-Monts,2.a:827 2.b:439 2.c:1212
+city,1,18,Oucques,,,Oucques La Nouvelle,2.a:828 2.b:440 2.c:1213
+city,1,18,Paimboeuf,,,Paimbœuf,2.a:829 2.b:441 2.c:1214
+city,1,18,Palalda,,,Amélie-les-Bains-Palalda,2.a:830 2.b:442 2.c:1215
+city,1,18,Paramé,,,Saint-Malo,2.a:831 2.b:443 2.c:1216
+city,1,18,Passage-d'Agen,,,Le Passage,2.a:832 2.b:444 2.c:1217
+city,1,18,Perpezac,,,Perpezac-le-Noir,2.a:833 2.b:445 2.c:1218
+city,1,18,Perpinyà,,,Perpignan,2.a:834 2.b:446 2.c:1219
+city,1,18,Petit-Fort-Philippe,,,Grand-Fort-Philippe,2.a:835 2.b:447 2.c:1220
+city,1,18,Petit-Quevilly,,,Le Petit-Quevilly,2.a:836 2.b:448 2.c:1221
+city,1,18,Pierrefeu,,,Pierrefeu-du-Var,2.a:837 2.b:449 2.c:1222
+city,1,18,Pinasson,,,Cusset,2.a:838 2.b:450 2.c:1223
+city,1,18,Plestin,,,Plestin-les-Grèves,2.a:839 2.b:451 2.c:1224
+city,1,18,Pleudihen,,,Pleudihen-sur-Rance,2.a:840 2.b:452 2.c:1225
+city,1,18,Plombières,,,Plombières-les-Bains,2.a:841 2.b:453 2.c:1226
+city,1,18,Pont-Château sic pour Pontchâteau,,,Pontchâteau,2.a:842 2.b:454 2.c:1227
+city,1,18,Pont-St-Esprit,,,Pont-Saint-Esprit,2.a:843 2.b:455 2.c:1228
+city,1,18,Pontaillac,,,Royan,2.a:844 2.b:456 2.c:1229
+city,1,18,Pontcharra-sur-Bréda,,,Pontcharra,2.a:845 2.b:457 2.c:1230
+city,1,18,Port-Bail,,,Port-Bail-sur-Mer,2.a:846 2.b:458 2.c:1231
+city,1,18,Pouancé,,,Ombrée d'Anjou,2.a:847 2.b:459 2.c:1232
+city,1,18,Pougues,,,Pougues-les-Eaux,2.a:848 2.b:460 2.c:1233
+city,1,18,Prapic-d'Orcières,,,Orcières,2.a:849 2.b:461 2.c:1234
+city,1,18,Prats-de-Mollo,,,Prats-de-Mollo-la-Preste,2.a:850 2.b:462 2.c:1235
+city,1,18,Puygaillard,,,Puygaillard-de-Quercy,2.a:851 2.b:463 2.c:1236
+city,1,18,Pyla-sur-Mer,,,La Teste-de-Buch,2.a:852 2.b:464 2.c:1237
+city,1,18,Quiers,,,Quiers-sur-Bezonde,2.a:853 2.b:465 2.c:1238
+city,1,18,Raon-l'Etape,,,Raon-l'Étape,2.a:854 2.b:466 2.c:1239
+city,1,18,Rehon,,,Réhon,2.a:855 2.b:467 2.c:1240
+city,1,18,Riom-Montagne,,,Riom-ès-Montagnes,2.a:856 2.b:468 2.c:1241
+city,1,18,Rioupéroux,,,Livet-et-Gavet,2.a:857 2.b:469 2.c:1242
+city,1,18,Rivière,,,Tence,2.a:858 2.b:470 2.c:1243
+city,1,18,Roche-sur-Vanon,,,Roche-et-Raucourt,2.a:859 2.b:471 2.c:1244
+city,1,18,Rochefort-sur-Mer,,,Rochefort,2.a:860 2.b:472 2.c:1245
+city,1,18,Romans,,,Romans-sur-Isère,2.a:861 2.b:473 2.c:1246
+city,1,18,Romorantin,,,Romorantin-Lanthenay,2.a:862 2.b:474 2.c:1247
+city,1,18,Rosendaël,,,Dunkerque,2.a:863 2.b:475 2.c:1248
+city,1,18,Saargemünd,,,Sarreguemines,2.a:864 2.b:476 2.c:1249
+city,1,18,Sables-d'Olonne,,,Les Sables-d'Olonne,2.a:865 2.b:477 2.c:1250
+city,1,18,Sablé,,,Sablé-sur-Sarthe,2.a:866 2.b:478 2.c:1251
+city,1,18,Saint- Amand,,,Saint-Amand-Montrond,2.a:867 2.b:479 2.c:1252
+city,1,18,Saint- Aubin-lès-Elbeuf,,,Saint-Aubin-lès-Elbeuf,2.a:868 2.b:480 2.c:1253
+city,1,18,Saint-Amand,,,Saint-Amand-Montrond,2.a:869 2.b:481 2.c:1254
+city,1,18,Saint-Auban,,,Château-Arnoux-Saint-Auban,2.a:871 2.b:483 2.c:1256
+city,1,18,Saint-Barthélémy-de-Vals,,,Saint-Barthélemy-de-Vals,2.a:872 2.b:484 2.c:1257
+city,1,18,Saint-Benoît par Rambervillers,,,Rambervillers,2.a:873 2.b:485 2.c:1258
+city,1,18,Saint-Bertrand de Comminges,,,Saint-Bertrand-de-Comminges,2.a:874 2.b:486 2.c:1259
+city,1,18,Saint-Brice-en-Coglès,,,Maen Roch,2.a:875 2.b:487 2.c:1260
+city,1,18,Saint-Brévin-les-Pins,,,Saint-Brevin-les-Pins,2.a:876 2.b:488 2.c:1261
+city,1,18,Saint-Christophe-la-Couperie,,,Orée d'Anjou,2.a:877 2.b:489 2.c:1262
+city,1,18,Saint-Cyr,,,Saint-Cyr-au-Mont-d'Or,2.a:878 2.b:490 2.c:1263
+city,1,18,Saint-Césaire-lès-Nîmes,,,Nîmes,2.a:879 2.b:491 2.c:1264
+city,1,18,Saint-Denis d'Oléron,,,Saint-Denis-d'Oléron,2.a:880 2.b:492 2.c:1265
+city,1,18,Saint-Didier-les-Bains,,,Saint-Didier,2.a:881 2.b:493 2.c:1266
+city,1,18,Saint-Dier,,,Saint-Dier-d'Auvergne,2.a:882 2.b:494 2.c:1267
+city,1,18,Saint-Dié,,,Saint-Dié-des-Vosges,2.a:883 2.b:495 2.c:1268
+city,1,18,Saint-Fortunat,,,Saint-Fortunat-sur-Eyrieux,2.a:884 2.b:496 2.c:1269
+city,1,18,Saint-Germain Lembron,,,Saint-Germain-Lembron,2.a:885 2.b:497 2.c:1270
+city,1,18,Saint-Germain-lès-Avallon,,,Saint-Germain-des-Champs,2.a:886 2.b:498 2.c:1271
+city,1,18,Saint-Gilles-du-Gard,,,Saint-Gilles,2.a:887 2.b:499 2.c:1272
+city,1,18,Saint-Gilles-sur-Vie,,,Saint-Gilles-Croix-de-Vie,2.a:888 2.b:500 2.c:1273
+city,1,18,Saint-Jean d'Angély,,,Saint-Jean-d'Angély,2.a:889 2.b:501 2.c:1274
+city,1,18,Saint-Jean-d'Angely,,,Saint-Jean-d'Angély,2.a:890 2.b:502 2.c:1275
+city,1,18,Saint-Jean-du-Var,,,Toulon,2.a:891 2.b:503 2.c:1276
+city,1,18,Saint-Julien,,,Saint-Julien-Mont-Denis,2.a:892 2.b:504 2.c:1277
+city,1,18,Saint-Laurent,,,Saint-Laurent-l'Abbaye,2.a:893 2.b:505 2.c:1278
+city,1,18,Saint-Laurent-de-Médoc,,,Saint-Laurent-Médoc,2.a:894 2.b:506 2.c:1279
+city,1,18,Saint-Laurent-du-Médoc,,,Saint-Laurent-Médoc,2.a:895 2.b:507 2.c:1280
+city,1,18,Saint-Lo,,,Saint-Lô,2.a:896 2.b:508 2.c:1281
+city,1,18,Saint-Loup,,,Saint-Loup-sur-Semouse,2.a:897 2.b:509 2.c:1282
+city,1,18,Saint-Léonard de Noblat,,,Saint-Léonard-de-Noblat,2.a:898 2.b:510 2.c:1283
+city,1,18,Saint-Maixent,,,Saint-Maixent-l'École,2.a:899 2.b:511 2.c:1284
+city,1,18,Saint-Marc,,,Brest,2.a:900 2.b:512 2.c:1285
+city,1,18,Saint-Mars-la-Jaille,,,Vallons-de-l'Erdre,2.a:901 2.b:513 2.c:1286
+city,1,18,Saint-Martin,,,Saint-Martin-de-Ré,2.a:902 2.b:514 2.c:1287
+city,1,18,Saint-Martin de Ré,,,Saint-Martin-de-Ré,2.a:903 2.b:515 2.c:1288
+city,1,18,Saint-Nazaire-sur-Loire,,,Saint-Nazaire,2.a:904 2.b:516 2.c:1289
+city,1,18,Saint-Nectaire-le-Bas,,,Saint-Nectaire,2.a:905 2.b:517 2.c:1290
+city,1,18,Saint-Nicolas,,,Saint-Nicolas-de-Port,2.a:906 2.b:518 2.c:1291
+city,1,18,Saint-Pair,,,Saint-Pair-sur-Mer,2.a:907 2.b:519 2.c:1292
+city,1,18,Saint-Pierre-les-Martigues,,,Martigues,2.a:908 2.b:520 2.c:1293
+city,1,18,Saint-Pierre-lès-Calais,,,Calais,2.a:909 2.b:521 2.c:1294
+city,1,18,Saint-Pierre-sur-Dives,,,Saint-Pierre-en-Auge,2.a:910 2.b:522 2.c:1295
+city,1,18,Saint-Pol,,,Saint-Pol-sur-Ternoise,2.a:911 2.b:523 2.c:1296
+city,1,18,Saint-Pol-sur-Mer,,,Dunkerque,2.a:912 2.b:524 2.c:1297
+city,1,18,Saint-Pons,,,Saint-Pons-de-Thomières,2.a:913 2.b:525 2.c:1298
+city,1,18,Saint-Pourçain,,,Saint-Pourçain-sur-Sioule,2.a:914 2.b:526 2.c:1299
+city,1,18,Saint-Privat,,,Valence,2.a:915 2.b:527 2.c:1300
+city,1,18,Saint-Père,,,Saint-Père-Marc-en-Poulet,2.a:916 2.b:528 2.c:1301
+city,1,18,Saint-Rambert-sur-Loire,,,Saint-Just-Saint-Rambert,2.a:917 2.b:529 2.c:1302
+city,1,18,Saint-Raphaël-Valescure,,,Saint-Raphaël,2.a:918 2.b:530 2.c:1303
+city,1,18,Saint-Romain par Meursault,,,Meursault,2.a:919 2.b:531 2.c:1304
+city,1,18,Saint-Romain-de-Cobolsc,,,Saint-Romain-de-Colbosc,2.a:920 2.b:532 2.c:1305
+city,1,18,Saint-Rome de Tarn,,,Saint-Rome-de-Tarn,2.a:921 2.b:533 2.c:1306
+city,1,18,Saint-Rémy -de-Provence,,,Saint-Rémy-de-Provence,2.a:922 2.b:534 2.c:1307
+city,1,18,Saint-Servan,,,Saint-Malo,2.a:923 2.b:535 2.c:1308
+city,1,18,Saint-Symphorien,,,Tours,2.a:924 2.b:536 2.c:1309
+city,1,18,Saint-Thibault par Saint-Satur,,,Saint-Satur,2.a:925 2.b:537 2.c:1310
+city,1,18,Saint-Yrieix,,,Saint-Yrieix-la-Perche,2.a:926 2.b:538 2.c:1311
+city,1,18,Sainte-Anne-du-Castellet,,,Le Castellet,2.a:927 2.b:539 2.c:1312
+city,1,18,Sainte-Livrade,,,Sainte-Livrade-sur-Lot,2.a:928 2.b:540 2.c:1313
+city,1,18,Sainte-Marie-sur-Mer,,,Pornic,2.a:929 2.b:541 2.c:1314
+city,1,18,Sainte-Ménehould,,,Sainte-Menehould,2.a:930 2.b:542 2.c:1315
+city,1,18,Salies,,,Salies-de-Béarn,2.a:931 2.b:543 2.c:1316
+city,1,18,Salins,,,Salins-les-Bains,2.a:932 2.b:544 2.c:1317
+city,1,18,Salon,,,Salon-de-Provence,2.a:933 2.b:545 2.c:1318
+city,1,18,Sankt-Avold,,,Saint-Avold,2.a:934 2.b:546 2.c:1319
+city,1,18,Sarlat,,,Sarlat-la-Canéda,2.a:935 2.b:547 2.c:1320
+city,1,18,Sauveterre,,,Sauveterre-de-Guyenne,2.a:936 2.b:548 2.c:1321
+city,1,18,Sauveterre de Guyenne,,,Sauveterre-de-Guyenne,2.a:937 2.b:549 2.c:1322
+city,1,18,Savines,,,Savines-le-Lac,2.a:938 2.b:550 2.c:1323
+city,1,18,Segré,,,Segré-en-Anjou Bleu,2.a:939 2.b:551 2.c:1324
+city,1,18,Semur,,,Semur-en-Auxois,2.a:940 2.b:552 2.c:1325
+city,1,18,Sermaize,,,Sermaize-les-Bains,2.a:941 2.b:553 2.c:1326
+city,1,18,Sierck,,,Sierck-les-Bains,2.a:942 2.b:554 2.c:1327
+city,1,18,Sos-en-Albret,,,Sos,2.a:943 2.b:555 2.c:1328
+city,1,18,Sotteville,,,Sotteville-lès-Rouen,2.a:944 2.b:556 2.c:1329
+city,1,18,Souancé,,,Souancé-au-Perche,2.a:945 2.b:557 2.c:1330
+city,1,18,Sourdeval-la-Barre,,,Sourdeval,2.a:946 2.b:558 2.c:1331
+city,1,18,Sous Verdun,,,Verdun,2.a:947 2.b:559 2.c:1332
+city,1,18,St Pons,,,Saint-Pons-de-Thomières,2.a:948 2.b:560 2.c:1333
+city,1,18,St-Maixent,,,Saint-Maixent-l'École,2.a:949 2.b:561 2.c:1334
+city,1,18,Strassburg,,,Strasbourg,2.a:950 2.b:562 2.c:1335
+city,1,18,Sylans,,,Le Poizat-Lalleyriat,2.a:951 2.b:563 2.c:1336
+city,1,18,Sévérac,,,Sévérac d'Aveyron,2.a:952 2.b:564 2.c:1337
+city,1,18,Tamaris,,,Alès,2.a:953 2.b:565 2.c:1338
+city,1,18,Tamaris-sur-Mer,,,Toulon,2.a:954 2.b:566 2.c:1339
+city,1,18,Tarascon-sur-Rhône,,,Tarascon,2.a:955 2.b:567 2.c:1340
+city,1,18,Templeuve,,,Templeuve-en-Pévèle,2.a:956 2.b:568 2.c:1341
+city,1,18,Thaon,,,Thaon-les-Vosges,2.a:957 2.b:569 2.c:1342
+city,1,18,Theix,,,Saint-Genès-Champanelle,2.a:958 2.b:570 2.c:1343
+city,1,18,Thizy,,,Thizy-les-Bourgs,2.a:959 2.b:571 2.c:1344
+city,1,18,Thonon,,,Thonon-les-Bains,2.a:960 2.b:572 2.c:1345
+city,1,18,Thorenc,,,Andon,2.a:961 2.b:573 2.c:1346
+city,1,18,Tinchebray,,,Tinchebray-Bocage,2.a:962 2.b:574 2.c:1347
+city,1,18,Toulouso,,,Toulouse,2.a:963 2.b:575 2.c:1348
+city,1,18,Tournan,,,Tournan-en-Brie,2.a:964 2.b:576 2.c:1349
+city,1,18,Tournon,,,Tournon-sur-Rhône,2.a:965 2.b:577 2.c:1350
+city,1,18,Trans,,,Trans-en-Provence,2.a:966 2.b:578 2.c:1351
+city,1,18,Tremblay,,,Val-Couesnon,2.a:967 2.b:579 2.c:1352
+city,1,18,Trianon-Reignaut,,,Mirande,2.a:968 2.b:580 2.c:1353
+city,1,18,Trie,,,Trie-sur-Baïse,2.a:969 2.b:581 2.c:1354
+city,1,18,Trouville,,,Trouville-sur-Mer,2.a:970 2.b:582 2.c:1355
+city,1,18,Uriage,,,Saint-Martin-d'Uriage,2.a:971 2.b:583 2.c:1356
+city,1,18,Vaison,,,Vaison-la-Romaine,2.a:972 2.b:584 2.c:1357
+city,1,18,Vandoeuvre-lès-Nancy,,,Vandœuvre-lès-Nancy,2.a:973 2.b:585 2.c:1358
+city,1,18,Vassy,,,Valdallière,2.a:974 2.b:586 2.c:1359
+city,1,18,Veisoun,,,Vaison-la-Romaine,2.a:975 2.b:587 2.c:1360
+city,1,18,Vendeuvre,,,Vendeuvre-sur-Barse,2.a:976 2.b:588 2.c:1361
+city,1,18,Veneux-les-Sablons,,,Moret-Loing-et-Orvanne,2.a:977 2.b:589 2.c:1362
+city,1,18,Verdun-sur-Meuse,,,Verdun,2.a:978 2.b:590 2.c:1363
+city,1,18,Verneuil,,,Verneuil d'Avre et d'Iton,2.a:979 2.b:591 2.c:1364
+city,1,18,Verneuil-sur-Avre,,,Verneuil d'Avre et d'Iton,2.a:980 2.b:592 2.c:1365
+city,1,18,Veyre,,,Veyre-Monton,2.a:981 2.b:593 2.c:1366
+city,1,18,Vic,,,Vic-sur-Seille,2.a:982 2.b:594 2.c:1367
+city,1,18,Vienne,86,,Poitiers,2.a:983 2.b:595 2.c:1368
+city,1,18,Villedieu-Vaison,,,Villedieu,2.a:984 2.b:596 2.c:1369
+city,1,18,Villefranche,12,,Villefranche-de-Rouergue,2.a:985 2.b:597 2.c:1370
+city,1,18,Villefranche,69,,Villefranche-sur-Saône,2.a:986 2.b:598 2.c:1371
+city,1,18,Villefranche de Lauraguais,,,Villefranche-de-Lauragais,2.a:987 2.b:599 2.c:1372
+city,1,18,Villefranche de Rouergue,,,Villefranche-de-Rouergue,2.a:988 2.b:600 2.c:1373
+city,1,18,Villefranche-Saint-Phal,,,Charny Orée de Puisaye,2.a:989 2.b:601 2.c:1374
+city,1,18,Villenauxe,,,Villenauxe-la-Grande,2.a:990 2.b:602 2.c:1375
+city,1,18,Villeneuve-lès-Avignon sic pour Avignon,,,Villeneuve-lès-Avignon,2.a:991 2.b:603 2.c:1376
+city,1,18,Villers-Ecalles,,,Villers-Écalles,2.a:992 2.b:604 2.c:1377
+city,1,18,Villeurbanne-Lyon,,,Villeurbanne,2.a:993 2.b:605 2.c:1378
+city,1,18,Villiers-le-Sec par Creully,,,Creully sur Seulles,2.a:994 2.b:606 2.c:1379
+city,1,18,Vire,,,Vire Normandie,2.a:995 2.b:607 2.c:1380
+city,1,18,Vrigne-aux-Bois,,,Vrigne aux Bois,2.a:996 2.b:608 2.c:1381
+city,1,18,Vénérand par Saintes,,,Vénérand,2.a:997 2.b:609 2.c:1382
+city,1,18,Warmériville,,,Warmeriville,2.a:998 2.b:610 2.c:1383
+city,1,18,Wassy-sur-Blaise,,,Wassy,2.a:999 2.b:611 2.c:1384
+city,1,18,Wazemmes,,,Lille,2.a:1000 2.b:612 2.c:1385
+city,1,18,Zant-Briek Saint-Brieuc,,,Saint-Brieuc,2.a:1001 2.b:613 2.c:1386
+city,1,18,À Rouen,,,Rouen,2.a:1002 2.b:614 2.c:1387
+city,1,18,Épineux-le-Seguin,,,Val-du-Maine,2.a:1003 2.b:615 2.c:1388
+city,1,18,Île Longue Crozon,,,Crozon,2.a:1004 2.b:616 2.c:1389
+city,1,18,L'Isle-sur-Sorgue,,,L'Isle-sur-la-Sorgue,2.a:1009 2.b:617 2.c:1390
+city,1,18,La Barre,,,Mesnil-en-Ouche,2.a:1010 2.b:618 2.c:1391
+city,1,18,La Barre-en-Ouche,,,Mesnil-en-Ouche,2.a:1011 2.b:619 2.c:1392
+city,1,18,La Bastide,,,Bordeaux,2.a:1012 2.b:620 2.c:1393
+city,1,18,La Bastide de Sérou près Foix,,,La Bastide-de-Sérou,2.a:1013 2.b:621 2.c:1394
+city,1,18,La Bauche-Les-Bains,,,La Bauche,2.a:1014 2.b:622 2.c:1395
+city,1,18,La Baule,,,La Baule-Escoublac,2.a:1015 2.b:623 2.c:1396
+city,1,18,La Baule-les-Pins,,,La Baule-Escoublac,2.a:1016 2.b:624 2.c:1397
+city,1,18,La Baule-sur-Mer,,,La Baule-Escoublac,2.a:1017 2.b:625 2.c:1398
+city,1,18,La Beaume par Bergerac,,,Bergerac,2.a:1018 2.b:626 2.c:1399
+city,1,18,La Chapelle,,,La Chapelle-aux-Bois,2.a:1019 2.b:627 2.c:1400
+city,1,18,La Chapelle Saint-Laurent,,,La Chapelle-Saint-Laurent,2.a:1020 2.b:628 2.c:1401
+city,1,18,La Charité,,,La Charité-sur-Loire,2.a:1021 2.b:629 2.c:1402
+city,1,18,La Cluse,,,Montréal-la-Cluse,2.a:1022 2.b:630 2.c:1403
+city,1,18,La Courie par Chancelade,,,Chancelade,2.a:1023 2.b:631 2.c:1404
+city,1,18,La Croix-Rousse,,,Lyon,2.a:1024 2.b:632 2.c:1405
+city,1,18,La Demi-lune,,,Tassin-la-Demi-Lune,2.a:1025 2.b:633 2.c:1406
+city,1,18,La Délivrande,,,Douvres-la-Délivrande,2.a:1026 2.b:634 2.c:1407
+city,1,18,La Ferté-Macé,,,La Ferté Macé,2.a:1027 2.b:635 2.c:1408
+city,1,18,La Grand'Combe,,,La Grand-Combe,2.a:1028 2.b:636 2.c:1409
+city,1,18,La Guerche,,,La Guerche-de-Bretagne,2.a:1029 2.b:637 2.c:1410
+city,1,18,La Guillotière,,,Lyon,2.a:1030 2.b:638 2.c:1411
+city,1,18,La Guillotière Lyon,,,Lyon,2.a:1031 2.b:639 2.c:1412
+city,1,18,La Haye-Descartes,,,Descartes,2.a:1032 2.b:640 2.c:1413
+city,1,18,La Haye-du-Puits,,,La Haye,2.a:1033 2.b:641 2.c:1414
+city,1,18,La Jumellière,,,Chemillé-en-Anjou,2.a:1034 2.b:642 2.c:1415
+city,1,18,La Levade,,,La Grand-Combe,2.a:1035 2.b:643 2.c:1416
+city,1,18,La Madeleine-lez-Lille,,,La Madeleine,2.a:1036 2.b:644 2.c:1417
+city,1,18,La Menaudière-par-Montrichard,,,Montrichard Val de Cher,2.a:1037 2.b:645 2.c:1418
+city,1,18,La Moëche-de-Chard,,,Chard,2.a:1038 2.b:646 2.c:1419
+city,1,18,La Neuveville-lès-Raon,,,Raon-l'Étape,2.a:1039 2.b:647 2.c:1420
+city,1,18,La Nouvelle,,,Port-la-Nouvelle,2.a:1040 2.b:648 2.c:1421
+city,1,18,La Rochefoucauld,,,La Rochefoucauld-en-Angoumois,2.a:1041 2.b:649 2.c:1422
+city,1,18,La Rocheposay,,,La Roche-Posay,2.a:1042 2.b:650 2.c:1423
+city,1,18,La Salette,,,La Salette-Fallavaux,2.a:1043 2.b:651 2.c:1424
+city,1,18,La Seyne,,,La Seyne-sur-Mer,2.a:1044 2.b:652 2.c:1425
+city,1,18,La Teste,,,La Teste-de-Buch,2.a:1045 2.b:653 2.c:1426
+city,1,18,La Tour du Pin,,,La Tour-du-Pin,2.a:1046 2.b:654 2.c:1427
+city,1,18,La Valette,,,La Valette-du-Var,2.a:1047 2.b:655 2.c:1428
+city,1,18,Laffite-sur-Lot,,,Lafitte-sur-Lot,2.a:1048 2.b:656 2.c:1429
+city,1,18,Lagny,,,Lagny-sur-Marne,2.a:1049 2.b:657 2.c:1430
+city,1,18,Laigle,,,L'Aigle,2.a:1050 2.b:658 2.c:1431
+city,1,18,Lalande Toulouse,,,Toulouse,2.a:1051 2.b:659 2.c:1432
+city,1,18,Lamalou-le-Bas,,,Lamalou-les-Bains,2.a:1052 2.b:660 2.c:1433
+city,1,18,Lamballe,,,Lamballe-Armor,2.a:1053 2.b:661 2.c:1434
+city,1,18,Lancey,,,La Combe-de-Lancey,2.a:1054 2.b:662 2.c:1435
+city,1,18,Langrune-sur-mer,,,Langrune-sur-Mer,2.a:1055 2.b:663 2.c:1436
+city,1,18,Laragne,,,Laragne-Montéglin,2.a:1056 2.b:664 2.c:1437
+city,1,18,Laroche-Canal,,,Laroche-Saint-Cydroine,2.a:1057 2.b:665 2.c:1438
+city,1,18,Larrard,,,Tonneins,2.a:1058 2.b:666 2.c:1439
+city,1,18,Lassay,,,Lassay-les-Châteaux,2.a:1059 2.b:667 2.c:1440
+city,1,18,Launois,,,Launois-sur-Vence,2.a:1060 2.b:668 2.c:1441
+city,1,18,Lavit-de-Lomagne,,,Lavit,2.a:1061 2.b:669 2.c:1442
+city,1,18,Le Boucau,,,Boucau,2.a:1062 2.b:670 2.c:1443
+city,1,18,Le Cateau,,,Le Cateau-Cambrésis,2.a:1063 2.b:671 2.c:1444
+city,1,18,Le Chesnoy près Montargis,,,Montargis,2.a:1064 2.b:672 2.c:1445
+city,1,18,Le Château d'Oléron,,,Le Château-d'Oléron,2.a:1065 2.b:673 2.c:1446
+city,1,18,Le Châtelet-en-Berry,,,Le Châtelet,2.a:1066 2.b:674 2.c:1447
+city,1,18,Le Coudray,,,Plessé,2.a:1067 2.b:675 2.c:1448
+city,1,18,Le Fay,,,Issoudun,2.a:1068 2.b:676 2.c:1449
+city,1,18,Le Fresne-d'Argences,,,Argences,2.a:1069 2.b:677 2.c:1450
+city,1,18,Le Gond-Pontouvre,,,Gond-Pontouvre,2.a:1070 2.b:678 2.c:1451
+city,1,18,Le Havre-Graville,,,Le Havre,2.a:1071 2.b:679 2.c:1452
+city,1,18,Le Mesnil-sur-l'Estrée,,,Mesnil-sur-l'Estrée,2.a:1072 2.b:680 2.c:1453
+city,1,18,Le Mont-Dore,,,Mont-Dore,2.a:1073 2.b:681 2.c:1454
+city,1,18,Le Mont-Dore-les-Bains,,,Mont-Dore,2.a:1074 2.b:682 2.c:1455
+city,1,18,Le Perreux,,,Le Perreux-sur-Marne,2.a:1075 2.b:683 2.c:1456
+city,1,18,Le Poizat,,,Le Poizat-Lalleyriat,2.a:1076 2.b:684 2.c:1457
+city,1,18,Le Pré Saint-Gervais,,,Le Pré-Saint-Gervais,2.a:1077 2.b:685 2.c:1458
+city,1,18,Le Puy,43,,Le Puy-en-Velay,2.a:1078 2.b:686 2.c:1459
+city,1,18,Le Sendat,,,La Réunion,2.a:1079 2.b:687 2.c:1460
+city,1,18,Le Val-Richer Saint-Ouen-le-Pin,,,Saint-Ouen-le-Pin,2.a:1080 2.b:688 2.c:1461
+city,1,18,Le Verney Chambéry,,,Chambéry,2.a:1081 2.b:689 2.c:1462
+city,1,18,Les Abrets,,,Les Abrets en Dauphiné,2.a:1082 2.b:690 2.c:1463
+city,1,18,Les Baux,,,Les Baux-de-Provence,2.a:1083 2.b:691 2.c:1464
+city,1,18,Les Sables d'Olonne,,,Les Sables-d'Olonne,2.a:1084 2.b:692 2.c:1465
+city,1,18,Lesparre,,,Lesparre-Médoc,2.a:1085 2.b:693 2.c:1466
+city,1,18,Littry-les-Mines,,,Le Molay-Littry,2.a:1086 2.b:694 2.c:1467
+city,1,18,Livarot,,,Livarot-Pays-d'Auge,2.a:1087 2.b:695 2.c:1468
+city,1,18,Livinhac,,,Livinhac-le-Haut,2.a:1088 2.b:696 2.c:1469
+city,1,18,Lomme,,,Lille,2.a:1089 2.b:697 2.c:1470
+city,1,18,Lomme-lez-Lille,,,Lille,2.a:1090 2.b:698 2.c:1471
+city,1,18,Longeville,,,Longeville-sur-Mer,2.a:1091 2.b:699 2.c:1472
+city,1,18,Longwy-Bas,,,Longwy,2.a:1092 2.b:700 2.c:1473
+city,1,18,Longwy-Haut,,,Longwy,2.a:1093 2.b:701 2.c:1474
+city,1,18,Lons-Le-Saunier,,,Lons-le-Saunier,2.a:1094 2.b:702 2.c:1475
+city,1,18,Lons-le-Saulnier,,,Lons-le-Saunier,2.a:1095 2.b:703 2.c:1476
+city,1,18,Loos-lez-Lille,,,Lille,2.a:1096 2.b:704 2.c:1477
+city,1,18,Loubier,,,Ajain,2.a:1097 2.b:705 2.c:1478
+city,1,18,Lucenay-l'Evêque,,,Lucenay-l'Évêque,2.a:1098 2.b:706 2.c:1479
+city,1,18,Luchon,,,Bagnères-de-Luchon,2.a:1099 2.b:707 2.c:1480
+city,1,18,Luxeuil,,,Luxeuil-les-Bains,2.a:1100 2.b:708 2.c:1481
+city,1,18,Lyon-Villeurbanne,,,Lyon,2.a:1101 2.b:709 2.c:1482
+city,1,18,Lys-lès-Lannoy,,,Lys-lez-Lannoy,2.a:1102 2.b:710 2.c:1483
+city,1,18,Lézat,,,Lézat-sur-Lèze,2.a:1103 2.b:711 2.c:1484
+city,1,18,Lézignan,,,Lézignan-Corbières,2.a:1104 2.b:712 2.c:1485
+departement,1,18,Bagnères-de-Luchon,,,31,2.a:1108 2.c:668 2.c:1586
+departement,1,18,Baignes-Sainte-Radegonde,,,16,2.a:1109
+departement,1,18,Bouville,,,91,2.a:1110
+departement,1,18,Darnétal,,,76,2.a:1111
+departement,1,18,Gourdon,,,46,2.a:1112 2.c:585
+city,1,18,Guillemottes-sur-Vienne,,,Vienne,2.a:1113
+city,1,18,Lucenay,58,,Lucenay-lès-Aix,2.a:1114
+departement,1,18,Mesnil-en-Ouche,,,27,2.a:1115
+departement,1,18,Mesnil-sur-l'Estrée,,,27,2.a:1116
+city,1,18,Nogent-en-Bassigny,52,,Nogent,2.a:1117
+departement,1,18,Saint-Malo,22,,35,2.a:1118
+departement,1,18,Saint-Péray,26,,7,2.a:1119
+city,1,18,Saint-Amand-Montrond,59,,Saint-Amand-les-Eaux,2.a:1121
+city,1,18,Vic-sur-Seille,32,,Vic-Fezensac,2.a:1122
+departement,1,18,Villedieu,83,,84,2.a:1123
+city,1,18,Artigues,33,,Artigues-près-Bordeaux,2.a:1124
+city,1,18,Ivry,3,,Vichy,2.a:1125
+city,1,18,Pernes,84,,Pernes-les-Fontaines,2.a:1126
+city,1,18,Saint-Etienne,42,,Saint-Étienne,2.a:1127
+city,1,18,Pierre,71,,Pierre-de-Bresse,2.a:1128
+city,1,18,Pierre,21,,Pierre-de-Bresse,2.a:1129
+city,1,18,Pierre,39,,Pierre-de-Bresse,2.a:1130
+city,1,18,Pierre,54,,Pierre-la-Treiche,2.a:1131
+departement,1,18,Pierre-de-Bresse,,,71,2.a:1132 2.c:575
+departement,2,18,Agen,,,47,2.b:750
+departement,2,18,Aix-en-Provence,,,13,2.b:751
+departement,2,18,Albi,,,81,2.b:752
+departement,2,18,Alençon,,,61,2.b:753
+departement,2,18,Amiens,,,80,2.b:754
+departement,2,18,Angers,,,49,2.b:755
+departement,2,18,Angoulême,,,16,2.b:756
+departement,2,18,Annecy,,,74,2.b:757
+departement,2,18,Annemasse,,,74,2.b:758
+departement,2,18,Arles,,,13,2.b:759
+departement,2,18,Auch,,,32,2.b:760
+departement,2,18,Auxerre,,,89,2.b:761
+departement,2,18,Belfort,,,90,2.b:762
+departement,2,18,Bergerac,,,24,2.b:763
+departement,2,18,Besançon,,,25,2.b:764
+departement,2,18,Blois,,,41,2.b:765
+departement,2,18,Bordeaux,,,33,2.b:766
+departement,2,18,Boulogne-sur-Mer,,,62,2.b:767
+departement,2,18,Bourges,,,18,2.b:768
+departement,2,18,Brest,,,29,2.b:769
+departement,2,18,Béziers,,,34,2.b:770
+departement,2,18,Caen,,,14,2.b:771
+departement,2,18,Cahors,,,46,2.b:772
+departement,2,18,Cannes,,,6,2.b:773
+departement,2,18,Chambéry,,,73,2.b:774
+departement,2,18,Cherbourg,,,50,2.b:775
+departement,2,18,Châteauroux,,,36,2.b:776
+departement,2,18,Clermont-Ferrand,,,63,2.b:777
+departement,2,18,Dijon,,,21,2.b:778
+departement,2,18,Gap,,,5,2.b:779
+departement,2,18,Givors,,,69,2.b:780
+departement,2,18,Grenoble,,,38,2.b:781
+departement,2,18,La Rochelle,,,17,2.b:782
+departement,2,18,Laval,,,53,2.b:783
+departement,2,18,Le Havre,,,76,2.b:784
+departement,2,18,Levallois-Perret,,,92,2.b:785
+departement,2,18,Lille,,,59,2.b:786
+departement,2,18,Limoges,,,87,2.b:787
+departement,2,18,Lisieux,,,14,2.b:788
+departement,2,18,Luchon,,,31,2.b:789
+departement,2,18,Lyon,,,69,2.b:790
+departement,2,18,Marseille,,,13,2.b:791
+departement,2,18,Metz,,,57,2.b:792
+departement,2,18,Millau,,,12,2.b:793
+departement,2,18,Montauban,,,82,2.b:794
+departement,2,18,Montceau-les-Mines,,,71,2.b:795
+departement,2,18,Montluçon,,,3,2.b:796
+departement,2,18,Montpellier,,,34,2.b:797
+departement,2,18,Moulins,,,3,2.b:798
+departement,2,18,Mâcon,,,71,2.b:799
+departement,2,18,Nancy,,,54,2.b:800
+departement,2,18,Nanterre,,,92,2.b:801
+departement,2,18,Nantes,,,44,2.b:802
+departement,2,18,Narbonne,,,11,2.b:803
+departement,2,18,Nevers,,,58,2.b:804
+departement,2,18,Nice,,,6,2.b:805
+departement,2,18,Nîmes,,,30,2.b:806
+departement,2,18,Niort,,,79,2.b:807
+departement,2,18,Orléans,,,45,2.b:808
+departement,2,18,Oyonnax,,,1,2.b:809
+departement,2,18,Paris,,,75,2.b:810
+departement,2,18,Pau,,,64,2.b:811
+departement,2,18,Perpignan,,,66,2.b:812
+departement,2,18,Poitiers,,,86,2.b:813
+departement,2,18,Puteaux,,,92,2.b:814
+departement,2,18,Périgueux,,,24,2.b:815
+departement,2,18,Quimper,,,29,2.b:816
+departement,2,18,Reims,,,51,2.b:817
+departement,2,18,Rennes,,,35,2.b:818
+departement,2,18,Roanne,,,42,2.b:819
+departement,2,18,Rodez,,,12,2.b:820
+departement,2,18,Romans-sur-Isère,,,26,2.b:821
+departement,2,18,Rouen,,,76,2.b:822
+departement,2,18,Saint-Brieuc,,,22,2.b:823
+departement,2,18,Saint-Étienne,,,42,2.b:824 2.b:993
+departement,2,18,Saint-Etienne,,,42,2.b:825
+departement,2,18,Saintes,,,17,2.b:826
+departement,2,18,Senlis,,,60,2.b:827
+departement,2,18,Strasbourg,,,67,2.b:828
+departement,2,18,Tarbes,,,65,2.b:829
+departement,2,18,Toulon,,,83,2.b:830
+departement,2,18,Toulouse,,,31,2.b:831
+departement,2,18,Tournus,,,71,2.b:832
+departement,2,18,Tours,,,37,2.b:833
+departement,2,18,Troyes,,,10,2.b:834
+departement,2,18,Tulle,,,19,2.b:835
+departement,2,18,Valence,,,26,2.b:836
+departement,2,18,Vals-les-Bains,,,7,2.b:837
+departement,2,18,Versailles,,,78,2.b:838
+departement,2,18,Vesoul,,,70,2.b:839
+departement,2,18,Vincennes,,,94,2.b:840
+departement,2,18,Épernay,,,51,2.b:841
+departement,2,18,Argelliers,,,34,2.b:842
+departement,2,18,Avignon,,,84,2.b:843 2.b:846
+departement,2,18,Argentan,,,61,2.b:844
+departement,2,18,Aurillac,,,15,2.b:845 2.b:850
+departement,2,18,Astaffort,,,47,2.b:847
+departement,2,18,Autun,,,71,2.b:848 2.b:849 2.b:853
+departement,2,18,Alais,,,30,2.b:851
+departement,2,18,Alès,,,30,2.b:852
+departement,2,18,Avallon,,,89,2.b:854
+departement,2,18,Arras,,,62,2.b:855
+departement,2,18,Arles-sur-Rhône,,,13,2.b:856
+departement,2,18,Aix-les-Bains,,,73,2.b:857
+departement,2,18,Abbeville,,,80,2.b:858
+departement,2,18,Ault,,,80,2.b:859
+departement,2,18,Belleville-sur-Saône,,,69,2.b:860 2.b:926
+departement,2,18,Digoin,,,71,2.b:861
+departement,2,18,Draguignan,,,83,2.b:862 2.b:925
+departement,2,18,Brienne-Napoléon,,,10,2.b:863 2.b:898 2.b:899
+departement,2,18,Joigny,,,89,2.b:864
+departement,2,18,Carmaux,,,81,2.b:865 2.b:886
+departement,2,18,Bernay,,,27,2.b:866 2.b:931
+departement,2,18,Conches,,,27,2.b:867 2.b:896 2.b:912 2.b:932
+departement,2,18,Elbeuf,,,76,2.b:868 2.b:881
+departement,2,18,Flers,,,61,2.b:869
+departement,2,18,Flers-de-l'Orne,,,61,2.b:870
+departement,2,18,Blaye,,,33,2.b:871
+departement,2,18,Cognac,,,16,2.b:872
+departement,2,18,Issoudun,,,36,2.b:873 2.b:907
+departement,2,18,Belley,,,1,2.b:874
+departement,2,18,Bordeaux-Bastide,,,33,2.b:875
+departement,2,18,Châlons-sur-Marne,,,51,2.b:876
+departement,2,18,Colmar,,,68,2.b:877
+departement,2,18,Bolbec,,,76,2.b:878
+departement,2,18,Caudebec-lès-Elbeuf,,,76,2.b:879
+departement,2,18,Dreux,,,28,2.b:880
+departement,2,18,Honfleur,,,14,2.b:882
+departement,2,18,Gournay-en-Bray,,,76,2.b:883
+departement,2,18,Bagnères-de-Bigorre,,,65,2.b:884 2.b:920
+departement,2,18,Dax,,,40,2.b:885 2.b:921
+departement,2,18,Dinan,,,22,2.b:887
+departement,2,18,Bayonne,,,64,2.b:888
+departement,2,18,Gujan,,,33,2.b:889
+departement,2,18,Beaugency,,,45,2.b:890
+departement,2,18,Châteaudun,,,28,2.b:891
+departement,2,18,Josnes,,,41,2.b:892
+departement,2,18,Château-Gontier,,,53,2.b:893 2.b:929
+departement,2,18,Châteaubriant,,,44,2.b:894
+departement,2,18,Châtellerault,,,86,2.b:895 2.b:939
+departement,2,18,Domfront,,,61,2.b:897 2.b:900
+departement,2,18,Bouligny,,,55,2.b:901
+departement,2,18,Charleville,,,8,2.b:902
+departement,2,18,Guingamp,,,22,2.b:903
+departement,2,18,Bort-les-Orgues,,,19,2.b:904
+departement,2,18,Château-Thierry,,,2,2.b:905
+departement,2,18,Guebwiller,,,68,2.b:906
+departement,2,18,Ivry-sur-Seine,,,94,2.b:908
+departement,2,18,Calais,,,62,2.b:909
+departement,2,18,Fouquières-lès-Lens,,,62,2.b:910
+departement,2,18,Chartres,,,28,2.b:911
+departement,2,18,Bourbourg,,,59,2.b:913
+departement,2,18,Cambrai,,,59,2.b:914
+departement,2,18,Douai,,,59,2.b:915
+departement,2,18,Dunkerque,,,59,2.b:916
+departement,2,18,Gravelines,,,59,2.b:917
+departement,2,18,Brioude,,,43,2.b:918
+departement,2,18,Gannat,,,3,2.b:919
+departement,2,18,Biarritz,,,64,2.b:922
+departement,2,18,Bourg-en-Bresse,,,1,2.b:923
+departement,2,18,Charlieu,,,42,2.b:924 2.b:927
+departement,2,18,Baugé,,,49,2.b:928
+departement,2,18,Corbeil,,,91,2.b:930
+departement,2,18,Formerie,,,60,2.b:933
+departement,2,18,Gamaches,,,80,2.b:934
+departement,2,18,Gisors,,,27,2.b:935
+departement,2,18,Boulogne-sur-Seine,,,92,2.b:936
+departement,2,18,Juvisy,,,91,2.b:937
+departement,2,18,Cholet,,,49,2.b:938 2.b:942
+departement,2,18,Castillon-en-Couserans,,,9,2.b:940
+departement,2,18,Châteaurenard-de-Provence,,,13,2.b:941
+departement,2,18,Chef-Boutonne,,,79,2.b:943
+departement,2,18,Brive,,,19,2.b:944
+departement,2,18,Saint-Amour,,,39,2.b:945 2.b:1041
+departement,2,18,Saint-Claude,,,39,2.b:946
+departement,2,18,Thonon,,,74,2.b:947 2.b:1045
+departement,2,18,Villefranche-sur-Saône,,,69,2.b:948 2.b:1042
+departement,2,18,Serres,,,5,2.b:949
+departement,2,18,Saint-Fortunat,,,7,2.b:950 2.b:974
+departement,2,18,Saint-Martin-de-Nigelles,,,28,2.b:951
+departement,2,18,Évian-les-Bains,,,74,2.b:952
+departement,2,18,Montmédy,,,55,2.b:953 2.b:1008
+departement,2,18,Sens,,,89,2.b:954 2.b:999 2.b:1054
+departement,2,18,Mende,,,48,2.b:955
+departement,2,18,Orange,,,84,2.b:956
+departement,2,18,Mortain,,,50,2.b:957 2.b:1026
+departement,2,18,Saint-Lô,,,50,2.b:958 2.b:986
+departement,2,18,Vimoutiers,,,61,2.b:959
+departement,2,18,Évreux,,,27,2.b:960 2.b:1051
+departement,2,18,Saint-Germain Lembron,,,63,2.b:961 2.b:994
+departement,2,18,Rochefort,,,17,2.b:962
+departement,2,18,Ruffec,,,16,2.b:963 2.b:1019 2.b:1055 2.b:1061
+departement,2,18,Pouilly-sur-Loire,,,58,2.b:964
+departement,2,18,Saint-Céré,,,46,2.b:965
+departement,2,18,Miramas,,,13,2.b:966
+departement,2,18,Neuilly-sur-Seine,,,92,2.b:967
+departement,2,18,Morlaix,,,29,2.b:968
+departement,2,18,Saint-Malo,,,35,2.b:969
+departement,2,18,Saint-Servan,,,35,2.b:970 2.b:1003
+departement,2,18,Saint-Maixent,,,79,2.b:971
+departement,2,18,Ronchamp,,,70,2.b:972
+departement,2,18,Vanves,,,92,2.b:973
+departement,2,18,Saint-Péray,,,7,2.b:975
+departement,2,18,Tournon,,,7,2.b:976
+departement,2,18,Valréas,,,84,2.b:977
+departement,2,18,Neufchâtel-en-Bray,,,76,2.b:978
+departement,2,18,Orbec,,,14,2.b:979 2.b:1028
+departement,2,18,Mortagne,,,61,2.b:980 2.b:1043
+departement,2,18,Vibraye,,,72,2.b:981 2.b:989
+departement,2,18,Tréguier,,,22,2.b:982
+departement,2,18,Murat,,,15,2.b:983 2.b:991
+departement,2,18,Tarascon,,,13,2.b:984
+departement,2,18,Saint-Girons,,,9,2.b:985
+departement,2,18,Mayet,,,72,2.b:987
+departement,2,18,Veynes,,,5,2.b:988
+departement,2,18,Vierzon,,,18,2.b:990
+departement,2,18,Rive-de-Gier,,,42,2.b:992
+departement,2,18,Saint-Rambert-sur-Loire,,,42,2.b:995 2.b:1020 2.b:1036
+departement,2,18,Vannes,,,56,2.b:996
+departement,2,18,Meaux,,,77,2.b:997
+departement,2,18,Nemours,,,77,2.b:998 2.b:1063
+departement,2,18,Sarlat,,,24,2.b:1000
+departement,2,18,Mérignac,,,33,2.b:1001
+departement,2,18,Saint-Flour,,,15,2.b:1002
+departement,2,18,Neufchâteau,,,88,2.b:1004 2.b:1009
+departement,2,18,Nogent-en-Bassigny,,,52,2.b:1005
+departement,2,18,Segré,,,49,2.b:1006
+departement,2,18,Sillé-le-Guillaume,,,72,2.b:1007
+departement,2,18,Vic-sur-Seille,,,57,2.b:1011
+departement,2,18,Épinal,,,88,2.b:1012 2.b:1014
+departement,2,18,Orquevaux,,,52,2.b:1013
+departement,2,18,Mansle,,,16,2.b:1015
+departement,2,18,Mulhouse,,,68,2.b:1016
+departement,2,18,Paray-le-Monial,,,71,2.b:1017 2.b:1022
+departement,2,18,Riom,,,63,2.b:1018
+departement,2,18,Vic,,,32,2.b:1021
+departement,2,18,Saint-Romain par Meursault,,,21,2.b:1023
+departement,2,18,Saint-Omer,,,62,2.b:1024
+departement,2,18,Mayenne,,,53,2.b:1025
+departement,2,18,Nogent-le-Rotrou,,,28,2.b:1027
+departement,2,18,Passy,,,74,2.b:1029
+departement,2,18,Rosendaël,,,59,2.b:1030
+departement,2,18,Roubaix,,,59,2.b:1031
+departement,2,18,Valenciennes,,,59,2.b:1032
+departement,2,18,Riom-Montagne,,,15,2.b:1033
+departement,2,18,Vichy,,,3,2.b:1034
+departement,2,18,Montréjeau,,,31,2.b:1035
+departement,2,18,Saint-Mandé,,,94,2.b:1037
+departement,2,18,Trévoux,,,1,2.b:1038
+departement,2,18,Vienne,,,38,2.b:1039
+departement,2,18,Poligny,,,39,2.b:1040
+departement,2,18,Rumilly,,,74,2.b:1044
+departement,2,18,Thonon-les-Bains,,,74,2.b:1046
+departement,2,18,Moûtiers,,,73,2.b:1047
+departement,2,18,Pont-de-l'Arche,,,27,2.b:1048
+departement,2,18,Trouville-sur-Mer,,,14,2.b:1049
+departement,2,18,Vernon,,,27,2.b:1050
+departement,2,18,Nogent-sur-Seine,,,10,2.b:1052
+departement,2,18,Saint-Agnan,,,89,2.b:1053
+departement,2,18,Saint-Vincent-sur-Jabron,,,4,2.b:1056
+departement,2,18,Villeneuve-lès-Avignon,,,30,2.b:1057
+departement,2,18,Villeneuve-lès-Avignon sic pour Avignon,,,30,2.b:1058
+departement,2,18,Pamproux,,,79,2.b:1059
+departement,2,18,Richelieu,,,37,2.b:1060
+departement,2,18,Saumur,,,49,2.b:1062
+departement,2,18,Montbéliard,,,25,2.b:1064
+departement,2,18,La Valette,,,83,2.b:1065
+departement,2,18,La Seyne-sur-Mer,,,83,2.b:1066
+departement,2,18,Le Vigan,,,30,2.b:1067 2.b:1086 2.b:1092
+departement,2,18,Luçon,,,85,2.b:1068 2.b:1069
+departement,2,18,La Charité,,,58,2.b:1070
+departement,2,18,La Charité-sur-Loire,,,58,2.b:1071
+departement,2,18,Le Perreux,,,94,2.b:1072
+departement,2,18,Le Creusot,,,71,2.b:1073 2.b:1087
+departement,2,18,Landerneau,,,29,2.b:1074
+departement,2,18,Le Teil,,,7,2.b:1075
+departement,2,18,L'Aigle,,,61,2.b:1076 2.b:1094
+departement,2,18,Laigle,,,61,2.b:1077
+departement,2,18,Le Mesnil-Esnard,,,76,2.b:1078
+departement,2,18,Lillebonne,,,76,2.b:1079
+departement,2,18,Le Mans,,,72,2.b:1080 2.b:1093 2.b:1096 2.b:1103
+departement,2,18,Largentière,,,7,2.b:1081
+departement,2,18,Le Pré Saint-Gervais,,,93,2.b:1082
+departement,2,18,Lunel,,,34,2.b:1083
+departement,2,18,Lamalou-les-Bains,,,34,2.b:1084
+departement,2,18,Le Fleix,,,24,2.b:1085 2.b:1089
+departement,2,18,Le Boucau,,,64,2.b:1088 2.b:1106
+departement,2,18,La Grand'Combe,,,30,2.b:1090
+departement,2,18,Le Puy,,,43,2.b:1091
+departement,2,18,La Ferté-Macé,,,61,2.b:1095
+departement,2,18,Longuyon,,,54,2.b:1097 2.b:1098
+departement,2,18,La Chapelle-Hugon,,,18,2.b:1099
+departement,2,18,Le Nouvion-en-Thiérache,,,2,2.b:1100
+departement,2,18,Lens,,,62,2.b:1101
+departement,2,18,La Loupe,,,28,2.b:1102
+departement,2,18,La Madeleine,,,59,2.b:1104
+departement,2,18,La Madeleine-lez-Lille,,,59,2.b:1105
+departement,2,18,La Clayette,,,71,2.b:1107
+departement,2,18,Les Andelys,,,27,2.b:1108
+departement,2,18,Louviers,,,27,2.b:1109
+departement,2,18,La Roche-sur-Yon,,,85,2.b:1110 2.b:1113
+departement,2,18,Les Sables d'Olonne,,,85,2.b:1111
+departement,2,18,La Haye-Descartes,,,37,2.b:1112
+departement,2,18,Lezay,,,79,2.b:1114
+city,2,18,Anvers,,,,2.b:1117
+city,2,18,Barcelona,,,,2.b:1118
+city,2,18,Berlin,,,,2.b:1119
+city,2,18,Brüssel,,,,2.b:1120
+city,2,18,Budapest,,,,2.b:1121
+city,2,18,Commune-Affranchie,,,,2.b:1122
+city,2,18,Detroit,,,,2.b:1123
+city,2,18,Londres,,,,2.b:1124
+city,2,18,Kecskemét,,,,2.b:1125
+city,2,18,Freiburg im Breisgau,,,,2.b:1126
+city,2,18,Gand,,,,2.b:1127
+city,2,18,Finstingen,,,,2.b:1128
+city,2,18,Madrid,,,,2.b:1129
+city,2,18,Marchienne-au-Pont Belgique,,,,2.b:1130
+city,2,18,Mayen Allemagne,,,,2.b:1131
+city,2,18,Mouscron,,,,2.b:1132
+city,2,18,Namur,,,,2.b:1133
+city,2,18,Ostende,,,,2.b:1134
+city,2,18,San Remo,,,,2.b:1135
+city,2,18,Sydney Australie,,,,2.b:1136
+city,2,18,Tournai,,,,2.b:1137
+city,2,18,Trier,,,,2.b:1138
+city,2,18,Upper Darby,,,,2.b:1139
+city,2,18,À la Guadeloupe,,,,2.b:1140
+departement,2,18,Courbevoie,,,92,2.b:1143 2.b:1145 2.b:1153
+departement,2,18,Évian,,,74,2.b:1144 2.b:1280
+departement,2,18,Sisteron,,,4,2.b:1146
+departement,2,18,Cuers,,,83,2.b:1147
+departement,2,18,Marsiglia,,,13,2.b:1148
+departement,2,18,Dizy-Magenta,,,51,2.b:1149 2.b:1238
+departement,2,18,Saint-Quentin,,,2,2.b:1150 2.b:1235 2.b:1255 2.b:1262
+departement,2,18,Clichy-la-Garenne,,,92,2.b:1151
+departement,2,18,Bourg-la-Reine,,,92,2.b:1152 2.b:1175
+departement,2,18,Cette,,,34,2.b:1154 2.b:1156 2.b:1201
+departement,2,18,Caluire,,,69,2.b:1155
+departement,2,18,Compiègne,,,60,2.b:1157 2.b:1259 2.b:1263 2.b:1271 2.b:1288
+departement,2,18,Comps-du-Var,,,83,2.b:1158
+departement,2,18,Nizza,,,6,2.b:1159 2.b:1295
+departement,2,18,Saint-Marcel-d'Aude,,,11,2.b:1160 2.b:1208
+departement,2,18,Vilo-Diéu,,,84,2.b:1161
+departement,2,18,Arcueil,,,94,2.b:1162 2.b:1193 2.b:1227 2.b:1257 2.b:1281
+departement,2,18,Asnières,,,92,2.b:1163 2.b:1209
+departement,2,18,Viviers-sur-Rhône,,,7,2.b:1164 2.b:1270
+departement,2,18,Plassac,,,33,2.b:1165
+departement,2,18,Bignac,,,16,2.b:1166 2.b:1289
+departement,2,18,Bignac-de-Genac,,,16,2.b:1167 2.b:1290
+departement,2,18,Oradour-d'Aigre,,,16,2.b:1168 2.b:1291
+departement,2,18,Saint-Brice-de-Cognac,,,16,2.b:1169 2.b:1292
+departement,2,18,Garches,,,92,2.b:1170
+departement,2,18,La Guerche-de-Bretagne,,,35,2.b:1171
+departement,2,18,Marseglia,,,13,2.b:1172
+departement,2,18,Pierre-de-Bresse,,,71,2.b:1173
+departement,2,18,Saint-Cloud,,,92,2.b:1174 2.b:1274
+departement,2,18,Château-Chinon (Ville),,,58,2.b:1176 2.b:1196
+departement,2,18,Lanmeur,,,29,2.b:1177
+departement,2,18,Neuilly,,,92,2.b:1178 2.b:1199 2.b:1212 2.b:1241
+departement,2,18,Beauregard,,,1,2.b:1180
+departement,2,18,Bordeaux-Cenon,,,33,2.b:1181
+departement,2,18,Brive-la-Gaillarde,,,19,2.b:1182
+departement,2,18,Gourdon,,,46,2.b:1183
+departement,2,18,Sainte-Foy,,,33,2.b:1184
+departement,2,18,Lons-Le-Saulnier,,,39,2.b:1185 2.b:1302
+departement,2,18,Lons-le-Saunier,,,39,2.b:1186 2.b:1275
+departement,2,18,Aubenas,,,7,2.b:1187
+departement,2,18,Mont-sous-Vaudrey,,,39,2.b:1188
+departement,2,18,Privas,,,7,2.b:1189
+departement,2,18,Saint-Romain-de-Lerps,,,7,2.b:1190
+departement,2,18,St-Romain-de-Lerps,,,7,2.b:1191
+departement,2,18,Tournon-sur-Rhône,,,7,2.b:1192
+departement,2,18,Gournay,,,76,2.b:1194
+departement,2,18,Havre,,,76,2.b:1195
+departement,2,18,Clamart,,,92,2.b:1197
+departement,2,18,Lorient,,,56,2.b:1198
+departement,2,18,Saint-Brieuc ou Rennes,,,35,2.b:1200 2.b:1242
+departement,2,18,Fontenay-sous-Bois,,,94,2.b:1202
+departement,2,18,Le Pré-Saint-Gervais,,,93,2.b:1203 2.b:1272
+departement,2,18,Nogent-sur-Marne,,,94,2.b:1204 2.b:1239
+departement,2,18,Belmontet,,,82,2.b:1205 2.b:1224
+departement,2,18,Loures,,,65,2.b:1206
+departement,2,18,Le Gasquet,,,30,2.b:1207
+departement,2,18,Ballée,,,53,2.b:1210 2.b:1276
+departement,2,18,Lambézellec,,,29,2.b:1211
+departement,2,18,Civray-sur-Cher,,,18,2.b:1213
+departement,2,18,Pludalmezo Ploudalmézeau,,,29,2.b:1214
+departement,2,18,Auxonne,,,21,2.b:1215
+departement,2,18,Neuvelle-la-Charité,,,70,2.b:1216
+departement,2,18,Vieux-Charmont par Sochaux,,,25,2.b:1217
+departement,2,18,Gien,,,45,2.b:1218 2.b:1300
+departement,2,18,Mézières-lès-Cléry,,,45,2.b:1219
+departement,2,18,Fougères,,,35,2.b:1220
+departement,2,18,Les Sables-d'Olonne,,,85,2.b:1221
+departement,2,18,Billancourt,,,92,2.b:1222 2.b:1233 2.b:1282
+departement,2,18,Châteaurenard,,,13,2.b:1223
+departement,2,18,La Réole,,,33,2.b:1225
+departement,2,18,Laudun,,,30,2.b:1226
+departement,2,18,Beaufort-en-Vallée,,,49,2.b:1228
+departement,2,18,Châteauneuf-sur-Sarthe,,,49,2.b:1229
+departement,2,18,Saint-Affrique,,,12,2.b:1230 2.b:1253
+departement,2,18,Bascon par Château-Thierry,,,2,2.b:1231
+departement,2,18,Beauvais,,,60,2.b:1232
+departement,2,18,Saint-Maur,,,94,2.b:1234
+departement,2,18,Malroy,,,57,2.b:1236
+departement,2,18,Levallois,,,92,2.b:1237
+departement,2,18,Orsay,,,91,2.b:1240
+departement,2,18,Schwindratzheim,,,67,2.b:1243
+departement,2,18,Strassburg-Neudorf,,,67,2.b:1244
+departement,2,18,Boulogne-Billancourt,,,92,2.b:1245
+departement,2,18,Bruay-la-Buissière,,,62,2.b:1246
+departement,2,18,Châtillon-sous-Bagneux,,,92,2.b:1247
+departement,2,18,Clarques,,,62,2.b:1248
+departement,2,18,Crillon,,,60,2.b:1249 2.b:1260
+departement,2,18,Fauquembergues France,,,62,2.b:1250
+departement,2,18,Fort de Tournoux,,,4,2.b:1251
+departement,2,18,Fresnes,,,94,2.b:1252
+departement,2,18,Saint-Amand-Montrond,,,18,2.b:1254
+departement,2,18,Sceaux,,,92,2.b:1256
+departement,2,18,Séez,,,73,2.b:1258
+departement,2,18,Flêtre France,,,59,2.b:1261
+departement,2,18,Arrens,,,65,2.b:1264
+departement,2,18,Meung-sur-Loire,,,45,2.b:1265
+departement,2,18,Bagnères-de-Luchon,,,31,2.b:1266
+departement,2,18,Belin,,,33,2.b:1267
+departement,2,18,Nontron,,,24,2.b:1268
+departement,2,18,Maisons-Alfort,,,94,2.b:1269
+departement,2,18,Mazamet,,,81,2.b:1273
+departement,2,18,Chêne-Galon,,,61,2.b:1277
+departement,2,18,Anneci,,,74,2.b:1278
+departement,2,18,Présilly,,,74,2.b:1279
+departement,2,18,Canon-par-Mézidon,,,14,2.b:1283
+departement,2,18,Chaumont-en-Vexin,,,60,2.b:1284
+departement,2,18,Fontaine-Heudebourg,,,27,2.b:1285
+departement,2,18,Paris-Neuilly,,,92,2.b:1286
+departement,2,18,Tourcoing,,,59,2.b:1287
+departement,2,18,Puicheric,,,11,2.b:1293
+departement,2,18,Le Parc-Saint-Maur,,,94,2.b:1294
+departement,2,18,Beaucaire,,,30,2.b:1296
+departement,2,18,Tarascoun-sus-Rose,,,13,2.b:1297
+departement,2,18,Saint-Maixent-l'École,,,79,2.b:1298
+departement,2,18,Montmorency,,,95,2.b:1299
+departement,2,18,Semur-en-Auxois,,,21,2.b:1301
+departement,2,18,La Plaine-Saint-Denis,,,93,2.b:1303
+departement,2,18,Soumoulou,,,64,2.b:1304
+city,2,18,Liéfra par Fontette,,,Fontette,2.b:1308
+city,2,18,Forêt de Tronçais,,,Cérilly,2.b:1309
+city,2,18,Ganac-Foix,,,Ganac,2.b:1310
+city,2,18,Narbona,,,Narbonne,2.b:1311
+city,2,18,Narbouno,,,Narbonne,2.b:1312
+city,2,18,Harcourt,,,Thury-Harcourt-le-Hom,2.b:1313
+city,2,18,Grand-Serre,,,Le Grand-Serre,2.b:1314
+city,2,18,Janville,,,Janville-en-Beauce,2.b:1315
+city,2,18,Lisle-Jourdain,,,L'Isle-Jourdain,2.b:1316
+city,2,18,Saint-Servan-sur-Mer,,,Saint-Malo,2.b:1317
+city,2,18,Grèzes par Livernon,,,Livernon,2.b:1318
+city,2,18,Grossmoyeuvre,,,Moyeuvre-Grande,2.b:1319
+city,2,18,Hasparne,,,Hasparren,2.b:1320
+city,2,18,Gournay,,,Gournay-en-Bray,2.b:1321
+city,2,18,Graville-Sainte-Honorine,,,Le Havre,2.b:1322
+city,2,18,Havre,,,Le Havre,2.b:1323
+city,2,18,Sanvic,,,Le Havre,2.b:1324
+city,2,18,Gretz,,,Gretz-Armainvilliers,2.b:1325
+city,2,18,Agon,,,Agon-Coutainville,2.b:1326
+city,2,18,Aiacciu,,,Ajaccio,2.b:1327
+city,2,18,Aiaccu,,,Ajaccio,2.b:1328
+city,2,18,Ais,,,Aix-en-Provence,2.b:1329
+city,2,18,Ais-de-Prouvenço,,,Aix-en-Provence,2.b:1330
+city,2,18,Alby,,,Albi,2.b:1331
+city,2,18,Anneci,,,Annecy,2.b:1332
+city,2,18,Annoeullin,,,Annœullin,2.b:1333
+city,2,18,Ansac,,,Ansac-sur-Vienne,2.b:1334
+city,2,18,Arrens,,,Arrens-Marsous,2.b:1335
+city,2,18,Asnières,,,Asnières-sur-Seine,2.b:1336
+city,2,18,Auchy,,,Auchy-lez-Orchies,2.b:1337
+city,2,18,Aülourou,,,Urrugne,2.b:1338
+city,2,18,Aunay,,,Les Monts d'Aunay,2.b:1339
+city,2,18,Avenijon,,,Avignon,2.b:1340
+city,2,18,Awinion,,,Avignon,2.b:1341
+city,2,18,Bagnoles,,,Bagnoles de l'Orne Normandie,2.b:1342
+city,2,18,Baiona,,,Bayonne,2.b:1343
+city,2,18,Ballée,,,Val-du-Maine,2.b:1344
+city,2,18,Banvrid-ar-Beskont Pommerit-le-Vicomte,,,Pommerit-le-Vicomte,2.b:1345
+city,2,18,Bar-sur-Ornain,,,Bar-le-Duc,2.b:1346
+city,2,18,Baume-de-Transit,,,La Baume-de-Transit,2.b:1347
+city,2,18,Bayona,,,Bayonne,2.b:1348
+city,2,18,Bayonan,,,Bayonne,2.b:1349
+city,2,18,Beaufort-en-Vallée,,,Beaufort-en-Anjou,2.b:1350
+city,2,18,Belle-Ile-en-Mer,,,Le Palais,2.b:1351
+city,2,18,Belmontet,,,La Salvetat-Belmontet,2.b:1352
+city,2,18,Benoîte-Vaux,,,Rambluzin-et-Benoite-Vaux,2.b:1353
+city,2,18,Berck-Plage,,,Berck,2.b:1354
+city,2,18,Berck-sur-Mer,,,Berck,2.b:1355
+city,2,18,Bezanes,,,Bezannes,2.b:1356
+city,2,18,Bignac,,,Genac-Bignac,2.b:1357
+city,2,18,Bignac-de-Genac,,,Genac-Bignac,2.b:1358
+city,2,18,Billancourt,,,Boulogne-Billancourt,2.b:1359
+city,2,18,Billonébo-sur-Lot,,,Villeneuve-sur-Lot,2.b:1360
+city,2,18,Bolchen,,,Boulay-Moselle,2.b:1361
+city,2,18,Bordeaux-Cenon,,,Cenon,2.b:1362
+city,2,18,Bourbon-Vendée,,,La Roche-sur-Yon,2.b:1363
+city,2,18,Burdeos,,,Bordeaux,2.b:1364
+city,2,18,Caluire,,,Caluire-et-Cuire,2.b:1365
+city,2,18,Canon-par-Mézidon,,,Mézidon Vallée d'Auge,2.b:1366
+city,2,18,Cette,,,Sète,2.b:1367
+city,2,18,Chalon,,,Chalon-sur-Saône,2.b:1368
+city,2,18,Chantenay,,,Nantes,2.b:1369
+city,2,18,Chateauneuf-la-Forêt,,,Châteauneuf-la-Forêt,2.b:1370
+city,2,18,Châteauneuf-sur-Sarthe,,,Les Hauts-d'Anjou,2.b:1371
+city,2,18,Chêne-Galon,,,Belforêt-en-Perche,2.b:1372
+city,2,18,Civray-sur-Cher,,,Civray,2.b:1373
+city,2,18,Clarques,,,Saint-Augustin,2.b:1374
+city,2,18,Clermont l'Hérault,,,Clermont-l'Hérault,2.b:1375
+city,2,18,Clichy-la-Garenne,,,Clichy,2.b:1376
+city,2,18,Colayrac,,,Colayrac-Saint-Cirq,2.b:1377
+city,2,18,Comps-du-Var,,,Comps-sur-Artuby,2.b:1378
+city,2,18,Cournon,,,Cournon-d'Auvergne,2.b:1379
+city,2,18,Cournon d'Auvergne,,,Cournon-d'Auvergne,2.b:1380
+city,2,18,Cousin-la-Roche,,,Avallon,2.b:1381
+city,2,18,Dizy-Magenta,,,Dizy,2.b:1382
+city,2,18,Douaumont,,,Douaumont-Vaux,2.b:1383
+city,2,18,Douay,,,Douai,2.b:1384
+city,2,18,Duinkerken,,,Dunkerque,2.b:1385
+city,2,18,Fauquembergues France,,,Fauquembergues,2.b:1386
+city,2,18,Flêtre France,,,Flêtre,2.b:1387
+city,2,18,Fontaine-Heudebourg,,,Clef Vallée d'Eure,2.b:1388
+city,2,18,Fort de Tournoux,,,La Condamine-Châtelard,2.b:1389
+city,2,18,Fouix,,,Foix,2.b:1390
+city,2,18,Kemper,,,Quimper,2.b:1391
+city,2,18,Keraez,,,Carhaix-Plouguer,2.b:1392
+city,2,18,L'Estaque,,,Marseille,2.b:1393
+city,2,18,L'Orient,,,Lorient,2.b:1394
+city,2,18,La Chartre-sur-Loir,,,La Chartre-sur-le-Loir,2.b:1395
+city,2,18,La Chatre-sur-le-Loir,,,La Chartre-sur-le-Loir,2.b:1396
+city,2,18,La Davillière de L'Aiguillon-sur-Vie,,,L'Aiguillon-sur-Vie,2.b:1397
+city,2,18,La Lantière,,,Javené,2.b:1398
+city,2,18,La Panne,,,Muncq-Nieurlet,2.b:1399
+city,2,18,La Plaine-Saint-Denis,,,Saint-Denis,2.b:1400
+city,2,18,La Roche-Pozay,,,La Roche-Posay,2.b:1401
+city,2,18,La Varenne,,,Varennes-le-Grand,2.b:1402
+city,2,18,Labuzatié par Viane,,,Viane,2.b:1403
+city,2,18,Lambézellec,,,Brest,2.b:1404
+city,2,18,Laudun,,,Laudun-l'Ardoise,2.b:1405
+city,2,18,Laxou-lès-Nancy,,,Laxou,2.b:1406
+city,2,18,Le Gasquet,,,Val-d'Aigoual,2.b:1407
+city,2,18,Le Parc-Saint-Maur,,,Saint-Maur-des-Fossés,2.b:1408
+city,2,18,Le Puy,,,Le Puy-en-Velay,2.b:1409
+city,2,18,Lentière en Javené,,,Javené,2.b:1410
+city,2,18,Les Forges-de-Tronçais par Saint-Bonnet-Tronçais,,,Saint-Bonnet-Tronçais,2.b:1411
+city,2,18,Les Quatre-Routes,,,Le Vignon-en-Quercy,2.b:1412
+city,2,18,Les Versannes La Douze,,,La Douze,2.b:1413
+city,2,18,Levallois,,,Levallois-Perret,2.b:1414
+city,2,18,Lione,,,Lyon,2.b:1415
+city,2,18,Lons-Le-Saulnier,,,Lons-le-Saunier,2.b:1416
+city,2,18,Loures,,,Loures-Barousse,2.b:1417
+city,2,18,Macon,,,Mâcon,2.b:1418
+city,2,18,Magnac-la-Valette,,,Magnac-Lavalette-Villars,2.b:1419
+city,2,18,Malaville,,,Bellevigne,2.b:1420
+city,2,18,Marseglia,,,Marseille,2.b:1421
+city,2,18,Marsella,,,Marseille,2.b:1422
+city,2,18,Marsiglia,,,Marseille,2.b:1423
+city,2,18,Marsiho,,,Marseille,2.b:1424
+city,2,18,Marsīlyā,,,Marseille,2.b:1425
+city,2,18,Massoult par Laignes,,,Laignes,2.b:1426
+city,2,18,Migennes-Laroche,,,Migennes,2.b:1427
+city,2,18,Montbuzat,,,Araules,2.b:1428
+city,2,18,Montceau-les-mines,,,Montceau-les-Mines,2.b:1429
+city,2,18,Montroulez,,,Morlaix,2.b:1430
+city,2,18,Mount-Peliè,,,Montpellier,2.b:1431
+city,2,18,Mount-Pelié,,,Montpellier,2.b:1432
+city,2,18,Mount-Pélié,,,Montpellier,2.b:1433
+city,2,18,Mouriés,,,Mouriès,2.b:1434
+city,2,18,Moussey-Bataville,,,Moussey,2.b:1435
+city,2,18,Mézières-Charleville,,,Charleville-Mézières,2.b:1436
+city,2,18,Mézières-lès-Cléry,,,Mézières-lez-Cléry,2.b:1437
+city,2,18,Napoléon-Vendée,,,La Roche-sur-Yon,2.b:1438
+city,2,18,Neuilly,,,Neuilly-sur-Seine,2.b:1439
+city,2,18,Neuvelle-la-Charité,,,Neuvelle-lès-la-Charité,2.b:1440
+city,2,18,Nieuil-sur-l'Autize,,,Rives-d'Autise,2.b:1441
+city,2,18,Nieul-sur-l'Autise,,,Rives-d'Autise,2.b:1442
+city,2,18,Nieul-sur-l'Autize,,,Rives-d'Autise,2.b:1443
+city,2,18,Nimé,,,Nîmes,2.b:1444
+city,2,18,Nismes,,,Nîmes,2.b:1445
+city,2,18,Nizza,,,Nice,2.b:1446
+city,2,18,Nizza-Marittima,,,Nice,2.b:1447
+city,2,18,Néris,,,Néris-les-Bains,2.b:1448
+city,2,18,Oradour-d'Aigre,,,Oradour,2.b:1449
+city,2,18,Palavas,,,Palavas-les-Flots,2.b:1450
+city,2,18,Paris-Neuilly,,,Neuilly-sur-Seine,2.b:1451
+city,2,18,Piriac,,,Piriac-sur-Mer,2.b:1452
+city,2,18,Plonevez-ar-Faou,,,Plonévez-du-Faou,2.b:1453
+city,2,18,Pludalmezo Ploudalmézeau,,,Ploudalmézeau,2.b:1454
+city,2,18,Pont-Château,,,Pontchâteau,2.b:1455
+city,2,18,Pont-Levoy,,,Pontlevoy,2.b:1456
+city,2,18,Pont-de-Briques,,,Saint-Étienne-au-Mont,2.b:1457
+city,2,18,Pont-de-la-Maye,,,Villenave-d'Ornon,2.b:1458
+city,2,18,Puicheric,,,Puichéric,2.b:1459
+city,2,18,Rheims,,,Reims,2.b:1460
+city,2,18,Riol,,,Saint-Céré,2.b:1461
+city,2,18,Rombach,,,Rombas,2.b:1462
+city,2,18,Rosendaël-lez-Dunkerque,,,Dunkerque,2.b:1463
+city,2,18,Rouillac Charente,,,Rouillac,2.b:1464
+city,2,18,Rozoy-en-Brie,,,Rozay-en-Brie,2.b:1465
+city,2,18,Saar-Union,,,Sarreguemines,2.b:1466
+city,2,18,Saint Gaudens,,,Saint-Gaudens,2.b:1467
+city,2,18,Saint-Brice-de-Cognac,,,Saint-Brice,2.b:1468
+city,2,18,Saint-Brieuc ou Rennes,,,Rennes,2.b:1469
+city,2,18,Saint-Brévin,,,Saint-Brevin-les-Pins,2.b:1470
+city,2,18,Saint-Brévin-l'Océan,,,Saint-Brevin-les-Pins,2.b:1471
+city,2,18,Saint-Donat,,,Saint-Donat-sur-l'Herbasse,2.b:1472
+city,2,18,Saint-Etienne,,,Saint-Étienne,2.b:1473
+city,2,18,Saint-Léonard,,,Saint-Léonard-de-Noblat,2.b:1474
+city,2,18,Saint-Magne par Hostens,,,Hostens,2.b:1475
+city,2,18,Saint-Marcel-d'Aude,,,Saint-Marcel-sur-Aude,2.b:1476
+city,2,18,Saint-Maur,,,Saint-Maur-des-Fossés,2.b:1477
+city,2,18,Saint-Paul,,,Rezé,2.b:1478
+city,2,18,Saint-Projet,,,La Rochefoucauld-en-Angoumois,2.b:1479
+city,2,18,Sainte-Colombe,,,Sainte-Colombe-en-Bruilhois,2.b:1480
+city,2,18,Sainte-Foy,,,Sainte-Foy-la-Grande,2.b:1481
+city,2,18,Sainte-Radegonde-en-Touraine,,,Tours,2.b:1482
+city,2,18,Salelles,,,Sallèles-d'Aude,2.b:1483
+city,2,18,Soulac,,,Soulac-sur-Mer,2.b:1484
+city,2,18,Soulac-les-Bains,,,Soulac-sur-Mer,2.b:1485
+city,2,18,St-Romain-de-Lerps,,,Saint-Romain-de-Lerps,2.b:1486
+city,2,18,St-Sever-de-Rustan,,,Saint-Sever-de-Rustan,2.b:1487
+city,2,18,Strassburg-Neudorf,,,Strasbourg,2.b:1488
+city,2,18,Talence-Bordeaux,,,Talence,2.b:1489
+city,2,18,Tarascoun-sus-Rose,,,Tarascon,2.b:1490
+city,2,18,Tessé-la-Madeleine,,,Bagnoles de l'Orne Normandie,2.b:1491
+city,2,18,Tolose,,,Toulouse,2.b:1492
+city,2,18,Touloun,,,Toulon,2.b:1493
+city,2,18,Treigny,,,Treigny-Perreuse-Sainte-Colombe,2.b:1494
+city,2,18,Valence-sur-Rhône,,,Valence,2.b:1495
+city,2,18,Vals,,,Saint-Barthélemy-de-Vals,2.b:1496
+city,2,18,Vertus,,,Blancs-Coteaux,2.b:1497
+city,2,18,Vieux-Charmont par Sochaux,,,Sochaux,2.b:1498
+city,2,18,Ville-Affranchie,,,Lyon,2.b:1499
+city,2,18,Villechaise,,,Saint-Maurice-des-Lions,2.b:1500
+city,2,18,Villedieu-les-Poêles,,,Villedieu-les-Poêles-Rouffigny,2.b:1501
+city,2,18,Villemur,,,Villemur-sur-Tarn,2.b:1502
+city,2,18,Vilo-Diéu,,,Villedieu,2.b:1503
+city,2,18,Viviers-sur-Rhône,,,Viviers,2.b:1504
+city,2,18,et se trouve à Chaalons,,,Châlons-en-Champagne,2.b:1505
+city,2,18,le Pouliguen,,,Le Pouliguen,2.b:1506
+city,2,18,Évian,,,Évian-les-Bains,2.b:1507
+city,2,18,Bascon par Château-Thierry,,,Château-Thierry,2.b:1508
+city,2,18,Belin,,,Belin-Béliet,2.b:1509
+city,2,18,Châtillon-sous-Bagneux,,,Châtillon,2.b:1510
+city,1,18,Anvers,,,,2.c:152
+city,1,18,Barcelona,,,,2.c:153
+city,1,18,Berlin,,,,2.c:154
+city,1,18,Brüssel,,,,2.c:155
+city,1,18,Budapest,,,,2.c:156
+city,1,18,Commune-Affranchie,,,,2.c:157
+city,1,18,Detroit,,,,2.c:158
+city,1,18,Londres,,,,2.c:159
+city,1,18,Kecskemét,,,,2.c:160
+city,1,18,Freiburg im Breisgau,,,,2.c:161
+city,1,18,Gand,,,,2.c:162
+city,1,18,Finstingen,,,,2.c:163
+city,1,18,Madrid,,,,2.c:164
+city,1,18,Marchienne-au-Pont Belgique,,,,2.c:165
+city,1,18,Mayen Allemagne,,,,2.c:166
+city,1,18,Mouscron,,,,2.c:167
+city,1,18,Namur,,,,2.c:168
+city,1,18,Ostende,,,,2.c:169
+city,1,18,San Remo,,,,2.c:170
+city,1,18,Sydney Australie,,,,2.c:171
+city,1,18,Tournai,,,,2.c:172
+city,1,18,Trier,,,,2.c:173
+city,1,18,Upper Darby,,,,2.c:174
+city,1,18,À la Guadeloupe,,,,2.c:175
+departement,1,18,Courbevoie,,,92,2.c:545 2.c:547 2.c:555
+departement,1,18,Évian,,,74,2.c:546 2.c:682
+departement,1,18,Sisteron,,,4,2.c:548
+departement,1,18,Cuers,,,83,2.c:549
+departement,1,18,Marsiglia,,,13,2.c:550
+departement,1,18,Dizy-Magenta,,,51,2.c:551 2.c:640
+departement,1,18,Saint-Quentin,,,2,2.c:552 2.c:637 2.c:657 2.c:664
+departement,1,18,Clichy-la-Garenne,,,92,2.c:553
+departement,1,18,Bourg-la-Reine,,,92,2.c:554 2.c:577
+departement,1,18,Cette,,,34,2.c:556 2.c:558 2.c:603
+departement,1,18,Caluire,,,69,2.c:557
+departement,1,18,Compiègne,,,60,2.c:559 2.c:661 2.c:665 2.c:673 2.c:690
+departement,1,18,Comps-du-Var,,,83,2.c:560
+departement,1,18,Nizza,,,6,2.c:561 2.c:697
+departement,1,18,Saint-Marcel-d'Aude,,,11,2.c:562 2.c:610
+departement,1,18,Vilo-Diéu,,,84,2.c:563
+departement,1,18,Arcueil,,,94,2.c:564 2.c:595 2.c:629 2.c:659 2.c:683
+departement,1,18,Asnières,,,92,2.c:565 2.c:611
+departement,1,18,Viviers-sur-Rhône,,,7,2.c:566 2.c:672
+departement,1,18,Plassac,,,33,2.c:567
+departement,1,18,Bignac,,,16,2.c:568 2.c:691
+departement,1,18,Bignac-de-Genac,,,16,2.c:569 2.c:692
+departement,1,18,Oradour-d'Aigre,,,16,2.c:570 2.c:693
+departement,1,18,Saint-Brice-de-Cognac,,,16,2.c:571 2.c:694
+departement,1,18,Garches,,,92,2.c:572
+departement,1,18,La Guerche-de-Bretagne,,,35,2.c:573
+departement,1,18,Marseglia,,,13,2.c:574
+departement,1,18,Saint-Cloud,,,92,2.c:576 2.c:676
+departement,1,18,Château-Chinon (Ville),,,58,2.c:578 2.c:598
+departement,1,18,Lanmeur,,,29,2.c:579
+departement,1,18,Neuilly,,,92,2.c:580 2.c:601 2.c:614 2.c:643
+departement,1,18,Beauregard,,,1,2.c:582
+departement,1,18,Bordeaux-Cenon,,,33,2.c:583
+departement,1,18,Brive-la-Gaillarde,,,19,2.c:584
+departement,1,18,Sainte-Foy,,,33,2.c:586
+departement,1,18,Lons-Le-Saulnier,,,39,2.c:587 2.c:704
+departement,1,18,Lons-le-Saunier,,,39,2.c:588 2.c:677
+departement,1,18,Aubenas,,,7,2.c:589
+departement,1,18,Mont-sous-Vaudrey,,,39,2.c:590
+departement,1,18,Privas,,,7,2.c:591
+departement,1,18,Saint-Romain-de-Lerps,,,7,2.c:592
+departement,1,18,St-Romain-de-Lerps,,,7,2.c:593
+departement,1,18,Tournon-sur-Rhône,,,7,2.c:594
+departement,1,18,Gournay,,,76,2.c:596
+departement,1,18,Havre,,,76,2.c:597
+departement,1,18,Clamart,,,92,2.c:599
+departement,1,18,Lorient,,,56,2.c:600
+departement,1,18,Saint-Brieuc ou Rennes,,,35,2.c:602 2.c:644
+departement,1,18,Fontenay-sous-Bois,,,94,2.c:604
+departement,1,18,Le Pré-Saint-Gervais,,,93,2.c:605 2.c:674
+departement,1,18,Nogent-sur-Marne,,,94,2.c:606 2.c:641
+departement,1,18,Belmontet,,,82,2.c:607 2.c:626
+departement,1,18,Loures,,,65,2.c:608
+departement,1,18,Le Gasquet,,,30,2.c:609
+departement,1,18,Ballée,,,53,2.c:612 2.c:678
+departement,1,18,Lambézellec,,,29,2.c:613
+departement,1,18,Civray-sur-Cher,,,18,2.c:615
+departement,1,18,Pludalmezo Ploudalmézeau,,,29,2.c:616
+departement,1,18,Auxonne,,,21,2.c:617
+departement,1,18,Neuvelle-la-Charité,,,70,2.c:618
+departement,1,18,Vieux-Charmont par Sochaux,,,25,2.c:619
+departement,1,18,Gien,,,45,2.c:620 2.c:702
+departement,1,18,Mézières-lès-Cléry,,,45,2.c:621
+departement,1,18,Fougères,,,35,2.c:622
+departement,1,18,Les Sables-d'Olonne,,,85,2.c:623
+departement,1,18,Billancourt,,,92,2.c:624 2.c:635 2.c:684
+departement,1,18,Châteaurenard,,,13,2.c:625
+departement,1,18,La Réole,,,33,2.c:627
+departement,1,18,Laudun,,,30,2.c:628
+departement,1,18,Beaufort-en-Vallée,,,49,2.c:630
+departement,1,18,Châteauneuf-sur-Sarthe,,,49,2.c:631
+departement,1,18,Saint-Affrique,,,12,2.c:632 2.c:655
+departement,1,18,Bascon par Château-Thierry,,,2,2.c:633
+departement,1,18,Beauvais,,,60,2.c:634
+departement,1,18,Saint-Maur,,,94,2.c:636
+departement,1,18,Malroy,,,57,2.c:638
+departement,1,18,Levallois,,,92,2.c:639
+departement,1,18,Orsay,,,91,2.c:642
+departement,1,18,Schwindratzheim,,,67,2.c:645
+departement,1,18,Strassburg-Neudorf,,,67,2.c:646
+departement,1,18,Boulogne-Billancourt,,,92,2.c:647
+departement,1,18,Bruay-la-Buissière,,,62,2.c:648
+departement,1,18,Châtillon-sous-Bagneux,,,92,2.c:649
+departement,1,18,Clarques,,,62,2.c:650
+departement,1,18,Crillon,,,60,2.c:651 2.c:662
+departement,1,18,Fauquembergues France,,,62,2.c:652
+departement,1,18,Fort de Tournoux,,,4,2.c:653
+departement,1,18,Fresnes,,,94,2.c:654
+departement,1,18,Saint-Amand-Montrond,,,18,2.c:656
+departement,1,18,Sceaux,,,92,2.c:658
+departement,1,18,Séez,,,73,2.c:660
+departement,1,18,Flêtre France,,,59,2.c:663
+departement,1,18,Arrens,,,65,2.c:666
+departement,1,18,Meung-sur-Loire,,,45,2.c:667
+departement,1,18,Belin,,,33,2.c:669
+departement,1,18,Nontron,,,24,2.c:670
+departement,1,18,Maisons-Alfort,,,94,2.c:671
+departement,1,18,Mazamet,,,81,2.c:675
+departement,1,18,Chêne-Galon,,,61,2.c:679
+departement,1,18,Anneci,,,74,2.c:680
+departement,1,18,Présilly,,,74,2.c:681
+departement,1,18,Canon-par-Mézidon,,,14,2.c:685
+departement,1,18,Chaumont-en-Vexin,,,60,2.c:686
+departement,1,18,Fontaine-Heudebourg,,,27,2.c:687
+departement,1,18,Paris-Neuilly,,,92,2.c:688
+departement,1,18,Tourcoing,,,59,2.c:689
+departement,1,18,Puicheric,,,11,2.c:695
+departement,1,18,Le Parc-Saint-Maur,,,94,2.c:696
+departement,1,18,Beaucaire,,,30,2.c:698
+departement,1,18,Tarascoun-sus-Rose,,,13,2.c:699
+departement,1,18,Saint-Maixent-l'École,,,79,2.c:700
+departement,1,18,Montmorency,,,95,2.c:701
+departement,1,18,Semur-en-Auxois,,,21,2.c:703 2.c:1559
+departement,1,18,La Plaine-Saint-Denis,,,93,2.c:705
+departement,1,18,Soumoulou,,,64,2.c:706
+city,1,18,Liéfra par Fontette,,,Fontette,2.c:710
+city,1,18,Forêt de Tronçais,,,Cérilly,2.c:711
+city,1,18,Ganac-Foix,,,Ganac,2.c:712
+city,1,18,Narbona,,,Narbonne,2.c:713
+city,1,18,Narbouno,,,Narbonne,2.c:714
+city,1,18,Harcourt,,,Thury-Harcourt-le-Hom,2.c:715
+city,1,18,Grand-Serre,,,Le Grand-Serre,2.c:716
+city,1,18,Janville,,,Janville-en-Beauce,2.c:717
+city,1,18,Lisle-Jourdain,,,L'Isle-Jourdain,2.c:718
+city,1,18,Saint-Servan-sur-Mer,,,Saint-Malo,2.c:719
+city,1,18,Grèzes par Livernon,,,Livernon,2.c:720
+city,1,18,Grossmoyeuvre,,,Moyeuvre-Grande,2.c:721
+city,1,18,Hasparne,,,Hasparren,2.c:722
+city,1,18,Gournay,,,Gournay-en-Bray,2.c:723
+city,1,18,Graville-Sainte-Honorine,,,Le Havre,2.c:724
+city,1,18,Havre,,,Le Havre,2.c:725
+city,1,18,Sanvic,,,Le Havre,2.c:726
+city,1,18,Gretz,,,Gretz-Armainvilliers,2.c:727
+city,1,18,Agon,,,Agon-Coutainville,2.c:728
+city,1,18,Aiacciu,,,Ajaccio,2.c:729
+city,1,18,Aiaccu,,,Ajaccio,2.c:730
+city,1,18,Ais,,,Aix-en-Provence,2.c:731
+city,1,18,Ais-de-Prouvenço,,,Aix-en-Provence,2.c:732
+city,1,18,Alby,,,Albi,2.c:733
+city,1,18,Anneci,,,Annecy,2.c:734
+city,1,18,Annoeullin,,,Annœullin,2.c:735
+city,1,18,Ansac,,,Ansac-sur-Vienne,2.c:736
+city,1,18,Arrens,,,Arrens-Marsous,2.c:737
+city,1,18,Asnières,,,Asnières-sur-Seine,2.c:738
+city,1,18,Auchy,,,Auchy-lez-Orchies,2.c:739
+city,1,18,Aülourou,,,Urrugne,2.c:740
+city,1,18,Aunay,,,Les Monts d'Aunay,2.c:741
+city,1,18,Avenijon,,,Avignon,2.c:742
+city,1,18,Awinion,,,Avignon,2.c:743
+city,1,18,Bagnoles,,,Bagnoles de l'Orne Normandie,2.c:744
+city,1,18,Baiona,,,Bayonne,2.c:745
+city,1,18,Ballée,,,Val-du-Maine,2.c:746
+city,1,18,Banvrid-ar-Beskont Pommerit-le-Vicomte,,,Pommerit-le-Vicomte,2.c:747
+city,1,18,Bar-sur-Ornain,,,Bar-le-Duc,2.c:748
+city,1,18,Baume-de-Transit,,,La Baume-de-Transit,2.c:749
+city,1,18,Bayona,,,Bayonne,2.c:750
+city,1,18,Bayonan,,,Bayonne,2.c:751
+city,1,18,Beaufort-en-Vallée,,,Beaufort-en-Anjou,2.c:752
+city,1,18,Belle-Ile-en-Mer,,,Le Palais,2.c:753
+city,1,18,Belmontet,,,La Salvetat-Belmontet,2.c:754
+city,1,18,Benoîte-Vaux,,,Rambluzin-et-Benoite-Vaux,2.c:755
+city,1,18,Berck-Plage,,,Berck,2.c:756
+city,1,18,Berck-sur-Mer,,,Berck,2.c:757
+city,1,18,Bezanes,,,Bezannes,2.c:758
+city,1,18,Bignac,,,Genac-Bignac,2.c:759
+city,1,18,Bignac-de-Genac,,,Genac-Bignac,2.c:760
+city,1,18,Billancourt,,,Boulogne-Billancourt,2.c:761
+city,1,18,Billonébo-sur-Lot,,,Villeneuve-sur-Lot,2.c:762
+city,1,18,Bolchen,,,Boulay-Moselle,2.c:763
+city,1,18,Bordeaux-Cenon,,,Cenon,2.c:764
+city,1,18,Bourbon-Vendée,,,La Roche-sur-Yon,2.c:765
+city,1,18,Burdeos,,,Bordeaux,2.c:766
+city,1,18,Caluire,,,Caluire-et-Cuire,2.c:767
+city,1,18,Canon-par-Mézidon,,,Mézidon Vallée d'Auge,2.c:768
+city,1,18,Cette,,,Sète,2.c:769
+city,1,18,Chalon,,,Chalon-sur-Saône,2.c:770
+city,1,18,Chantenay,,,Nantes,2.c:771
+city,1,18,Chateauneuf-la-Forêt,,,Châteauneuf-la-Forêt,2.c:772
+city,1,18,Châteauneuf-sur-Sarthe,,,Les Hauts-d'Anjou,2.c:773
+city,1,18,Chêne-Galon,,,Belforêt-en-Perche,2.c:774
+city,1,18,Civray-sur-Cher,,,Civray,2.c:775
+city,1,18,Clarques,,,Saint-Augustin,2.c:776
+city,1,18,Clermont l'Hérault,,,Clermont-l'Hérault,2.c:777
+city,1,18,Clichy-la-Garenne,,,Clichy,2.c:778
+city,1,18,Colayrac,,,Colayrac-Saint-Cirq,2.c:779
+city,1,18,Comps-du-Var,,,Comps-sur-Artuby,2.c:780
+city,1,18,Cournon,,,Cournon-d'Auvergne,2.c:781
+city,1,18,Cournon d'Auvergne,,,Cournon-d'Auvergne,2.c:782
+city,1,18,Cousin-la-Roche,,,Avallon,2.c:783
+city,1,18,Dizy-Magenta,,,Dizy,2.c:784
+city,1,18,Douaumont,,,Douaumont-Vaux,2.c:785
+city,1,18,Douay,,,Douai,2.c:786
+city,1,18,Duinkerken,,,Dunkerque,2.c:787
+city,1,18,Fauquembergues France,,,Fauquembergues,2.c:788
+city,1,18,Flêtre France,,,Flêtre,2.c:789
+city,1,18,Fontaine-Heudebourg,,,Clef Vallée d'Eure,2.c:790
+city,1,18,Fort de Tournoux,,,La Condamine-Châtelard,2.c:791
+city,1,18,Fouix,,,Foix,2.c:792
+city,1,18,Kemper,,,Quimper,2.c:793
+city,1,18,Keraez,,,Carhaix-Plouguer,2.c:794
+city,1,18,L'Estaque,,,Marseille,2.c:795
+city,1,18,L'Orient,,,Lorient,2.c:796
+city,1,18,La Chartre-sur-Loir,,,La Chartre-sur-le-Loir,2.c:797
+city,1,18,La Chatre-sur-le-Loir,,,La Chartre-sur-le-Loir,2.c:798
+city,1,18,La Davillière de L'Aiguillon-sur-Vie,,,L'Aiguillon-sur-Vie,2.c:799
+city,1,18,La Lantière,,,Javené,2.c:800
+city,1,18,La Panne,,,Muncq-Nieurlet,2.c:801
+city,1,18,La Plaine-Saint-Denis,,,Saint-Denis,2.c:802
+city,1,18,La Roche-Pozay,,,La Roche-Posay,2.c:803
+city,1,18,La Varenne,,,Varennes-le-Grand,2.c:804
+city,1,18,Labuzatié par Viane,,,Viane,2.c:805
+city,1,18,Lambézellec,,,Brest,2.c:806
+city,1,18,Laudun,,,Laudun-l'Ardoise,2.c:807
+city,1,18,Laxou-lès-Nancy,,,Laxou,2.c:808
+city,1,18,Le Gasquet,,,Val-d'Aigoual,2.c:809
+city,1,18,Le Parc-Saint-Maur,,,Saint-Maur-des-Fossés,2.c:810
+city,1,18,Le Puy,,,Le Puy-en-Velay,2.c:811
+city,1,18,Lentière en Javené,,,Javené,2.c:812
+city,1,18,Les Forges-de-Tronçais par Saint-Bonnet-Tronçais,,,Saint-Bonnet-Tronçais,2.c:813
+city,1,18,Les Quatre-Routes,,,Le Vignon-en-Quercy,2.c:814
+city,1,18,Les Versannes La Douze,,,La Douze,2.c:815
+city,1,18,Levallois,,,Levallois-Perret,2.c:816
+city,1,18,Lione,,,Lyon,2.c:817
+city,1,18,Lons-Le-Saulnier,,,Lons-le-Saunier,2.c:818
+city,1,18,Loures,,,Loures-Barousse,2.c:819
+city,1,18,Macon,,,Mâcon,2.c:820
+city,1,18,Magnac-la-Valette,,,Magnac-Lavalette-Villars,2.c:821
+city,1,18,Malaville,,,Bellevigne,2.c:822
+city,1,18,Marseglia,,,Marseille,2.c:823
+city,1,18,Marsella,,,Marseille,2.c:824
+city,1,18,Marsiglia,,,Marseille,2.c:825
+city,1,18,Marsiho,,,Marseille,2.c:826
+city,1,18,Marsīlyā,,,Marseille,2.c:827
+city,1,18,Massoult par Laignes,,,Laignes,2.c:828
+city,1,18,Migennes-Laroche,,,Migennes,2.c:829
+city,1,18,Montbuzat,,,Araules,2.c:830
+city,1,18,Montceau-les-mines,,,Montceau-les-Mines,2.c:831
+city,1,18,Montroulez,,,Morlaix,2.c:832
+city,1,18,Mount-Peliè,,,Montpellier,2.c:833
+city,1,18,Mount-Pelié,,,Montpellier,2.c:834
+city,1,18,Mount-Pélié,,,Montpellier,2.c:835
+city,1,18,Mouriés,,,Mouriès,2.c:836
+city,1,18,Moussey-Bataville,,,Moussey,2.c:837
+city,1,18,Mézières-Charleville,,,Charleville-Mézières,2.c:838
+city,1,18,Mézières-lès-Cléry,,,Mézières-lez-Cléry,2.c:839
+city,1,18,Napoléon-Vendée,,,La Roche-sur-Yon,2.c:840
+city,1,18,Neuilly,,,Neuilly-sur-Seine,2.c:841
+city,1,18,Neuvelle-la-Charité,,,Neuvelle-lès-la-Charité,2.c:842
+city,1,18,Nieuil-sur-l'Autize,,,Rives-d'Autise,2.c:843
+city,1,18,Nieul-sur-l'Autise,,,Rives-d'Autise,2.c:844
+city,1,18,Nieul-sur-l'Autize,,,Rives-d'Autise,2.c:845
+city,1,18,Nimé,,,Nîmes,2.c:846
+city,1,18,Nismes,,,Nîmes,2.c:847
+city,1,18,Nizza,,,Nice,2.c:848
+city,1,18,Nizza-Marittima,,,Nice,2.c:849
+city,1,18,Néris,,,Néris-les-Bains,2.c:850
+city,1,18,Oradour-d'Aigre,,,Oradour,2.c:851
+city,1,18,Palavas,,,Palavas-les-Flots,2.c:852
+city,1,18,Paris-Neuilly,,,Neuilly-sur-Seine,2.c:853
+city,1,18,Piriac,,,Piriac-sur-Mer,2.c:854
+city,1,18,Plonevez-ar-Faou,,,Plonévez-du-Faou,2.c:855
+city,1,18,Pludalmezo Ploudalmézeau,,,Ploudalmézeau,2.c:856
+city,1,18,Pont-Château,,,Pontchâteau,2.c:857
+city,1,18,Pont-Levoy,,,Pontlevoy,2.c:858
+city,1,18,Pont-de-Briques,,,Saint-Étienne-au-Mont,2.c:859
+city,1,18,Pont-de-la-Maye,,,Villenave-d'Ornon,2.c:860
+city,1,18,Puicheric,,,Puichéric,2.c:861
+city,1,18,Rheims,,,Reims,2.c:862
+city,1,18,Riol,,,Saint-Céré,2.c:863
+city,1,18,Rombach,,,Rombas,2.c:864
+city,1,18,Rosendaël-lez-Dunkerque,,,Dunkerque,2.c:865
+city,1,18,Rouillac Charente,,,Rouillac,2.c:866
+city,1,18,Rozoy-en-Brie,,,Rozay-en-Brie,2.c:867
+city,1,18,Saar-Union,,,Sarreguemines,2.c:868
+city,1,18,Saint Gaudens,,,Saint-Gaudens,2.c:869
+city,1,18,Saint-Brice-de-Cognac,,,Saint-Brice,2.c:870
+city,1,18,Saint-Brieuc ou Rennes,,,Rennes,2.c:871
+city,1,18,Saint-Brévin,,,Saint-Brevin-les-Pins,2.c:872
+city,1,18,Saint-Brévin-l'Océan,,,Saint-Brevin-les-Pins,2.c:873
+city,1,18,Saint-Donat,,,Saint-Donat-sur-l'Herbasse,2.c:874
+city,1,18,Saint-Etienne,,,Saint-Étienne,2.c:875
+city,1,18,Saint-Léonard,,,Saint-Léonard-de-Noblat,2.c:876
+city,1,18,Saint-Magne par Hostens,,,Hostens,2.c:877
+city,1,18,Saint-Marcel-d'Aude,,,Saint-Marcel-sur-Aude,2.c:878
+city,1,18,Saint-Maur,,,Saint-Maur-des-Fossés,2.c:879
+city,1,18,Saint-Paul,,,Rezé,2.c:880
+city,1,18,Saint-Projet,,,La Rochefoucauld-en-Angoumois,2.c:881
+city,1,18,Sainte-Colombe,,,Sainte-Colombe-en-Bruilhois,2.c:882
+city,1,18,Sainte-Foy,,,Sainte-Foy-la-Grande,2.c:883
+city,1,18,Sainte-Radegonde-en-Touraine,,,Tours,2.c:884
+city,1,18,Salelles,,,Sallèles-d'Aude,2.c:885
+city,1,18,Soulac,,,Soulac-sur-Mer,2.c:886
+city,1,18,Soulac-les-Bains,,,Soulac-sur-Mer,2.c:887
+city,1,18,St-Romain-de-Lerps,,,Saint-Romain-de-Lerps,2.c:888
+city,1,18,St-Sever-de-Rustan,,,Saint-Sever-de-Rustan,2.c:889
+city,1,18,Strassburg-Neudorf,,,Strasbourg,2.c:890
+city,1,18,Talence-Bordeaux,,,Talence,2.c:891
+city,1,18,Tarascoun-sus-Rose,,,Tarascon,2.c:892
+city,1,18,Tessé-la-Madeleine,,,Bagnoles de l'Orne Normandie,2.c:893
+city,1,18,Tolose,,,Toulouse,2.c:894
+city,1,18,Touloun,,,Toulon,2.c:895
+city,1,18,Treigny,,,Treigny-Perreuse-Sainte-Colombe,2.c:896
+city,1,18,Valence-sur-Rhône,,,Valence,2.c:897
+city,1,18,Vals,,,Saint-Barthélemy-de-Vals,2.c:898
+city,1,18,Vertus,,,Blancs-Coteaux,2.c:899
+city,1,18,Vieux-Charmont par Sochaux,,,Sochaux,2.c:900
+city,1,18,Ville-Affranchie,,,Lyon,2.c:901
+city,1,18,Villechaise,,,Saint-Maurice-des-Lions,2.c:902
+city,1,18,Villedieu-les-Poêles,,,Villedieu-les-Poêles-Rouffigny,2.c:903
+city,1,18,Villemur,,,Villemur-sur-Tarn,2.c:904
+city,1,18,Vilo-Diéu,,,Villedieu,2.c:905
+city,1,18,Viviers-sur-Rhône,,,Viviers,2.c:906
+city,1,18,et se trouve à Chaalons,,,Châlons-en-Champagne,2.c:907
+city,1,18,le Pouliguen,,,Le Pouliguen,2.c:908
+city,1,18,Évian,,,Évian-les-Bains,2.c:909
+city,1,18,Bascon par Château-Thierry,,,Château-Thierry,2.c:910
+city,1,18,Belin,,,Belin-Béliet,2.c:911
+city,1,18,Châtillon-sous-Bagneux,,,Châtillon,2.c:912
+city,1,18,Ben Gardan,,,,2.c:1489
+city,1,18,Berna,,,,2.c:1490
+city,1,18,Berne,,,,2.c:1491
+city,1,18,Biasca,,,,2.c:1492
+city,1,18,Bilbao,,,,2.c:1493
+city,1,18,Bochum Allemagne,,,,2.c:1494
+city,1,18,Brussel,,,,2.c:1495
+city,1,18,Bône Algérie,,,,2.c:1496
+city,1,18,Ciney,,,,2.c:1497
+city,1,18,Den Haag,,,,2.c:1498
+city,1,18,Frankfurt-am-Main,,,,2.c:1499
+city,1,18,Herne Allemagne,,,,2.c:1500
+city,1,18,La Haye,,,,2.c:1501
+city,1,18,Leipzig,,,,2.c:1502
+city,1,18,Lierre,,,,2.c:1503
+city,1,18,Londra,,,,2.c:1504
+city,1,18,Londyn,,,,2.c:1505
+city,1,18,Lugano,,,,2.c:1506
+city,1,18,Luxembourg,,,,2.c:1507
+city,1,18,Maiano,,,,2.c:1508
+city,1,18,Mülhausen,,,,2.c:1509
+city,1,18,Poznań Pologne,,,,2.c:1510
+city,1,18,Rickmansworth,,,,2.c:1511
+city,1,18,Rotterdam,,,,2.c:1512
+city,1,18,San Sebastián,,,,2.c:1513
+city,1,18,Shaerbeech,,,,2.c:1514
+city,1,18,Uccle Belgique,,,,2.c:1515
+city,1,18,Wien,,,,2.c:1516
+city,1,18,pluviôse an VIII-,,,,2.c:1517
+city,1,18,Forest,,,,2.c:1518
+departement,1,18,Valserhône,,,1,2.c:1520
+departement,1,18,Vervins,,,2,2.c:1521
+departement,1,18,Digne-les-Bains,,,4,2.c:1522
+departement,1,18,Entrevaux,,,4,2.c:1523
+departement,1,18,Manosque,,,4,2.c:1524
+departement,1,18,Laragne-Montéglin,,,5,2.c:1525
+departement,1,18,Ribiers,,,5,2.c:1526
+departement,1,18,Saint-Bonnet,,,5,2.c:1527
+departement,1,18,Saint-Bonnet-en-Champsaur,,,5,2.c:1528
+departement,1,18,Menton,,,6,2.c:1529
+departement,1,18,Annonay,,,7,2.c:1530
+departement,1,18,Bourg-Saint-Andéol,,,7,2.c:1531
+departement,1,18,Bourg-St-Andéol,,,7,2.c:1532
+departement,1,18,Chomerac,,,7,2.c:1533
+departement,1,18,Le Teil d'Ardèche,,,7,2.c:1534
+departement,1,18,Saint-Julien-du-Guâ,,,7,2.c:1535
+departement,1,18,Torcy-Sedan,,,8,2.c:1536
+departement,1,18,Le Carcanet,,,9,2.c:1537
+departement,1,18,Arcis-sur-Aube,,,10,2.c:1538
+departement,1,18,Romilly,,,10,2.c:1539
+departement,1,18,Carcassonne,,,11,2.c:1540
+departement,1,18,Puichéric,,,11,2.c:1542
+departement,1,18,Barbentane,,,13,2.c:1543
+departement,1,18,St-Rémy-de-Provence,,,13,2.c:1544
+departement,1,18,Saint-Georges-en-Auge,,,14,2.c:1545
+departement,1,18,Barbezieux-Saint-Hilaire,,,16,2.c:1546
+departement,1,18,Châteauneuf-sur-Charente,,,16,2.c:1547
+departement,1,18,Jarnac,,,16,2.c:1548
+departement,1,18,Matha,,,17,2.c:1549
+departement,1,18,Royan,,,17,2.c:1551
+departement,1,18,Saint-Georges-de-Didonne,,,17,2.c:1552
+departement,1,18,Saint-Jean-d'Angély,,,17,2.c:1553
+departement,1,18,Argentat,,,19,2.c:1554
+departement,1,18,Madranges,,,19,2.c:1555
+departement,1,18,Beaune,,,21,2.c:1556
+departement,1,18,Digione,,,21,2.c:1557
+departement,1,18,Saulieu,,,21,2.c:1558
+departement,1,18,Gwengamp,,,22,2.c:1560
+departement,1,18,Koadout,,,22,2.c:1561
+departement,1,18,Plourivo,,,22,2.c:1562
+departement,1,18,Boussac,,,23,2.c:1563
+departement,1,18,Felletin,,,23,2.c:1564
+departement,1,18,Sainte-Feyre,,,23,2.c:1565
+departement,1,18,Grignols,,,24,2.c:1566
+departement,1,18,Hautefort,,,24,2.c:1567
+departement,1,18,Terrasson,,,24,2.c:1568
+departement,1,18,Aouste,,,26,2.c:1569
+departement,1,18,Aouste-sur-Sye,,,26,2.c:1570
+departement,1,18,Bourg-de-Péage,,,26,2.c:1571
+departement,1,18,Loriol,,,26,2.c:1572
+departement,1,18,Loriol-sur-Drôme,,,26,2.c:1573
+departement,1,18,Pierrelatte,,,26,2.c:1574
+departement,1,18,Sainte-Croix,,,26,2.c:1576
+departement,1,18,Taulignan,,,26,2.c:1577
+departement,1,18,Broglie,,,27,2.c:1578
+departement,1,18,Mesnil-sur-Estrée,,,27,2.c:1579
+departement,1,18,Pacy-sur-Eure,,,27,2.c:1580
+departement,1,18,Pont-Audemer,,,27,2.c:1581
+departement,1,18,Irvillac,,,29,2.c:1582
+departement,1,18,Morgat-Crozon,,,29,2.c:1583
+departement,1,18,Saint-Guénolé-Penmarch,,,29,2.c:1584
+departement,1,18,Villeneuve-les-Avignon,,,30,2.c:1585
+departement,1,18,Cierp-Gaud,,,31,2.c:1587
+departement,1,18,Saint-Gaudens,,,31,2.c:1588
+departement,1,18,Libourne,,,33,2.c:1590
+departement,1,18,Mongauzy,,,33,2.c:1591
+departement,1,18,Pessac,,,33,2.c:1592
+departement,1,18,Sète,,,34,2.c:1593
+departement,1,18,Retiers,,,35,2.c:1594
+departement,1,18,Vitré,,,35,2.c:1595
+departement,1,18,Déols,,,36,2.c:1596
+departement,1,18,La Châtre,,,36,2.c:1597
+departement,1,18,Le Blanc,,,36,2.c:1598
+departement,1,18,Luynes,,,37,2.c:1599
+departement,1,18,Sermérieu,,,38,2.c:1600
+departement,1,18,Villard-de-Lans,,,38,2.c:1601
+departement,1,18,Voiron,,,38,2.c:1602
+departement,1,18,Dole,,,39,2.c:1603
+departement,1,18,Pissos,,,40,2.c:1604
+departement,1,18,Martel,,,46,2.c:1605
+departement,1,18,Reyrevignes,,,46,2.c:1606
+departement,1,18,Birac-sur-Trec,,,47,2.c:1607
+departement,1,18,Marmande,,,47,2.c:1608
+departement,1,18,Port-de-Penne,,,47,2.c:1609
+departement,1,18,Florac Trois Rivières,,,48,2.c:1610
+departement,1,18,Château de Perrogney,,,52,2.c:1611
+departement,1,18,Nogent,,,52,2.c:1612
+departement,1,18,Essey-les-Nancy,,,54,2.c:1613
+departement,1,18,Longwy,,,54,2.c:1614
+departement,1,18,Bar-le-Duc,,,55,2.c:1615
+departement,1,18,Guérigny,,,58,2.c:1616
+departement,1,18,Jeumont,,,59,2.c:1617
+departement,1,18,Maubeuge,,,59,2.c:1618
+departement,1,18,Chantilly,,,60,2.c:1619
+departement,1,18,Saint-Germer-de-Fly,,,60,2.c:1620
+departement,1,18,Sérifontaine,,,60,2.c:1621
+departement,1,18,Bellême,,,61,2.c:1622
+departement,1,18,Saint-Jean-de-Luz,,,64,2.c:1623
+departement,1,18,Cauterets,,,65,2.c:1624
+departement,1,18,Estarvielle par Loudervielle,,,65,2.c:1625
+departement,1,18,Lourdes,,,65,2.c:1626
+departement,1,18,Saint-Pé-de-Bigorre,,,65,2.c:1627
+departement,1,18,Argelès-sur-Mer,,,66,2.c:1628
+departement,1,18,Céret,,,66,2.c:1629
+departement,1,18,Formiguères,,,66,2.c:1630
+departement,1,18,Crépieux-la-Pape,,,69,2.c:1631
+departement,1,18,Meyzieu,,,69,2.c:1633
+departement,1,18,Gray,,,70,2.c:1634
+departement,1,18,Chagny,,,71,2.c:1635
+departement,1,18,Chalon-sur-Saône,,,71,2.c:1636 2.c:1637
+departement,1,18,Sotteville-lès-Rouen,,,76,2.c:1638
+departement,1,18,Melun,,,77,2.c:1639
+departement,1,18,Provins,,,77,2.c:1640
+departement,1,18,Villepreux,,,78,2.c:1641
+departement,1,18,Airvault,,,79,2.c:1642
+departement,1,18,Bressuire,,,79,2.c:1643
+departement,1,18,Celles-sur-Belle,,,79,2.c:1644
+departement,1,18,Chenay,,,79,2.c:1645
+departement,1,18,Châtillon-sur-Thouet,,,79,2.c:1646
+departement,1,18,La Mothe-Saint-Héray,,,79,2.c:1647
+departement,1,18,Mougon,,,79,2.c:1648
+departement,1,18,Parthenay,,,79,2.c:1649
+departement,1,18,Rom,,,79,2.c:1650
+departement,1,18,Saint-Symphorien Deux-Sèvres,,,79,2.c:1651
+departement,1,18,Grivesnes,,,80,2.c:1652
+departement,1,18,Labastide-Rouairoux,,,81,2.c:1653
+departement,1,18,Saint-Amans-Valtoret,,,81,2.c:1654
+departement,1,18,Saint-Benoît-de-Carmaux,,,81,2.c:1655
+departement,1,18,La Valette-du-Var,,,83,2.c:1656
+departement,1,18,Saint-Raphaël,,,83,2.c:1657
+departement,1,18,Cavaillon,,,84,2.c:1658
+departement,1,18,Le Pontet,,,84,2.c:1659
+departement,1,18,Le Pontet-d'Avignon,,,84,2.c:1660
+departement,1,18,Morières-lès-Avignon,,,84,2.c:1661 2.c:1767
+departement,1,18,Châtel-sur-Moselle,,,88,2.c:1662
+departement,1,18,Ancy-le-Franc,,,89,2.c:1663
+departement,1,18,Étampes,,,91,2.c:1664
+departement,1,18,Clichy,,,92,2.c:1665
+departement,1,18,Suresnes,,,92,2.c:1666
+departement,1,18,Sèvres,,,92,2.c:1667
+departement,1,18,Bagnolet,,,93,2.c:1668
+departement,1,18,Le Raincy,,,93,2.c:1669
+departement,1,18,Le Parc Saint-Maur,,,94,2.c:1670
+departement,1,18,Le Parc de Saint-Maur,,,94,2.c:1671
+departement,1,18,Soisy-sous-Montmorency,,,95,2.c:1672
+city,1,18,Loriol,,,Loriol-sur-Drôme,2.c:1674 2.c:1715
+city,1,18,Albigny,,,Albigny-sur-Saône,2.c:1675
+city,1,18,Aouste,,,Aouste-sur-Sye,2.c:1676
+city,1,18,Argelès,,,Argelès-Gazost,2.c:1677
+city,1,18,Argentat,,,Argentat-sur-Dordogne,2.c:1678
+city,1,18,Arvieux-en-Queyras,,,Arvieux,2.c:1679
+city,1,18,Avignoun,,,Avignon,2.c:1680
+city,1,18,Barneville-sur-Mer,,,Barneville-Carteret,2.c:1681
+city,1,18,Bourg-St-Andéol,,,Bourg-Saint-Andéol,2.c:1682
+city,1,18,Chagny-en-Bourgogne,,,Chagny,2.c:1683
+city,1,18,Charry par Bona,,,Bona,2.c:1684
+city,1,18,Château de Perrogney,,,Perrogney-les-Fontaines,2.c:1685
+city,1,18,Clairvivre,,,Salagnac,2.c:1686
+city,1,18,Crépieux-la-Pape,,,Rillieux-la-Pape,2.c:1687
+city,1,18,Digione,,,Dijon,2.c:1688
+city,1,18,Essey-les-Nancy,,,Essey-lès-Nancy,2.c:1689
+city,1,18,Estarvielle par Loudervielle,,,Loudervielle,2.c:1690
+city,1,18,Gournay-Loizé,,,Alloinay,2.c:1691
+city,1,18,Grand-Jouan,,,Nozay,2.c:1692
+city,1,18,Granges-lès-Valence,,,Guilherand-Granges,2.c:1693
+city,1,18,Gwengamp,,,Guingamp,2.c:1694
+city,1,18,Gwengamp Guingamp,,,Guingamp,2.c:1695
+city,1,18,Hagendingen,,,Hagondange,2.c:1696
+city,1,18,Jarville-La-Malgrange,,,Jarville-la-Malgrange,2.c:1697
+city,1,18,Koadout,,,Coadout,2.c:1698
+city,1,18,Kérity,,,Penmarch,2.c:1699
+city,1,18,L'Isle-d'Albi,,,Lisle-sur-Tarn,2.c:1700
+city,1,18,La Batie Rolland,,,La Bâtie-Rolland,2.c:1701
+city,1,18,La Motte-Chalencon,,,La Motte-Chalancon,2.c:1702
+city,1,18,La Motte-Chalençon,,,La Motte-Chalancon,2.c:1703
+city,1,18,Larré par Molac,,,Molac,2.c:1704
+city,1,18,Le Caillousart,,,Hasnon,2.c:1705
+city,1,18,Le Carcanet,,,Quérigut,2.c:1706
+city,1,18,Le Guilvinec,,,Guilvinec,2.c:1707
+city,1,18,Le Parc Saint-Maur,,,Saint-Maur-des-Fossés,2.c:1708
+city,1,18,Le Parc de Saint-Maur,,,Saint-Maur-des-Fossés,2.c:1709
+city,1,18,Le Pontet-d'Avignon,,,Le Pontet,2.c:1710
+city,1,18,Le Teil d'Ardèche,,,Le Teil,2.c:1711
+city,1,18,Lion,,,Lyon,2.c:1712
+city,1,18,Lisle-en-Rigault,,,L'Isle-en-Rigault,2.c:1713
+city,1,18,Livron,,,Livron-sur-Drôme,2.c:1714
+city,1,18,Luz,,,Luz-Saint-Sauveur,2.c:1716
+city,1,18,Léchiagat,,,Treffiagat,2.c:1717
+city,1,18,Mesnil-sur-Estrée,,,Mesnil-sur-l'Estrée,2.c:1718
+city,1,18,Morgat-Crozon,,,Crozon,2.c:1719
+city,1,18,Morières-lez-Avignon,,,Morières-lès-Avignon,2.c:1720
+city,1,18,Mézieres,,,Charleville-Mézières,2.c:1721
+city,1,18,Napoléon,,,La Roche-sur-Yon,2.c:1722
+city,1,18,Nizza Marittima,,,Nice,2.c:1723
+city,1,18,Parijs,,,Paris,2.c:1724
+city,1,18,Paris-Belleville,,,Paris,2.c:1725
+city,1,18,Paryż,,,Paris,2.c:1726
+city,1,18,Pierregrosse-en-Queyras,,,Molines-en-Queyras,2.c:1727
+city,1,18,Port-de-Penne,,,Penne-d'Agenais,2.c:1728
+city,1,18,Péage-de-Vizille,,,Vizille,2.c:1729
+city,1,18,Ribiers,,,Val Buëch-Méouge,2.c:1730
+city,1,18,Romilly,,,Romilly-sur-Seine,2.c:1731
+city,1,18,Saint-Bonnet,,,Saint-Bonnet-en-Champsaur,2.c:1732
+city,1,18,Saint-Georges-en-Auge,,,Saint-Pierre-en-Auge,2.c:1733
+city,1,18,Saint-Guénolé-Penmarch,,,Penmarch,2.c:1734
+city,1,18,Saint-Julien-du-Guâ,,,Saint-Julien-du-Gua,2.c:1735
+city,1,18,Saint-Martin de Valgalgues,,,Saint-Martin-de-Valgalgues,2.c:1736
+city,1,18,Saint-Martin la Méanne,,,Saint-Martin-la-Méanne,2.c:1737
+city,1,18,Saint-Maurice,,,Saint-Maurice-en-Quercy,2.c:1738
+city,1,18,Saint-Romain,,,Saint-Romain-de-Colbosc,2.c:1739
+city,1,18,Saint-Symphorien Deux-Sèvres,,,Saint-Symphorien,2.c:1740
+city,1,18,Saint-Valéry-en-Caux,,,Saint-Valery-en-Caux,2.c:1741
+city,1,18,Sainte-Colombe par Pont-Royal,,,Dijon,2.c:1742
+city,1,18,Sant-Brieg Saint-Brieuc,,,Saint-Brieuc,2.c:1743
+city,1,18,Seyne-les-Alpes,,,Seyne,2.c:1744
+city,1,18,St-Rémy-de-Provence,,,Saint-Rémy-de-Provence,2.c:1745
+city,1,18,Tain,,,Tain-l'Hermitage,2.c:1746
+city,1,18,Terrasson,,,Terrasson-Lavilledieu,2.c:1747
+city,1,18,Torcy-Sedan,,,Sedan,2.c:1748
+city,1,18,Traoumeur-en-Trédarzec,,,Trédarzec,2.c:1749
+city,1,18,Veules,,,Veules-les-Roses,2.c:1750
+city,1,18,Villeneuve-les-Avignon,,,Villeneuve-lès-Avignon,2.c:1751
+city,1,18,place du Champ-de-Mars,,,Paris,2.c:1752
+departement,1,18,Chagny,21,,71,2.c:1755
+city,1,18,Chomerac,,,Chomérac,2.c:1756
+departement,1,18,Collonges-au-Mont-d'Or,,,69,2.c:1757
+departement,1,18,Fontgombault,,,36,2.c:1758
+departement,1,18,Forcalquier,,,4,2.c:1759
+departement,1,18,Fontaine,26,,38,2.c:1760
+departement,1,18,Fontaine,73,,38,2.c:1761
+departement,1,18,Fontaine,74,,38,2.c:1762
+departement,1,18,Fronsac,,,33,2.c:1763
+departement,1,18,Guilherand-Granges,,,7,2.c:1764
+city,1,18,Mougon,79,,Aigondigné,2.c:1765
+period_puis,1,,janvier-mai 1901,,,1901,2.d:38
+period_puis,1,,oct. 1937-juil. 1938,,,1937-1938,2.d:39 2.d:40 2.d:41
+period_puis,1,,juil. 1893,,,1893,2.d:42
+period_puis,1,,4 août 1898-1902,,,1898-1902,2.d:43
+period_puis,1,,16 oct. 1904-1906,,,1904-1906,2.d:44
+period_puis,1,,16 septembre 1894-10 mars 1895,,,1894-1895,2.d:45
+period_puis,1,,13 oct. 1923-14 [?] févr. 1928,,,1923-1928,2.d:46
+period_puis,1,,6 mai 1938-1939,,,1938-1939,2.d:47 2.d:49
+period_puis,1,,17 août-26 octobre 1924,,,1924,2.d:48
+period_puis,1,,14 août 1853-,,,1853,2.d:50
+period_puis,1,,9 nov. 1883-4 févr. 1887,,,1883-1887,2.d:51
+period_puis,1,,juin-nov. 1942,,,1942,2.d:52 2.d:53 2.d:54 2.d:55
+period_puis,1,,févr. 1928-1935,,,1928-1935,2.d:56 2.d:57
+period_puis,1,,oct. [?] 1943,,,1943,2.d:58 2.d:59
+period_puis,1,,25 oct. 1925-déc. 1926 [?],,,1925-1926,2.d:60
+period_puis,1,,mars-nov. 1923,,,1923,2.d:61
+period_puis,1,,15 févr. 1937,,,1937,2.d:62
+period_puis,1,,8 juil.-14 août 1884,,,1884,2.d:63
+period_puis,1,,janv.-avr. [?] 1901,,,1901,2.d:64
+period_puis,1,,juillet 1861-,,,1861,2.d:65 2.d:66
+period_puis,1,,10 août-20 novembre 1849,,,1849,2.d:67
+period_puis,1,,4 juil. 1897-1910,,,1897-1910,2.d:68
+period_puis,1,,3 mai 1903-1905,,,1903-1905,2.d:69 2.d:70
+period_puis,1,,27 nov. 1902-1903,,,1902-1903,2.d:71
+period_puis,1,,12 oct. 1913-1914,,,1913-1914,2.d:72
+period_puis,1,,août 1889-1898,,,1889-1898,2.d:73
+period_puis,1,,24 févr. 1912-1914,,,1912-1914,2.d:74 2.d:76
+period_puis,1,,janvier-mars [?] 1897,,,1897,2.d:75
+period_puis,1,,1er juin 1932,,,1932,2.d:77 2.d:78 2.d:81
+period_puis,1,,avr. 1922-1941,,,1922-1941,2.d:79
+period_puis,1,,1929-6 avr. 1935,,,1929-1935,2.d:80
+period_puis,1,,17 juin 1837-1848 [?],,,1837-1848,2.d:82
+period_puis,1,,15 nov. 1913 [?]-26 avr. 1914,,,1913-1914,2.d:83
+period_puis,1,,27 août 1910-1912,,,1910-1912,2.d:84 2.d:85
+period_puis,1,,13 janv. 1895,,,1895,2.d:86
+period_puis,1,,15 juil.-21 oct. 1888,,,1888,2.d:87
+period_puis,1,,11841,,,1932,2.d:88
+period_puis,1,,juil. 1911-1912 [?],,,1911-1912,2.d:89
+period_puis,1,,janv.-juil. 1936,,,1936,2.d:90
+period_puis,1,,2 octobre 1734-mai 1738,,,1734-1738,2.d:91
+period_puis,1,,déc. 1870-1871,,,1870-1871,2.d:92 2.d:97
+period_puis,1,,20-27 juin 1940,,,1940,2.d:93 2.d:99
+period_puis,1,,27 déc. 1924-23 janv. 1927,,,1924-1927,2.d:94
+period_puis,1,,novembre-décembre 1914 [?],,,1914,2.d:95
+period_puis,1,,oct. 1939-1940,,,1939-1940,2.d:96
+period_puis,1,,nov. 1912-1er nov. 1913,,,1912-1913,2.d:98
+period_puis,1,,An IX [1801]-An X (1802),,,1801-1802,2.d:100
+period_puis,1,,20 févr. 1913-juil. 1914,,,1913-1914,2.d:101
+period_puis,1,,30 avr.-7 mai 1876,,,1876,2.d:102 2.d:103
+period_puis,1,,4 mars-8 juil. 1864,,,1864,2.d:104
+period_puis,1,,29 oct.-déc. 1893,,,1893,2.d:105
+period_puis,1,,1er août 1936-10 déc. 1937,,,1936-1937,2.d:106
+period_puis,1,,7 janv.-25 févr. 1894,,,1894,2.d:107
+period_puis,1,,15 déc. 1925-juin 1927,,,1925-1927,2.d:108
+period_puis,1,,17 déc. 1937-1938,,,1937-1938,2.d:109
+period_puis,1,,13 sept. 1903-1944,,,1903-1944,2.d:110
+period_puis,1,,22 oct.-4 déc. 1937,,,1937,2.d:111
+period_puis,1,,21 juin 1845-1848,,,1845-1848,2.d:112 2.d:113 2.d:114
+period_puis,1,,12 nov. 1905-26 juil. 1914 [?],,,1905-1914,2.d:115
+period_puis,1,,11 déc. 1926-29 oct. 1927,,,1926-1927,2.d:116
+period_puis,1,,mai-déc. 1937,,,1937,2.d:117
+period_puis,1,,5 [?] oct. 1913-1914,,,1913-1914,2.d:118
+period_puis,1,,7 oct. [?] 1937-1938,,,1937-1938,2.d:119 2.d:120
+period_puis,1,,5 août-15 déc. 1793,,,1793,2.d:121 2.d:122 2.d:123
+period_puis,1,,15 févr. 1838-1843,,,1838-1843,2.d:124 2.d:125
+period_puis,1,,11 juil.-22 août [?] 1886,,,1886,2.d:126
+period_puis,1,,juin-nov. 1937,,,1937,2.d:127
+period_puis,1,,27 mars 1892-[1892 ?],,,1892,2.d:128
+period_puis,1,,n° 738 (6 mai 1897)-,,,1897,2.d:129 2.d:130
+period_puis,1,,1er juin 1902-[1920?],,,1902-1920,2.d:131
+period_puis,1,,23 nov. 1890-1891,,,1890-1891,2.d:132
+period_puis,1,,févr. 1944,,,1944,2.d:133 2.d:134 2.d:135
+period_puis,1,,juin 1927-1930,,,1927-1930,2.d:136 2.d:137
+period_puis,1,,août 1910-1914,,,1910-1914,2.d:138 2.d:139
+period_puis,1,,sept. 1881,,,1881,2.d:140
+period_puis,1,,oct. 1935-mars 1936,,,1935-1936,2.d:141
+period_puis,1,,mars-15 déc. 1934,,,1934,2.d:142
+period_puis,1,,avr. 1928-1940,,,1928-1940,2.d:143
+period_puis,1,,15 janv. 1938-1939,,,1938-1939,2.d:144
+period_puis,1,,mars 1915-1918,,,1915-1918,2.d:145
+period_puis,1,,15 mars 1915-oct. 1918,,,1915-1918,2.d:146
+period_puis,1,,6 août 1921-21 avr. 1923,,,1921-1923,2.d:147 2.d:148 2.d:149
+period_puis,1,,juin 1930-juil./sept. 1932,,,1930-1932,2.d:150 2.d:151 2.d:152
+period_puis,1,,10 juil.-25 sept. 1910,,,1910,2.d:153
+period_puis,1,,23 mars 1924-25 mai 1924,,,1924,2.d:154 2.d:155
+period_puis,1,,oct-déc. 1926,,,1926,2.d:156
+period_puis,1,,4870,,,1913,2.d:157 2.d:158
+period_puis,1,,mars 1900-1914,,,1900-1914,2.d:159
+period_puis,1,,6 juillet 1940-1941,,,1940-1941,2.d:160
+period_puis,1,,3 juil. 1940-1944,,,1940-1944,2.d:161
+period_puis,1,,juin-20 sept. 1940,,,1940,2.d:162
+period_puis,1,,17 juil. 1940-1944,,,1940-1944,2.d:163
+period_puis,1,,14 avril 1944-,,,1944,2.d:164 2.d:165
+period_puis,1,,19 juil. 1940-16 mai 1941,,,1940-1941,2.d:166
+period_puis,1,,28 oct. 1906,,,1906,2.d:167 2.d:168 2.d:169
+period_puis,1,,16 sept. 1944-[19..],,,1944,2.d:170
+period_puis,1,,oct. 1911-1913,,,1911-1913,2.d:171 2.d:172
+period_puis,1,,mai 1927-mars 1928,,,1927-1928,2.d:173
+period_puis,1,,déc. 1920-oct. 1921,,,1920-1921,2.d:174
+period_puis,1,,21 sept. 1913-2 août 1914,,,1913-1914,2.d:175
+period_puis,1,,20 avr.-4 mai 1912,,,1912,2.d:176
+period_puis,1,,déc. 1927-mai 1929,,,1927-1929,2.d:177
+period_puis,1,,26 oct. 1887-25 juin 1888,,,1887-1888,2.d:178 2.d:179
+period_puis,1,,23 janv.-13 mars 1897,,,1897,2.d:180
+period_puis,1,,nov. 1920 [?]- 26 mars 1927,,,1920-1927,2.d:181 2.d:182
+period_puis,1,,7 mai-17 déc. 1898 [?],,,1898,2.d:183 2.d:190
+period_puis,1,,août 1925-1929,,,1925-1929,2.d:184
+period_puis,1,,nov. 1911-janv. 1913,,,1911-1913,2.d:185 2.d:186
+period_puis,1,,1er juil. 1895,,,1895,2.d:187
+period_puis,1,,17 mars 1834-23 sept. 1835,,,1834-1835,2.d:188 2.d:192
+period_puis,1,,11 gennaio-3 maggio 1925,,,1925,2.d:189 2.d:191
+period_puis,1,,28 [?] janv.-18 mars 1911,,,1911,2.d:193 2.d:198
+period_puis,1,,1er juil. 1932-1er févr. [?] 1933,,,1932-1933,2.d:194 2.d:196 2.d:197
+period_puis,1,,10 oct. 1919-10 janv. 1922,,,1919-1922,2.d:195
+period_puis,1,,1956-juil. 1958,,,1956-1958,2.d:199
+period_puis,1,,Décembre 1819 [-Avril 1820],,,1819-1820,2.d:200
+period_puis,1,,mi-oct. 1917-1918,,,1917-1918,2.d:201 2.d:202
+period_puis,1,,nov. 1926-[1926 ?],,,1926,2.d:203
+period_puis,1,,2 mars 1902-1904,,,1902-1904,2.d:204
+period_puis,1,,11 oct. 1896-1897,,,1896-1897,2.d:205
+period_puis,1,,19 juil.1908-1909,,,1908-1909,2.d:206 2.d:207
+period_puis,1,,mars 1906-août 1908,,,1906-1908,2.d:208 2.d:209
+period_puis,1,,mai-juin 1944,,,1944,2.d:210
+period_puis,1,,1er juil.-14 oct. 1900,,,1900,2.d:211
+period_puis,1,,juil. 1914,,,1914,2.d:212 2.d:213
+period_puis,1,,5 nov. 1911-17 déc. 1911,,,1911,2.d:214
+period_puis,1,,mars-sept.1929,,,1929,2.d:215 2.d:216 2.d:217 2.d:219 2.d:220 2.d:221 2.d:222
+period_puis,1,,24 avr. 1892-20 mai 1894,,,1892-1894,2.d:218
+period_puis,1,,mai 1937-mai 1940,,,1937-1940,2.d:223
+period_puis,1,,1er mai 1935 [?]-1er avr. 1936 [?],,,1935-1938,2.d:226
+period_puis,1,,15 sept. 1904-[1942?],,,1904-1942,2.d:227
+period_puis,1,,1er août-10 oct. 1936,,,1936,2.d:228 2.d:231
+period_puis,1,,15 mai-30 sept.  1885,,,1885,2.d:229
+period_puis,1,,déc. 1903-1904,,,1903-1904,2.d:230 2.d:236
+period_puis,1,,16 févr.-15 mars 1908,,,1908,2.d:232
+period_puis,1,,juil. 1919-1934,,,1919-1934,2.d:233
+period_puis,1,,26 oct. 1901-11 janv. 1902,,,1901-1902,2.d:234
+period_puis,1,,18 déc. 1921-27 mai 1928,,,1921-1928,2.d:235
+period_puis,1,,30 juin 1909-août/sept. 1911,,,1909-1911,2.d:237 2.d:238
+period_puis,1,,1937-juil. 1940,,,1937-1940,2.d:239
+period_puis,1,,févr.-nov. 1932,,,1932,2.d:240
+period_puis,1,,nov./déc. 1926-juin 1927,,,1926-1927,2.d:241 2.d:244
+period_puis,1,,janv. 1923-1926,,,1923-1926,2.d:242 2.d:243
+period_puis,1,,avr. 1931-juin 1932,,,1931-1932,2.d:245
+period_puis,1,,janv. 1929-1930,,,1929-1930,2.d:246 2.d:247
+period_puis,1,,sept. 1928-1934,,,1928-1934,2.d:248 2.d:249
+period_puis,1,,sept./oct. 1893-1er avr. 1936,,,1893-1936,2.d:250
+period_puis,1,,nov.-déc. 1938,,,1938,2.d:251
+period_puis,1,,juin-déc. 1929,,,1929,2.d:252
+period_puis,1,,juillet 1924-[19..],,,1924,2.d:253 2.d:254
+period_puis,1,,juin ou juil./août 1946-1963,,,1946-1963,2.d:255 2.d:256 2.d:257
+period_puis,1,,25 juillet-1er août 1815,,,1815,2.d:258
+period_puis,1,,juin 1940-1944,,,1940-1944,2.d:259 2.d:260
+period_puis,1,,22 oct.-nov. 1893,,,1893,2.d:261
+period_puis,1,,16 déc. 1877-14 juil. 1878,,,1877-1878,2.d:262
+period_puis,1,,11 sept. 1909-1912,,,1909-1912,2.d:263 2.d:264
+period_puis,1,,oct. 1937-1954,,,1937-1954,2.d:265
+period_puis,1,,mars 1910-avr. 1911,,,1910-1911,2.d:266 2.d:267
+period_puis,1,,juil.-sept. 1925 [?],,,1925,2.d:268
+period_puis,1,,14 mai-11 juin 1905,,,1905,2.d:269
+period_puis,1,,avr. 1925-1925,,,1925,2.d:270 2.d:271
+period_puis,1,,18-25 mars 1904,,,1904,2.d:272
+period_puis,1,,6 janv. 1923-3 mai 1924,,,1923-1924,2.d:273 2.d:277
+period_puis,1,,6 janv. 1923-2 mai 1924,,,1923-1924,2.d:274 2.d:275 2.d:276
+period_puis,1,,5 juil-9 août 1902,,,1902,2.d:278 2.d:279 2.d:280
+period_puis,1,,21 mars-25 juil. 1914,,,1914,2.d:281
+period_puis,1,,26 juin 1924-25 déc. 1941,,,1924-1941,2.d:282
+period_puis,1,,1er juin 1919-25 juin 1923,,,1919-1923,2.d:283
+period_puis,1,,7 juil. 1892-1899,,,1892-1899,2.d:284
+period_puis,1,,8 juil. 1892-1903,,,1892-1903,2.d:285
+period_puis,1,,1919-24 sept. 1922 [?],,,1919-1922,2.d:286
+period_puis,1,,23 sept. 1900-10 mars 1901,,,1900-1901,2.d:287
+period_puis,1,,12 oct.1924-1989,,,1924-1989,2.d:288
+period_puis,1,,4 juil. 1934-1936,,,1934-1936,2.d:289
+period_puis,1,,avr. 1936,,,1936,2.d:290
+period_puis,1,,7 janv.-24 mars 1872,,,1872,2.d:291
+period_puis,1,,sept. -déc.1898,,,1898,2.d:292 2.d:293
+period_puis,1,,3 mars 1867-,,,1867,2.d:294
+period_puis,1,,7 oct. 1911-14 févr. 1920,,,1911-1920,2.d:295
+period_puis,1,,mai 1926-févr. 1929,,,1926-1929,2.d:296 2.d:298
+period_puis,1,,janv.-mars 1876,,,1876,2.d:297 2.d:299 2.d:300 2.d:301
+period_puis,1,,déc. 1928-1939,,,1928-1939,2.d:302
+period_puis,1,,janv. 1822 [?],,,1822,2.d:303
+period_puis,1,,6 janv. 1906-[1907 ?],,,1906-1907,2.d:304 2.d:306
+period_puis,1,,30-31 juil. 1793,,,1793,2.d:305 2.d:307 2.d:309
+period_puis,1,,janv.-juin 1911,,,1911,2.d:308 2.d:310
+period_puis,1,,25 févr. 1904-1905,,,1904-1905,2.d:311 2.d:312
+period_puis,1,,mars 1945-oct. 1948,,,1945-1948,2.d:313 2.d:314 2.d:315 2.d:316
+period_puis,1,,oct. 1923-oct. 1924,,,1923-1924,2.d:317
+period_puis,1,,9 oct. 1932-26 mars 1933,,,1932-1933,2.d:318
+period_puis,1,,21 janv.-29 avr. 1938,,,1938,2.d:319
+period_puis,1,,16 juin 1888-24 sept. 1891,,,1888-1891,2.d:320
+period_puis,1,,31 juil. 1903-31 mai 1909,,,1903-1909,2.d:321 2.d:324
+period_puis,1,,2 mars 1928-2 mai 1930,,,1928-1930,2.d:322
+period_puis,1,,15-29 avr. 1938,,,1938,2.d:323
+period_puis,1,,1934-juil. 1937,,,1934-1937,2.d:325
+period_puis,1,,nov. 1911-1914,,,1911-1914,2.d:326
+period_puis,1,,24 juin 1888-août 1889,,,1888-1889,2.d:327
+period_puis,1,,24 août 1940-15 janv. 1944,,,1940-1944,2.d:328
+period_puis,1,,15 oct. 1937-18 févr. [?] 1938,,,1937-1938,2.d:329
+period_puis,1,,16 avr.-25 juin 1882,,,1882,2.d:330 2.d:344
+period_puis,1,,6 avr.-28 sept. 1890,,,1890,2.d:331 2.d:342
+period_puis,1,,juillet 1849,,,1849,2.d:332
+period_puis,1,,22 nov. 1872-1873,,,1872-1873,2.d:333 2.d:343
+period_puis,1,,juin 1927-1933,,,1927-1933,2.d:334 2.d:346
+period_puis,1,,1er janv. 1884-1885 [?],,,1884-1885,2.d:335
+period_puis,1,,15 juin-15 juil. 1891,,,1891,2.d:336
+period_puis,1,,mars 1930-[1930 ?],,,1930-1930,2.d:337 2.d:341
+period_puis,1,,1er novembre 1940-1944,,,1940-1944,2.d:338 2.d:345
+period_puis,1,,10 avril-1er/15 mai 1944,,,1944,2.d:339 2.d:340
+period_puis,1,,juil. 1942-juil. 1943,,,1942-1943,2.d:347
+period_puis,1,,mai 1933-1937,,,1933-1937,2.d:348
+period_puis,1,,14 oct. 1940,,,1940,2.d:349 2.d:359
+period_puis,1,,févr./mars 1928,,,1928,2.d:350 2.d:351
+period_puis,1,,25 juillet 1940-31 mars 1944,,,1940-1944,2.d:352 2.d:355
+period_puis,1,,mai-déc. 1906 [?],,,1906,2.d:353 2.d:361
+period_puis,1,,octobre-décembre 1924,,,1924,2.d:354 2.d:364
+period_puis,1,,24 novembre 1940-29 février 1944,,,1940-1944,2.d:356 2.d:363
+period_puis,1,,25 janv. 1911-1915,,,1911-1915,2.d:357
+period_puis,1,,7 mai-1er octobre 1921,,,1921,2.d:358
+period_puis,1,,7-21 août 1903,,,1903,2.d:360
+period_puis,1,,févr. 1892-févr. 1894,,,1892-1894,2.d:362
+period_puis,1,,26 juillet-28 octobre 1877,,,1877,2.d:365
+period_puis,1,,8 sept 1928-3 août 1929,,,1928-1929,2.d:366 2.d:367 2.d:368 2.d:370
+period_puis,1,,août/sept. 1934-[1939?],,,1934-1939,2.d:369
+period_puis,1,,14 janv.-13 mai 1906,,,1906,2.d:371 2.d:372
+period_puis,1,,mai 1925-mai 1940,,,1925-1940,2.d:373 2.d:374
+period_puis,1,,févr. 1927-mai 1929,,,1927-1929,2.d:375
+period_puis,1,,16 déc. 1934-9 nov. 1935,,,1934-1935,2.d:376
+period_puis,1,,fin 1914-févr. 1917,,,1914-1917,2.d:377
+period_puis,1,,octobre 1898-1899,,,1898-1899,2.d:378
+period_puis,1,,janv.-mars 1939 [?],,,1939,2.d:379 2.d:380
+period_puis,1,,24 mai-13 sept. 1947,,,1947,2.d:381
+period_puis,1,,7 oct. 1928-8 mai 1932,,,1928-1932,2.d:382
+period_puis,1,,juin 1935-janv. 1937,,,1935-1937,2.d:383 2.d:384
+period_puis,1,,23 oct. 1883-7 juil. 1902,,,1883-1902,2.d:385
+period_puis,1,,1er août 1875-1939,,,1875-1939,2.d:386
+period_puis,1,,21 sept. 1924-30 avr. 1926,,,1924-1926,2.d:387
+period_puis,1,,4 juin 1878-26 nov. 1878,,,1878-1878,2.d:388
+period_puis,1,,août 1904-[1905?],,,1904-1905,2.d:389
+period_puis,1,,déc. 1929-1961,,,1929-1961,2.d:390 2.d:395
+period_puis,1,,avr. 1927-1947,,,1927-1947,2.d:391
+period_puis,1,,[déc. 1929-1930?],,,1929-1930,2.d:392 2.d:396
+period_puis,1,,oct. 1937-janv. 1938 [?],,,1937-1938,2.d:393
+period_puis,1,,22 mars-2 août 1914,,,1914,2.d:394
+period_puis,1,,déc. 1918-avr. 1919,,,1918-1919,2.d:397
+period_puis,1,,mai 1894-nov. 1906,,,1894-1906,2.d:398
+period_puis,1,,juin-sept. 1909,,,1909,2.d:399 2.d:400
+period_puis,1,,9 oct. 1900-14 mai 1912,,,1900-1912,2.d:401
+period_puis,1,,1er juil. 1918-[1918 ?],,,1918,2.d:402
+period_puis,1,,19 juil.-1er août 1897 [?],,,1897,2.d:403
+period_puis,1,,févr./mars 1913-janv./févr. 1914 [?],,,1913-1914,2.d:404
+period_puis,1,,juil. 1926-mars 1927,,,1926-1927,2.d:405
+period_puis,1,,déc. 1897-févr. 1898,,,1897-1898,2.d:406
+period_puis,1,,6 juin 1872-1965 [?],,,1872-1965,2.d:407
+period_puis,1,,13 oct. 1941-21 sept. 1942,,,1941-1942,2.d:408 2.d:410
+period_puis,1,,30 juin-15 juil. 1939,,,1939,2.d:409
+period_puis,1,,7-21 juil. 1895 [?],,,1895,2.d:411
+period_puis,1,,17 mai 1908-29 mars 1924,,,1908-1924,2.d:412 2.d:429
+period_puis,1,,11 sept. 1884-1885,,,1884-1885,2.d:413 2.d:416 2.d:426
+period_puis,1,,9 avr. 1911-8 févr.1914,,,1911-1914,2.d:414 2.d:422
+period_puis,1,,déc. 1897-sept. 1898,,,1897-1898,2.d:415 2.d:417 2.d:418 2.d:421
+period_puis,1,,oct. 1938-nov. 1939,,,1938-1939,2.d:419 2.d:423 2.d:424
+period_puis,1,,oct. 1898-1899,,,1898-1899,2.d:420 2.d:428
+period_puis,1,,4 janv.-1er mars 1874,,,1874,2.d:425 2.d:427 2.d:430
+period_puis,1,,24 sept.-17 oct. 1871,,,1871,2.d:431
+period_puis,1,,avr. 1920-1923,,,1920-1923,2.d:432
+period_puis,1,,26 juil. 1896-4 avr. 1897,,,1896-1897,2.d:433
+period_puis,1,,4 nov. 1923-16 mars 1924,,,1923-1924,2.d:434 2.d:435 2.d:436 2.d:437 2.d:443
+period_puis,1,,nov. 1940-1941,,,1940-1941,2.d:438 2.d:441
+period_puis,1,,27 mai-23 juin [?] 1877,,,1877,2.d:439 2.d:442
+period_puis,1,,3 juil. 1887-[1900 ?],,,1887-1900,2.d:440
+period_puis,1,,mars 1929-oct. 1931,,,1929-1931,2.d:444 2.d:453
+period_puis,1,,4-31 déc. 1910,,,1910,2.d:445
+period_puis,1,,févr. 1913-févr. 1914,,,1913-1914,2.d:446 2.d:477
+period_puis,1,,15 déc. 1909-10 janv.1911,,,1909-1911,2.d:447
+period_puis,1,,15 sept. 1915-1916 [?],,,1915-1916,2.d:448
+period_puis,1,,15 mars1894-1912,,,1894-1912,2.d:449
+period_puis,1,,29 mars 1925-1927,,,1925-1927,2.d:450
+period_puis,1,,nov. 1928-févr. 1929,,,1928-1929,2.d:451 2.d:461
+period_puis,1,,juin [?] 1935-1938 [?],,,1935-1938,2.d:452
+period_puis,1,,4 [?]-17 oct. 1891,,,1891,2.d:454
+period_puis,1,,12 août 1916-28 févr. 1919,,,1916-1919,2.d:455
+period_puis,1,,juin [?] 1942-1946 [?],,,1942-1946,2.d:456
+period_puis,1,,1er juillet 1925-,,,1925,2.d:457 2.d:480
+period_puis,1,,1er mai [?]-1er déc. 1933 [?],,,1933,2.d:458 2.d:469 2.d:506
+period_puis,1,,janv. 1926,,,1926,2.d:459
+period_puis,1,,3 sept. 1938-1940,,,1938-1940,2.d:460
+period_puis,1,,16 avr. 1920-30 juin 1921,,,1920-1921,2.d:462
+period_puis,1,,27 avr. 1890,,,1890,2.d:463
+period_puis,1,,30 avr. 1933-mars 1934,,,1933-1934,2.d:464
+period_puis,1,,25 févr. 1905-1910,,,1905-1910,2.d:465 2.d:474 2.d:505
+period_puis,1,,1er juin 1919-1920,,,1919-1920,2.d:466 2.d:500
+period_puis,1,,1er mai 1923-1925,,,1923-1925,2.d:467 2.d:503
+period_puis,1,,29 juin 1923-[...],,,1923,2.d:468
+period_puis,1,,14 oct. 1909-1911,,,1909-1911,2.d:470 2.d:507
+period_puis,1,,29 mai 1898-1904,,,1898-1904,2.d:471
+period_puis,1,,2 août-25 oct. 1908,,,1908,2.d:472 2.d:476
+period_puis,1,,juin 1943-1944,,,1943-1944,2.d:473
+period_puis,1,,4 juillet-octobre 1908,,,1908,2.d:475 2.d:498
+period_puis,1,,12 mai-16 juin 1901 [?],,,1901,2.d:478
+period_puis,1,,14 sept. 1907-30 déc. 1911,,,1907-1911,2.d:479
+period_puis,1,,n° 54 (21 juil. 1917)-1970,,,1917-1970,2.d:481
+period_puis,1,,mai 1918-1919,,,1918-1919,2.d:482
+period_puis,1,,9 avr. 1922-1928,,,1922-1928,2.d:483
+period_puis,1,,13 févr. 1927-8 juin 1930 ; 8 janv. 1933-[17 janv. 1937?],,,1927-1930,2.d:484
+period_puis,1,,25 sept. 1897-18 mars 1898,,,1897-1898,2.d:485
+period_puis,1,,7 avr. 1934-[1934 ?],,,1934,2.d:486
+period_puis,1,,7 avril 1876-1878,,,1876-1878,2.d:487
+period_puis,1,,oct./déc. 1932 ; juil./sept. 1933-1935,,,1932-1936,2.d:489
+period_puis,1,,27 déc. 1913-1914,,,1913-1914,2.d:490
+period_puis,1,,9-23 janv. 1886,,,1886,2.d:491
+period_puis,1,,nov. 1936-1939,,,1936-1939,2.d:492
+period_puis,1,,1789 [seconde édition],,,1789,2.d:493
+period_puis,1,,11 déc. 1881-1886,,,1881-1886,2.d:494
+period_puis,1,,[mai-juillet ?] 1822,,,1822,2.d:495
+period_puis,1,,24 févr. 1924-1929,,,1924-1929,2.d:496
+period_puis,1,,2 janv. 1929-oct. 1929,,,1929,2.d:497
+period_puis,1,,M. DCC. LXII. [1762] Avec privilége du Roi,,,1762,2.d:499
+period_puis,1,,25 janv. 1883-1884,,,1883-1884,2.d:501
+period_puis,1,,déc. 1885 [?],,,1885,2.d:502
+period_puis,1,,4 novembre-31 décembre 1877,,,1877,2.d:504
+period_puis,1,,22 juin 1929-1940,,,1929-1940,2.d:508
+period_puis,1,,1er avr.-18 nov. 1913,,,1913,2.d:509
+period_puis,1,,17 nov. 1940-févr. 1941,,,1940-1941,2.d:510 2.d:513 2.d:515
+period_puis,1,,juin 1912-,,,1912,2.d:511 2.d:512
+period_puis,1,,4 avr.-17 mai 1863,,,1863,2.d:514
+period_puis,1,,févr. 1937-1939,,,1937-1939,2.d:516 2.d:517
+period_puis,1,,déc. 1893-nov. 1900,,,1893-1900,2.d:518
+period_puis,1,,5 juil. 1931-janv. 1932,,,1931-1932,2.d:519
+period_puis,1,,oct.-déc. 1926,,,1926,2.d:520 2.d:522
+period_puis,1,,12 août-déc. 1917 et 1919-2 avr. 1922,,,1917-1922,2.d:521
+period_puis,1,,août 1898-1914,,,1898-1914,2.d:523
+period_puis,1,,28 oct.-18 nov. 1888,,,1888,2.d:524
+period_puis,1,,25 nov. 1883-26 avr. 1885,,,1883-1885,2.d:525
+period_puis,1,,23 juil. 1903-29 mars 1906 ; 26 juil. 1906-3 août 1907,,,1903-1907,2.d:526
+period_puis,1,,5 juil./août 1911-[...],,,1911,2.d:527 2.d:529 2.d:530 2.d:531 2.d:532 2.d:533
+period_puis,1,,sept. 1924-sept. [?] 1927,,,1924-1927,2.d:528
+period_puis,1,,M. DCC. LX.-M. DCC. LXII. [1760-1762] Avec approbation & privilége du Roi,,,1760-1762,2.d:534
+period_puis,1,,19 mai-21 juin 1928 [?],,,1928,2.d:535 2.d:538
+period_puis,1,,M. DCC. LX.-M. DCC. LXXII. [i. e. M. DCC. LXII.] [1760-1762] Avec approbation & privilége du Roi,,,1760-1762,2.d:536
+period_puis,1,,avr. 1929-mai 1933,,,1929-1933,2.d:537
+period_puis,1,,février-septembre 1913,,,1913,2.d:539 2.d:540
+period_puis,1,,nov. 1886-[1925?],,,1886-1925,2.d:541
+period_puis,1,,18 janv. 1933-28 mars 1937,,,1933-1937,2.d:542
+period_puis,1,,16 sept. 1937-31 août 1939,,,1937-1939,2.d:543
+period_puis,1,,15 mars 1921-août 1922,,,1921-1922,2.d:544
+period_puis,1,,31 janv. 1897-16 janv. 1898,,,1897-1898,2.d:545
+period_puis,1,,1942-janv. 1945,,,1942-1945,2.d:546 2.d:548 2.d:554 2.d:555
+period_puis,1,,4 avr.-8 août 1937,,,1937,2.d:547
+period_puis,1,,15 nov. 1906-[1907 ?],,,1906-1907,2.d:549 2.d:550
+period_puis,1,,20 mars 1905-28 sept. 1907,,,1905-1907,2.d:551
+period_puis,1,,16 juin-14 juil. 1932,,,1932,2.d:552
+period_puis,1,,17 janv. 1926-30 janv. 1927,,,1926-1927,2.d:553
+period_puis,1,,24-30 déc. 1893,,,1893,2.d:556
+period_puis,1,,16 oct. 1932-1933,,,1932-1933,2.d:557
+period_puis,1,,1er sept. 1904-18 mai 1905,,,1904-1905,2.d:558
+period_puis,1,,sept. 1939-3 août 1940,,,1939-1940,2.d:559
+period_puis,1,,févr. 1912-1913,,,1912-1913,2.d:560
+period_puis,1,,1881-3 déc. 1882,,,1881-1882,2.d:561
+period_puis,1,,11 juil.-28 nov. 1880,,,1880,2.d:562
+period_puis,1,,11 févr. 1887-1889,,,1887-1889,2.d:563
+period_puis,1,,30 août-nov. 1917,,,1917,2.d:564 2.d:565
+period_puis,1,,14 juin-5 juil. 1885,,,1885,2.d:566 2.d:569
+period_puis,1,,juin 1929-avr. 1937,,,1929-1937,2.d:567
+period_puis,1,,20 août 1893-1910,,,1893-1910,2.d:568 2.d:572 2.d:573
+period_puis,1,,18 mars-1er juil. 1933,,,1933,2.d:570
+period_puis,1,,7 avr. 1935-1940,,,1935-1940,2.d:571
+period_puis,1,,19 mars-2 avr. 1904,,,1904,2.d:574
+period_puis,1,,18 déc. 1882-1883,,,1882-1883,2.d:575
+period_puis,1,,23 sept. 1790-10 août 1791,,,1790-1791,2.d:576 2.d:581 2.d:583 2.d:586 2.d:590
+period_puis,1,,27 mai-7 oct. 1927,,,1927,2.d:577
+period_puis,1,,1er janv. 1899-1910,,,1899-1910,2.d:578 2.d:582 2.d:592
+period_puis,1,,janv. 1901-mars 1903,,,1901-1903,2.d:579
+period_puis,1,,3 avr.-18 déc. 1920,,,1920,2.d:580
+period_puis,1,,févr. 1932-[1932 ?],,,1932,2.d:584
+period_puis,1,,18 juil.-20 nov. 1793,,,1793,2.d:585
+period_puis,1,,23 mai-21 oct. 1927,,,1927,2.d:587
+period_puis,1,,juil. 1797,,,1797,2.d:588
+period_puis,1,,juin 1926-juin 1927,,,1926-1927,2.d:589
+period_puis,1,,8 sept. 1928-1932,,,1928-1932,2.d:591
+period_puis,1,,13 avr. 1890-1914,,,1890-1914,2.d:593 2.d:594
+period_puis,1,,21 févr.-avr. [?] 1928,,,1928,2.d:595
+period_puis,1,,11 juin-3 déc. 1893,,,1893,2.d:596
+period_puis,1,,juil.-? 1929 ; janv./mars-avr./juin 1933,,,1929-1933,2.d:597 2.d:598 2.d:599
+period_puis,1,,6 juil. 1905-26 févr. 1914,,,1905-1914,2.d:600 2.d:601
+period_puis,1,,12/13 mars 1890-1899,,,1890-1899,2.d:602 2.d:603
+period_puis,1,,12 juin 1921-1934,,,1921-1934,2.d:604
+period_puis,1,,21 janv.-25 août 1880,,,1880,2.d:605
+period_puis,1,,8-29 nov. 1885,,,1885,2.d:606
+period_puis,1,,sept./oct. 1922-1945,,,1922-1945,2.d:607
+period_puis,1,,3 août 1928-25 déc. 1931,,,1928-1931,2.d:608 2.d:609
+period_puis,1,,déc. 1939-août 1940,,,1939-1940,2.d:610 2.d:613 2.d:614
+period_puis,1,,15 févr.-2 août 1914,,,1914,2.d:611 2.d:612
+period_puis,1,,sept. 1924-juin 1925,,,1924-1925,2.d:615 2.d:616
+period_puis,1,,3 janv. 1939-[194.],,,1939-1940,2.d:617
+period_puis,1,,março-outubro/novembro de 1913,,,1913,2.d:618
+period_puis,1,,avr. 1928-janv. 1929,,,1928-1929,2.d:619
+period_puis,1,,6 févr. 1916,,,1916,2.d:620
+period_puis,1,,30 nov. 1850-1851,,,1850-1851,2.d:621
+period_puis,1,,févr. 1943-nov. 1944,,,1943-1944,2.d:622 2.d:624 2.d:626
+period_puis,1,,janv.-mai 1927,,,1927,2.d:623 2.d:625
+period_puis,1,,5 oct. 1902-26 août 1944,,,1902-1944,2.d:627
+period_puis,1,,10380,,,1928,2.d:628 2.d:629 2.d:630 2.d:631 2.d:632 2.d:633 2.d:634
+period_puis,1,,mars/avr. 1930-1935,,,1930-1935,2.d:635
+period_puis,1,,déc. 1943,,,1943,2.d:636 2.d:637 2.d:638
+period_puis,1,,11837,,,1932,2.d:639
+period_puis,1,,1er oct. 1896-1940,,,1896-1940,2.d:640
+period_puis,1,,nov. 1948-nov. 1950,,,1948-1950,2.d:641 2.d:642 2.d:643 2.d:644
+period_puis,1,,avr. 1933-juil. 1937,,,1933-1937,2.d:645 2.d:649 2.d:651
+period_puis,1,,juil. 1885-1886 [?],,,1885-1886,2.d:646
+period_puis,1,,6 mai 26 août 1939,,,1939,2.d:647 2.d:648 2.d:650
+period_puis,1,,2 févr. 1896-10 janv. 1925,,,1896-1925,2.d:652
+period_puis,1,,20 mai 1906-1906 [?],,,1906,2.d:653 2.d:654
+period_puis,1,,7 juin 1908-1914,,,1908-1914,2.d:655
+period_puis,1,,3 mai 1912-oct. 1934,,,1912-1934,2.d:656
+period_puis,1,,4 oct. 1943-1944,,,1943-1944,2.d:657 2.d:658
+period_puis,1,,2 juil.-3 sept. 1898 [?],,,1898,2.d:659
+period_puis,1,,5 sept. 1908-19 juin [?] 1909,,,1908-1909,2.d:660 2.d:661
+period_puis,1,,13 nov. 1931-28 mai 1937,,,1931-1937,2.d:662 2.d:665
+period_puis,1,,juil. 1920-1921,,,1920-1921,2.d:663
+period_puis,1,,13 nov. 1931-19 mai 1933,,,1931-1933,2.d:664
+period_puis,1,,14/15 avr. 1935-1937 [?],,,1935-1937,2.d:666
+period_puis,1,,avr. 1924-mars 1930,,,1924-1930,2.d:667
+period_puis,1,,16 août-6 sept. 1896,,,1896,2.d:668
+period_puis,1,,28 août 1895-1897,,,1895-1897,2.d:669 2.d:674
+period_puis,1,,26 janv. 1908-25 avr. 1909 [?],,,1908-1909,2.d:670
+period_puis,1,,mars 1941-1942,,,1941-1942,2.d:671 2.d:672 2.d:673
+period_puis,1,,janv. 1936-1940,,,1936-1940,2.d:675
+period_puis,1,,[4 mai-27 août 1796],,,1796,2.d:676
+period_puis,1,,[1781-31 août 1785],,,1781-1785,2.d:677
+period_puis,1,,mars 1924-[1938 ?],,,1924-1938,2.d:678
+period_puis,1,,7 juil. 1912-30 nov. 1913,,,1912-1913,2.d:679 2.d:680 2.d:681 2.d:682
+period_puis,1,,17 avr. 1892-28 juil. 1894,,,1892-1894,2.d:683
+period_puis,1,,déc. 1950-janv. 1951,,,1950-1951,2.d:684 2.d:688 2.d:693 2.d:696
+period_puis,1,,16 juin-1er avr. 1877,,,1877,2.d:685
+period_puis,1,,à partir du 17 févr. 1887,,,1887,2.d:686
+period_puis,1,,juin 1909-janv. 1912,,,1909-1912,2.d:687
+period_puis,1,,déc. 1893,,,1893,2.d:689
+period_puis,1,,15 nov. 1885-1887,,,1885-1887,2.d:690
+period_puis,1,,10 août 1940-12 août 1944,,,1940-1944,2.d:691
+period_puis,1,,9 mars-27 avr. 1930,,,1930,2.d:692
+period_puis,1,,3 janv.-4 oct. 1931,,,1931,2.d:694
+period_puis,1,,mai 1931-janv. 1939,,,1931-1939,2.d:695
+period_puis,1,,20 juil. 1932-12 janv. 1933,,,1932-1933,2.d:697
+period_puis,1,,janv. 1930-déc. 1936,,,1930-1936,2.d:698
+period_puis,1,,4 juil. 1875-23 avr. 1876,,,1875-1876,2.d:699 2.d:700
+period_puis,1,,9 janv. 1913-1914,,,1913-1914,2.d:701
+period_puis,1,,nov. 1925-déc. 1929,,,1925-1929,2.d:702
+period_puis,1,,5 janv. 1898-1903,,,1898-1903,2.d:703
+period_puis,1,,9 janv. 1910-1912 [?],,,1910-1912,2.d:704
+period_puis,1,,11 oct. 1940-1944,,,1940-1944,2.d:705
+period_puis,1,,28 mars-mai 1875,,,1875,2.d:706 2.d:707
+period_puis,1,,24 févr.-11 mai 1912,,,1912,2.d:708
+period_puis,1,,n° 1-14 (19 juil.-17 oct. 1885),,,1885,2.d:709
+period_puis,1,,[1er avril 1791-1792],,,1791-1792,2.d:710 2.d:713
+period_puis,1,,[21 oct.-15 nov. 1789],,,1789,2.d:711 2.d:712
+period_puis,1,,27 sept. 1913-[1913 ?],,,1913,2.d:714 2.d:715
+period_puis,1,,17 juil.-9 oct. 1904,,,1904,2.d:716 2.d:717 2.d:718
+period_puis,1,,déc. 1922-1929,,,1922-1929,2.d:719
+period_puis,1,,nov. 1933-juil. 1935,,,1933-1935,2.d:720
+period_puis,1,,12 juin 1920-31 mars 1923,,,1920-1923,2.d:721
+period_puis,1,,28 mai 1891-27 sept. 1896,,,1891-1896,2.d:722
+period_puis,1,,13 juin-23 juil. 1888,,,1888,2.d:723 2.d:724 2.d:725
+period_puis,1,,7 avr. 1923-1er oct. 1927,,,1923-1927,2.d:726
+period_puis,1,,5 août 1926-30 juin 1932,,,1926-1932,2.d:727
+period_puis,1,,1924-déc. 1925,,,1924-1925,2.d:728
+period_puis,1,,1er mars 1912-31 juil. 1914,,,1912-1914,2.d:729
+period_puis,1,,26 juil.-20 sept. 1913,,,1913,2.d:730 2.d:733
+period_puis,1,,22 juin 1892-[1892 ?],,,1892,2.d:731
+period_puis,1,,11 juil. 1888-5 nov. 1892,,,1888-1892,2.d:732
+period_puis,1,,juin 1932,,,1932,2.d:734
+period_puis,1,,mai 1913,,,1913,2.d:735
+period_puis,1,,M. DC. LII.,,,1652,2.d:736
+period_puis,1,,Secteur postal 134,,,1916-1919,2.d:737
+period_puis,1,,M. DCC. LXXII. [i. e. M. DCC. LXII.] [1762] Avec privilége du Roi,,,1762,2.d:738
+period_puis,1,,juin 1928,,,1928,2.d:739
+period_puis,1,,28 mai 1932,,,1932,2.d:740
+period_puis,1,,Secteur 213,,,1918,2.d:741
+period_puis,1,,2 avr. 1927-23 janv. 1937 ; 8 mai 1948-1964,4,2021-6246,1927-1937,2.d:742
+period_puis,1,,2 avr. 1927-23 janv. 1937 ; 8 mai 1948-1964,5,2021-6246,1948-1964,2.d:743
+period_puis,1,,1er mai 1911-31 mars 1913 et 19 nov. 1913-déc. 1928,,,1911-1913,2.d:744
+frequency_years,1,,"en réalité trihebdomadaire jusqu'à nov. 1891, de janv. à juil. 1892 et à partir de mars 1893",,,,3.b:190
+frequency_years,1,,bihebdomadaire en déc. 1891 et d'août 1892 à févr. 1893,,,1892 1893,3.b:191
+frequency_years,1,,"quotidien (9 mars 1848-6 mars 1852, 12 juin-31 oct. 1877, 9 mars 1880-30 juin 1923)",,,1848 1852 1877 1877 1880 1923,3.b:192
+frequency_years,1,,hebdomadaire (9 août 1891-27 oct. 1895 et à partir du 31 août 1919),,,1891 1895,3.b:193
+frequency_years,1,,hebdomadaire (22 juin 1918-24 août 1918 – 21 août 1937-6 août 1938),,,1918 1918 1937 1938,3.b:194
+frequency_years,1,,trihebdomadaire (27 avr.-23 déc. 1902 – 6 janv. 1903-18 août 1904),,,1902 1902 1903 1904,3.b:195
+frequency_years,1,,quotidien (sept. 1866-1867 ou févr. 1868 [?]),,,1866 1868,3.b:196
+frequency_years,1,,hebdomadaire (31 oct. 1936-1939 – 10 févr.-7 avr. 1945 – 13 mars 1948-1952),,,1936 1939 1945 1945 1948 1952,3.b:197
+frequency_years,1,,irrégulier (1900-1902 et 1906) ,,,1900 1902 1906 1906,3.b:198
+frequency_years,1,,trimestriel (déc. 1923/févr. 1924-juin/août 1925 [?]),,,1924 1925,3.b:199
+frequency_years,1,,mensuel (sept. 1908-août 1909 – 1910),,,1908 1910,3.b:200
+frequency_years,1,,quotidien (7-23 août 1914 – 11 nov. 1919-1925),,,1914 1914 1919 1925,3.b:201
+frequency_years,1,,Bi-hebdomadaire (1906-1910 et 7 avr. -5 mai 1912) ,,,1906 1910 1912 1912,3.b:202
+frequency_years,1,,Bimensuel (1er juil.-déc. 1919 – 9 janv. 1938-[1942?]),,,1919 1919 1938 1942,3.b:203
+frequency_years,1,,bihebdomadaire (2 oct. 1870-12 mars 1871 – 1er avril 1888-5 août 1914 – 30 sept. 1914-23 oct. 1915),,,1870 1871 1888 1915,3.b:204
+frequency_years,1,,bihebdomadaire (2 oct. 1881-15 sept. 1885 – 20 mars-15 mai 1898),,,1881 1885 1898 1898,3.b:205
+frequency_years,1,,bihebdomadaire (28 avr-26 mai 1869 – 3 oct. 1923-29 mai 1926),,,1869 1869 1923 1926,3.b:206
+frequency_years,1,,bihebdomadaire (30 oct. 1870-5 févr. 1871 – 17 janv.-21 févr. 1895),,,1870 1871 1895 1895,3.b:207
+frequency_years,1,,"bihebdomadaire (pendant la saison thermale) (du 31 mai au 1er sept. en 1866, du 15 juin au 15 août, de 1867 à 1870, et du 25 juin au 25 août, de 1878 au 2 août 1914)",,,1866 1866 1867 1870 1878 1914,3.b:208
+frequency_years,1,,bimensuel (19 mai-30 juin 1784 – 15 sept. 1786-1er août 1789),,,1784 1784 1786 1789,3.b:209
+frequency_years,1,,bimensuel (19/26 janv.-25 mai/1er juin 1945 – 3 janv. 1991-20 déc. 2012),,,1945 1945 1991 2012,3.b:210
+frequency_years,1,,bimensuel (1920 – 5 juil. 1928-20 juil. 1944 – 1945-15 déc. 1958),,,1920 1920 1928 1944 1945 1958,3.b:211
+frequency_years,1,,une semaine sur deux (5 août au 18 nov. 1939 et 5 oct. 1940-28 juil. 1945),,,1939 1945,3.b:212
+frequency_years,1,,"Mensuel (en réalité trimestriel d'août 1914 à 1918, bimestriel en 1934)",,,,3.b:213
+frequency_years,1,,Annuel (1851-1854 et 1871)Trimestriel ,,,,3.b:214
+frequency_years,1,,Annuel (1851-1854 et 1871),,,,3.b:215
+frequency_years,1,,bimensuel (1876-1886 – mai 1919-janv. 1920 – 9 nov. 1920-sept. 1939),,,1876 1886 1919 1939,3.b:216
+frequency_years,1,,Hebdomadaire (1887-1914 [?] – févr.-14 mai 1920),,,1887 1914 1920 1920,3.b:217
+frequency_years,1,,hebdomadaire (1899-1900 – 1910 – 1932-5 août 1933),,,1899 1900 1910 1910 1932 1933,3.b:218
+frequency_years,1,,hebdomadaire (22 août 1908-19 févr. 1910 – 26 juil. 1913-[1913 ?]),,,1908 1910 1913 1913,3.b:219
+frequency_years,1,,semestriel (annoncé comme trimestriel jusqu'en déc. 1919) (nov. 1914 -1921) ,,,1914 1921,3.b:220
+frequency_years,1,,hebdomadaire (4 sept. 1892-28 mai 1893 et 8 sept. 1893-1902),,,1892 1902,3.b:221
+frequency_years,1,,hebdomadaire (16 juin 1932-12 janv. 1933 – 24 déc. 1933-17 janv. 1937),,,1932 1937,3.b:222
+frequency_years,1,,six fois par semaine (7 juil. [?]-1er sept. 1940 – 7 avr.-22 juin 1941 – 7 juil. 1941-1944),,,1940 1944,3.b:223
+frequency_years,1,,trihebdomadaire (4 nov. 1883-30 août 1885 et 6 nov. 1885-1888),,,1883 1883 1885 1888,3.b:224
+frequency_years,1,,Bi-hebdomadaire (6 janv. 1915-10 mars 1917 – 18 avr.-15 sept. 1917 – 24 oct. 1917-1918),,,1915 1918,3.b:225
+frequency_years,1,,quatre fois par semaine (3 janv.-31 déc. 1885 – 18 avr. 1896-23 mars 1899),,,1885 1885 1896 1899,3.b:226
+frequency_years,1,,six fois par semaine (1er mars-3 sept. 1893 et 5 janv. 1909-23 août 1910),,,1893 1893 1909 1910,3.b:228
+frequency_years,1,,six fois par semaine (25 sept.-14 oct. 1877 et 12 juin 1878-1881),,,1877 1881,3.b:229
+frequency_years,1,,six jours par semaine (juin-sept. 1859 – 1er sept. 1888-3 mars 1895),,,1888 1895,3.b:230
+frequency_years,1,,six fois par semaine (11 mars 1848-29 janv. 1869 – 13 févr. 1869-31 mars 1871),,,1848 1871,3.b:231
+frequency_years,1,,1924 1925 1938,,,1924 1925 1938 1938,3.b:227 (matches the extracted years)
+frequency_text,1,,Bihebdomadaire ; hebdomadaire (10 sept. 1914-30 août 1917 ; 6 avr. 1932-1937),,,Bihebdomadaire ; hebdomadaire (10 sept. 1914-30 août 1917 – 6 avr. 1932-1937),3.b:25
+frequency_text,1,,Bihebdomadaire ; hebdomadaire (11 juil. 1880-6 janv. 1884 ; 15 juil. 1888-29 déc. 1889),,,Bihebdomadaire ; hebdomadaire (11 juil. 1880-6 janv. 1884 – 15 juil. 1888-29 déc. 1889),3.b:26
+frequency_text,1,,Bihebdomadaire ; hebdomadaire (16 sept.-2 déc. 1914 ; 1er juin 1918-22 févr. 1919 ; 3 avr. 1937-),,,Bihebdomadaire ; hebdomadaire (16 sept.-2 déc. 1914 – 1er juin 1918-22 févr. 1919 – 3 avr. 1937-),3.b:27
+frequency_text,1,,Bihebdomadaire ; hebdomadaire (1er févr. 1873-3 mars 1883 ; 28 août 1937-11 août 1944),,,Bihebdomadaire ; hebdomadaire (1er févr. 1873-3 mars 1883 – 28 août 1937-11 août 1944),3.b:28
+frequency_text,1,,Bihebdomadaire ; hebdomadaire (1er nov. 1913-5 juil. 1914 ; 22 mars 1919-9 mai 1925 ; 22 janv. 1927-14 mai 1938 [?]) ; six fois par semaine (2-14 sept. [?] 1944),,,Bihebdomadaire ; hebdomadaire (1er nov. 1913-5 juil. 1914 – 22 mars 1919-9 mai 1925 – 22 janv. 1927-14 mai 1938 [?]) ; six fois par semaine (2-14 sept. [?] 1944),3.b:29
+frequency_text,1,,Bihebdomadaire ; hebdomadaire (1er oct.-8 oct. 1905 ; 13 mai-10 juin 1906),,,Bihebdomadaire ; hebdomadaire (1er oct.-8 oct. 1905 – 13 mai-10 juin 1906),3.b:30
+frequency_text,1,,Bihebdomadaire ; hebdomadaire (7 juil. 1906-1er août 1914 ; 13 sept.-5 déc. 1914) ; quotidien (8 août-6 sept. 1914) ; mensuel (1915-1919),,,Bihebdomadaire ; hebdomadaire (7 juil. 1906-1er août 1914 – 13 sept.-5 déc. 1914) ; quotidien (8 août-6 sept. 1914) ; mensuel (1915-1919),3.b:31
+frequency_text,1,,Bihebdomadaire ; quotidien (3-10 août 1914 [?]) ; hebdomadaire (22 juin 1918-24 août 1918 ; 21 août 1937-6 août 1938),,,Bihebdomadaire ; quotidien (3-10 août 1914 [?]) ; hebdomadaire (22 juin 1918-24 août 1918 – 21 août 1937-6 août 1938),3.b:32
+frequency_text,1,,Bihebdomadaire ; trihebdomadaire (12 mars 1848-4 juil. 1850 ; 1852-5 janv. 1899 ; 18 mai-15 nov. 1899) ; quatre fois par semaine (6 juil. 1850-1851),,,Bihebdomadaire ; trihebdomadaire (12 mars 1848-4 juil. 1850 – 1852-5 janv. 1899 – 18 mai-15 nov. 1899) ; quatre fois par semaine (6 juil. 1850-1851),3.b:33
+frequency_text,1,,Bihebdomadaire ; trihebdomadaire (27 avr.-23 déc. 1902 ; 6 janv. 1903-18 août 1904) ; six fois par semaine (24-30 déc. 1902) ; hebdomadaire (21 août 1904-7 janv. 1912),,,Bihebdomadaire ; trihebdomadaire (27 avr.-23 déc. 1902 – 6 janv. 1903-18 août 1904) ; six fois par semaine (24-30 déc. 1902) ; hebdomadaire (21 août 1904-7 janv. 1912),3.b:34
+frequency_text,1,,Bihebdomadaire ; trihebdomadaire (5 janv. 1892-29 juin 1899) ; hebdomadaire (21 mars-2 mai 1934 ; 24 mai 1934-11 mai 1935),,,Bihebdomadaire ; trihebdomadaire (5 janv. 1892-29 juin 1899) ; hebdomadaire (21 mars-2 mai 1934 – 24 mai 1934-11 mai 1935),3.b:35
+frequency_text,1,,Bimensuel ; hebdomadaire (1er mai 1937-25 août 1939 ; 23 sept. 1944-mai [?] 1978) puis mensuel déc. 1978-mai 1979 [?],,,Bimensuel ; hebdomadaire (1er mai 1937-25 août 1939 – 23 sept. 1944-mai [?] 1978) puis mensuel déc. 1978-mai 1979 [?],3.b:36
+frequency_text,1,,Bimensuel ; hebdomadaire (31 oct. 1936-1939 ; 10 févr.-7 avr. 1945 ; 13 mars 1948-1952) ; quotidien (9 avr. 1945-8 mars 1948),,,Bimensuel ; hebdomadaire (31 oct. 1936-1939 – 10 févr.-7 avr. 1945 – 13 mars 1948-1952) ; quotidien (9 avr. 1945-8 mars 1948),3.b:37
+frequency_text,1,,Bimensuel ; mensuel (sept. 1908-août 1909 ; 1910) ; irrégulier (1911-1912),,,Bimensuel ; mensuel (sept. 1908-août 1909 – 1910) ; irrégulier (1911-1912),3.b:38
+frequency_text,1,,Hebdomadaire puis trihebdomadaire ; quotidien (7-23 août 1914 ; 11 nov. 1919-1925),,,Hebdomadaire puis trihebdomadaire ; quotidien (7-23 août 1914 – 11 nov. 1919-1925),3.b:39
+frequency_text,1,,Hebdomadaire ; Bi-hebdomadaire (1er juin 1882-18 juil. 1886 ; 12 févr. 1888-15 avr. 1920) ; Tri-hebdomadaire (25 juil. 1886-10 févr. 1888),,,Hebdomadaire ; Bi-hebdomadaire (1er juin 1882-18 juil. 1886 – 12 févr. 1888-15 avr. 1920) ; Tri-hebdomadaire (25 juil. 1886-10 févr. 1888),3.b:40
+frequency_text,1,,Hebdomadaire ; Bidécadaire (24 déc. 1794-19 nov. 1796 ; 22 août 1798-1806) puis Tous les jours pairs de la décade,,,Hebdomadaire ; Bidécadaire (24 déc. 1794-19 nov. 1796 – 22 août 1798-1806) puis Tous les jours pairs de la décade,3.b:41
+frequency_text,1,,Hebdomadaire ; Bimensuel (1er juil.-déc. 1919 ; 9 janv. 1938-[1942?]) ; Bimensuel ou mensuel (1947-1978),,,Hebdomadaire ; Bimensuel (1er juil.-déc. 1919 – 9 janv. 1938-[1942?]) ; Bimensuel ou mensuel (1947-1978),3.b:42
+frequency_text,1,,Hebdomadaire ; bi- ou trimensuel (irrégulier) (août 1914 ; 1917-1922 ; janv.-mai 1925 ; sept. 1940-1944) ; mensuel (1923-1924),,,Hebdomadaire ; bi- ou trimensuel (irrégulier) (août 1914 – 1917-1922 – janv.-mai 1925 – sept. 1940-1944) ; mensuel (1923-1924),3.b:43
+frequency_text,1,,Hebdomadaire ; bi-hebdomadaire (2-20 juil. 1940 ; 21 août 1940-30 août 1941),,,Hebdomadaire ; bi-hebdomadaire (2-20 juil. 1940 – 21 août 1940-30 août 1941),3.b:44
+frequency_text,1,,Hebdomadaire ; bihebdmadaire (1er avr. 1908-28 déc. 1912 ; 5 août 1914-3 avr. 1915 ; 17 oct. 1923-21 déc. 1935),,,Hebdomadaire ; bihebdmadaire (1er avr. 1908-28 déc. 1912 – 5 août 1914-3 avr. 1915 – 17 oct. 1923-21 déc. 1935),3.b:45
+frequency_text,1,,Hebdomadaire ; bihebdomadaire (11 mars 1882-10 mars 1894 ; 22 août 1900-20 juin [?] 1903),,,Hebdomadaire ; bihebdomadaire (11 mars 1882-10 mars 1894 – 22 août 1900-20 juin [?] 1903),3.b:46
+frequency_text,1,,Hebdomadaire ; bihebdomadaire (13 janv. 1877-2 janv. 1878 ; 17 janv. 1885-1915),,,Hebdomadaire ; bihebdomadaire (13 janv. 1877-2 janv. 1878 – 17 janv. 1885-1915),3.b:47
+frequency_text,1,,"Hebdomadaire ; bihebdomadaire (17 avr.-22 mai 1884 ; 3 juil.-18 déc. 1887) ; annoncé comme bihebdomadaire, en réalité hebdomadaire (26 mai-26 juin 1887)",,,"Hebdomadaire ; bihebdomadaire (17 avr.-22 mai 1884 – 3 juil.-18 déc. 1887) ; annoncé comme bihebdomadaire, en réalité hebdomadaire (26 mai-26 juin 1887)",3.b:48
+frequency_text,1,,Hebdomadaire ; bihebdomadaire (1793 ; 1795 [?]) ; trois fois par décade (1794 [?]),,,Hebdomadaire ; bihebdomadaire (1793 – 1795 [?]) ; trois fois par décade (1794 [?]),3.b:49
+frequency_text,1,,Hebdomadaire ; bihebdomadaire (1er juil. 1890-23 févr. 1892 ; 21 mai 1892-29 déc. 1914 ; 4 sept. 1917-7 mai [?] 1940 ; 1er nov. 1940-1944) ; trihebdomadaire (25 févr.-17 mai 1892),,,Hebdomadaire ; bihebdomadaire (1er juil. 1890-23 févr. 1892 – 21 mai 1892-29 déc. 1914 – 4 sept. 1917-7 mai [?] 1940 – 1er nov. 1940-1944) ; trihebdomadaire (25 févr.-17 mai 1892),3.b:50
+frequency_text,1,,Hebdomadaire ; bihebdomadaire (2 oct. 1870-12 mars 1871 ; 1er avril 1888-5 août 1914 ; 30 sept. 1914-23 oct. 1915) ; quotidien (six ou cinq fois par semaine) (5 août-30 sept. 1914),,,Hebdomadaire ; bihebdomadaire (2 oct. 1870-12 mars 1871 – 1er avril 1888-5 août 1914 – 30 sept. 1914-23 oct. 1915) ; quotidien (six ou cinq fois par semaine) (5 août-30 sept. 1914),3.b:51
+frequency_text,1,,Hebdomadaire ; bihebdomadaire (2 oct. 1881-15 sept. 1885 ; 20 mars-15 mai 1898),,,Hebdomadaire ; bihebdomadaire (2 oct. 1881-15 sept. 1885 – 20 mars-15 mai 1898),3.b:52
+frequency_text,1,,Hebdomadaire ; bihebdomadaire (28 avr-26 mai 1869 ; 3 oct. 1923-29 mai 1926),,,Hebdomadaire ; bihebdomadaire (28 avr-26 mai 1869 – 3 oct. 1923-29 mai 1926),3.b:53
+frequency_text,1,,Hebdomadaire ; bihebdomadaire (28 avr. 1867-28 mars 1869 ; 15 janv.-28 avr. 1870 ; 7 mai 1870-29 avr. 1876) ; trihebdomadaire (3 avr. 1869-13 janv. 1870) ; quotidien (29 avr.-7 mai 1870),,,Hebdomadaire ; bihebdomadaire (28 avr. 1867-28 mars 1869 – 15 janv.-28 avr. 1870 – 7 mai 1870-29 avr. 1876) ; trihebdomadaire (3 avr. 1869-13 janv. 1870) ; quotidien (29 avr.-7 mai 1870),3.b:54
+frequency_text,1,,Hebdomadaire ; bihebdomadaire (29 avr. 1908-2 août 1914 ; 22 oct.-22 nov. 1914) ; cinq ou six fois par semaine (6 août-18 oct. 1914),,,Hebdomadaire ; bihebdomadaire (29 avr. 1908-2 août 1914 – 22 oct.-22 nov. 1914) ; cinq ou six fois par semaine (6 août-18 oct. 1914),3.b:55
+frequency_text,1,,Hebdomadaire ; bihebdomadaire (3 oct. 1920-30 nov. 1921 ; 1er déc. 1932-1941 ; 8 déc. 1944-25 févr. 1947),,,Hebdomadaire ; bihebdomadaire (3 oct. 1920-30 nov. 1921 – 1er déc. 1932-1941 – 8 déc. 1944-25 févr. 1947),3.b:56
+frequency_text,1,,Hebdomadaire ; bihebdomadaire (30 oct. 1870-5 févr. 1871 ; 17 janv.-21 févr. 1895),,,Hebdomadaire ; bihebdomadaire (30 oct. 1870-5 févr. 1871 – 17 janv.-21 févr. 1895),3.b:57
+frequency_text,1,,Hebdomadaire ; bihebdomadaire (4 mai 1881-30 sept. 1883 ; 1er mars 1888-24 déc. 1893 ; 1er sept. 1894-4 juin 1899)trihebdomadaire ; bihebdomadaire (4 mai 1881-30 sept. 1883 ; 1er mars 1888-24 déc. 1893 ; 1er sept. 1894-4 juin 1899),,,Hebdomadaire ; bihebdomadaire (4 mai 1881-30 sept. 1883 – 1er mars 1888-24 déc. 1893 – 1er sept. 1894-4 juin 1899)trihebdomadaire ; bihebdomadaire (4 mai 1881-30 sept. 1883 – 1er mars 1888-24 déc. 1893 – 1er sept. 1894-4 juin 1899),3.b:58
+frequency_text,1,,Hebdomadaire ; bihebdomadaire en périodes électorales (9 avr.-9 mai 1898 ; 9-29 sept. 1906) ; irrégulier (oct.-nov. 1906 et mai-sept. 1907),,,Hebdomadaire ; bihebdomadaire en périodes électorales (9 avr.-9 mai 1898 – 9-29 sept. 1906) ; irrégulier (oct.-nov. 1906 et mai-sept. 1907),3.b:59
+frequency_text,1,,Hebdomadaire ; bimensuel (19 mai-30 juin 1784 ; 15 sept. 1786-1er août 1789) ; trois fois par mois (10-20 janv. 1790),,,Hebdomadaire ; bimensuel (19 mai-30 juin 1784 – 15 sept. 1786-1er août 1789) ; trois fois par mois (10-20 janv. 1790),3.b:60
+frequency_text,1,,Hebdomadaire ; bimensuel (19/26 janv.-25 mai/1er juin 1945 ; 3 janv. 1991-20 déc. 2012),,,Hebdomadaire ; bimensuel (19/26 janv.-25 mai/1er juin 1945 – 3 janv. 1991-20 déc. 2012),3.b:61
+frequency_text,1,,Hebdomadaire ; bimensuel (1920 ; 5 juil. 1928-20 juil. 1944 ; 1945-15 déc. 1958) ; trois fois par mois (1921-25 juin 1928) ; mensuel (1959),,,Hebdomadaire ; bimensuel (1920 – 5 juil. 1928-20 juil. 1944 – 1945-15 déc. 1958) ; trois fois par mois (1921-25 juin 1928) ; mensuel (1959),3.b:62
+frequency_text,1,,Hebdomadaire ; bimensuel (1949-1962 ; 1976-1982),,,Hebdomadaire ; bimensuel (1949-1962 – 1976-1982),3.b:63
+frequency_text,1,,Hebdomadaire ; bimensuel (27 août 1921-24 juin 1922 ; 13 févr. 1927-25 oct. 1931) ; mensuel (20 juil. 1922-21 oct. 1922),,,Hebdomadaire ; bimensuel (27 août 1921-24 juin 1922 – 13 févr. 1927-25 oct. 1931) ; mensuel (20 juil. 1922-21 oct. 1922),3.b:64
+frequency_text,1,,Hebdomadaire ; bimensuel irrégulier (août 1914-16 janv. 1915 ; 9 sept. 1939-1946),,,Hebdomadaire ; bimensuel irrégulier (août 1914-16 janv. 1915 – 9 sept. 1939-1946),3.b:65
+frequency_text,1,,Hebdomadaire ; quotidien (6-28 octobre 1900 ; 7-12 [?] août 1914) ; bihebdomadaire (18 août-3 octobre 1900 ; 31 octobre 1900-23 juillet 1902),,,Hebdomadaire ; quotidien (6-28 octobre 1900 – 7-12 [?] août 1914) ; bihebdomadaire (18 août-3 octobre 1900 – 31 octobre 1900-23 juillet 1902),3.b:66
+frequency_text,1,,Mensuel ; bimensuel (15 mai 1930-15 avr. 1931; avr. 1932-20 déc. 1936) ; hebdomadaire (1er mai 1931-mars 1932 ; 9 janv. 1937-1961),,,Mensuel ; bimensuel (15 mai 1930-15 avr. 1931– avr. 1932-20 déc. 1936) ; hebdomadaire (1er mai 1931-mars 1932 – 9 janv. 1937-1961),3.b:67
+frequency_text,1,,Mensuel ; bimensuel (16 oct. 1913-août 1914 ; 15 juil. 1919-15 nov. 1927 ; juil. 1930-févr. 1931),,,Mensuel ; bimensuel (16 oct. 1913-août 1914 – 15 juil. 1919-15 nov. 1927 – juil. 1930-févr. 1931),3.b:68
+frequency_text,1,,Mensuel ; bimensuel (1876-1886 ; mai 1919-janv. 1920 ; 9 nov. 1920-sept. 1939) ; Hebdomadaire (1887-1914 [?] ; févr.-14 mai 1920) ; irrégulier (1915 [?]-avr. 1919),,,Mensuel ; bimensuel (1876-1886 – mai 1919-janv. 1920 – 9 nov. 1920-sept. 1939) ; Hebdomadaire (1887-1914 [?] – févr.-14 mai 1920) ; irrégulier (1915 [?]-avr. 1919),3.b:69
+frequency_text,1,,Mensuel ; hebdomadaire (13 mars 1898-23 sept. 1902 ; 17 déc. 1921-1940 ; 1944-1947) ; quotidien (2 oct. 1902-31 juil. 1921) ; trihebdomadaire (2 août-13 déc. 1921),,,Mensuel ; hebdomadaire (13 mars 1898-23 sept. 1902 – 17 déc. 1921-1940 – 1944-1947) ; quotidien (2 oct. 1902-31 juil. 1921) ; trihebdomadaire (2 août-13 déc. 1921),3.b:70
+frequency_text,1,,Mensuel ; hebdomadaire (15 juin 1919-2 janv. 1929 ; sept. 1939-juin 1940; 1944-1948) ; bi-hebdomadaire (9 janv. 1929-août 1939),,,Mensuel ; hebdomadaire (15 juin 1919-2 janv. 1929 – sept. 1939-juin 1940– 1944-1948) ; bi-hebdomadaire (9 janv. 1929-août 1939),3.b:71
+frequency_text,1,,Mensuel ; hebdomadaire (1899-1900 ; 1910 ; 1932-5 août 1933),,,Mensuel ; hebdomadaire (1899-1900 – 1910 – 1932-5 août 1933),3.b:72
+frequency_text,1,,Mensuel ; hebdomadaire (22 août 1908-19 févr. 1910 ; 26 juil. 1913-[1913 ?]),,,Mensuel ; hebdomadaire (22 août 1908-19 févr. 1910 – 26 juil. 1913-[1913 ?]),3.b:73
+frequency_text,1,,Mensuel ; trimestriel (oct. 1946-1949 ; 1951-1990) ; bimestriel (1950),,,Mensuel ; trimestriel (oct. 1946-1949 – 1951-1990) ; bimestriel (1950),3.b:74
+frequency_text,1,,Quotidien (2 mai 1881-31 janv. 1915 ; 6 juin 1932-4 avr. 1934) ou trihebdomadaire ou bihebdomadaire ou hebdomadaire,,,Quotidien (2 mai 1881-31 janv. 1915 – 6 juin 1932-4 avr. 1934) ou trihebdomadaire ou bihebdomadaire ou hebdomadaire,3.b:75
+frequency_text,1,,Quotidien (sauf dimanche et jours fériés) ; trihebdomadaire (18 août 1931-11 juin 1932 ; 18 janv.-30 avr. 1933 ; 23 janv.-16 févr. 1937) ; hebdomadaire (16 juin 1932-12 janv. 1933 ; 24 déc. 1933-17 janv. 1937) ; bihebdomadaire (4 mai-20 déc. 1933) ; hebdomadaire (et jours utiles) (21 févr.-8 août 1937) ; annuel [?] (18 juil. 1942-24 juil. 1943),,,Quotidien (sauf dimanche et jours fériés) ; trihebdomadaire (18 août 1931-11 juin 1932 – 18 janv.-30 avr. 1933 – 23 janv.-16 févr. 1937) ; hebdomadaire (16 juin 1932-12 janv. 1933 – 24 déc. 1933-17 janv. 1937) ; bihebdomadaire (4 mai-20 déc. 1933) ; hebdomadaire (et jours utiles) (21 févr.-8 août 1937) ; annuel [?] (18 juil. 1942-24 juil. 1943),3.b:76
+frequency_text,1,,Quotidien (six fois par semaine) ; trihebdomadaire (19 févr 1862-2 août 1870 ; 21 juil. 1871-13 nov. 1872),,,Quotidien (six fois par semaine) ; trihebdomadaire (19 févr 1862-2 août 1870 – 21 juil. 1871-13 nov. 1872),3.b:77
+frequency_text,1,,"Quotidien ; bihebdomadaire (9 janv.-5 mai, 14-31 juil. 1904) ; hebdomadaire (8 mai-10 juil. 1904 ; 7 août 1904-1er déc. 1906)",,,"Quotidien ; bihebdomadaire (9 janv.-5 mai, 14-31 juil. 1904) ; hebdomadaire (8 mai-10 juil. 1904 – 7 août 1904-1er déc. 1906)",3.b:78
+frequency_text,1,,Quotidien ; six fois par semaine (16 janv. 1921-26 janv. 1930 ; 1942-1944),,,Quotidien ; six fois par semaine (16 janv. 1921-26 janv. 1930 – 1942-1944),3.b:79
+frequency_text,1,,Quotidien ; six fois par semaine (23 août-31 oct. 1908) ; irrégulier (1909 ; 1911),,,Quotidien ; six fois par semaine (23 août-31 oct. 1908) ; irrégulier (1909 – 1911),3.b:80
+frequency_text,1,,Quotidien ; six fois par semaine (7 juil. [?]-1er sept. 1940 ; 7 avr.-22 juin 1941 ; 7 juil. 1941-1944),,,Quotidien ; six fois par semaine (7 juil. [?]-1er sept. 1940 – 7 avr.-22 juin 1941 – 7 juil. 1941-1944),3.b:81
+frequency_text,1,,Quotidien ; trihebdomadaire (oct. [?] 1871-30 nov. 1875 ; 2 avr. 1876-30 sept. 1877 ; 18 févr. 1880-30 sept. 1883) ; Six fois par semaine (28 janv. 1878-15 févr. 1880),,,Quotidien ; trihebdomadaire (oct. [?] 1871-30 nov. 1875 – 2 avr. 1876-30 sept. 1877 – 18 févr. 1880-30 sept. 1883) ; Six fois par semaine (28 janv. 1878-15 févr. 1880),3.b:82
+frequency_text,1,,Six fois par semaine ; Quotidien (7 septembre 1890-8 octobre 1893 ; 1er janvier 1922-1940),,,Six fois par semaine ; Quotidien (7 septembre 1890-8 octobre 1893 – 1er janvier 1922-1940),3.b:83
+frequency_text,1,,Six fois par semaine ; quotidien (21 juil. 1889-31 mars 1890 ; 6 nov. 1898-31 déc. 1917),,,Six fois par semaine ; quotidien (21 juil. 1889-31 mars 1890 – 6 nov. 1898-31 déc. 1917),3.b:84
+frequency_text,1,,Six fois par semaine ; trihebdomadaire (3 avr. 1842-5/6 mai 1848 ; 1er oct. 1869-1er oct. 1870) ; quotidien (7 mai-7 oct. 1848) ; quatre fois par semaine (8 mars 1852-30 sept. 1869) ; cinq fois par semaine (4 oct. 1870-14 mars 1871),,,Six fois par semaine ; trihebdomadaire (3 avr. 1842-5/6 mai 1848 – 1er oct. 1869-1er oct. 1870) ; quotidien (7 mai-7 oct. 1848) ; quatre fois par semaine (8 mars 1852-30 sept. 1869) ; cinq fois par semaine (4 oct. 1870-14 mars 1871),3.b:85
+frequency_text,1,,Tous les deux jours ou trihebdomadaire ; six fois par semaine (1er juin 1851-1er avr. 1852 ; 1er déc. 1869-1er août 1914) ; quotidien (2 août 1914-29 juin 1918) ; hebdomadaire (30 juin 1918-25 janv. 1920),,,Tous les deux jours ou trihebdomadaire ; six fois par semaine (1er juin 1851-1er avr. 1852 – 1er déc. 1869-1er août 1914) ; quotidien (2 août 1914-29 juin 1918) ; hebdomadaire (30 juin 1918-25 janv. 1920),3.b:86
+frequency_text,1,,Tri-hebdomadaire ; Bi-hebdomadaire (6 janv. 1915-10 mars 1917 ; 18 avr.-15 sept. 1917 ; 24 oct. 1917-1918),,,Tri-hebdomadaire ; Bi-hebdomadaire (6 janv. 1915-10 mars 1917 – 18 avr.-15 sept. 1917 – 24 oct. 1917-1918),3.b:87
+frequency_text,1,,Tri-hebdomadaire ; quatre fois par semaine (3 janv.-31 déc. 1885 ; 18 avr. 1896-23 mars 1899) ; cinq fois par semaine (13 juil. 1886-3 janv. 1891) ; bi-hebdomadaire (3 févr. 1901-22 juin 1902),,,Tri-hebdomadaire ; quatre fois par semaine (3 janv.-31 déc. 1885 – 18 avr. 1896-23 mars 1899) ; cinq fois par semaine (13 juil. 1886-3 janv. 1891) ; bi-hebdomadaire (3 févr. 1901-22 juin 1902),3.b:88
+frequency_text,1,,Trihebdomadaire ou hebdomadaire ; quotidien (1er juin-4 août 1886 ; 13 août-8 sept. 1893) puis hebdomadaire,,,Trihebdomadaire ou hebdomadaire ; quotidien (1er juin-4 août 1886 – 13 août-8 sept. 1893) puis hebdomadaire,3.b:89
+frequency_text,1,,Trihebdomadaire puis bihebdomadaire puis trihebdomadaire ; quotidien (1er janv. 1858-11 nov. 1917) ; trihebdomadaire (14 nov. 1917-5 sept. 1920) ; hebdomadaire (12 sept. 1920-7 mai 1922 ; 1924 [?]-1939),,,Trihebdomadaire puis bihebdomadaire puis trihebdomadaire ; quotidien (1er janv. 1858-11 nov. 1917) ; trihebdomadaire (14 nov. 1917-5 sept. 1920) ; hebdomadaire (12 sept. 1920-7 mai 1922 – 1924 [?]-1939),3.b:90
+frequency_text,1,,Trihebdomadaire ; bihebdomadaire (4 mars 1894-11 juil. 1895 ; 1er sept. 1898-19 mai 1904) ; six fois par semaine (2 déc. 1906-20 déc. 1908 ; 15 févr. 1914-1944) ; irrégulier (24 déc. 1908-7 févr. 1909) ; quatre fois par semaine (9 févr. 1909-14 févr. 1914),,,Trihebdomadaire ; bihebdomadaire (4 mars 1894-11 juil. 1895 – 1er sept. 1898-19 mai 1904) ; six fois par semaine (2 déc. 1906-20 déc. 1908 – 15 févr. 1914-1944) ; irrégulier (24 déc. 1908-7 févr. 1909) ; quatre fois par semaine (9 févr. 1909-14 févr. 1914),3.b:91
+frequency_text,1,,Trihebdomadaire ; bihebdomadaire (janv. 1878 ; avr. 1878-juin 1880 ; août 1880-févr. 1888 ; 21 janv.-30 nov. 1899) ; hebdomadaire (mars 1888-15 janv. 1899),,,Trihebdomadaire ; bihebdomadaire (janv. 1878 – avr. 1878-juin 1880 – août 1880-févr. 1888 – 21 janv.-30 nov. 1899) ; hebdomadaire (mars 1888-15 janv. 1899),3.b:92
+frequency_text,1,,Trihebdomadaire ; hebdomadaire (1924-sept. 1925 ; 13 mars-31 juil. 1938) puis bihebdomadaire,,,Trihebdomadaire ; hebdomadaire (1924-sept. 1925 – 13 mars-31 juil. 1938) puis bihebdomadaire,3.b:93
+frequency_text,1,,Trihebdomadaire ; quotidien (6 puis 7 fois par semaine) (1er avr. 1876-15 déc. 1903 ; 1er sept.1914-11 déc. 1916) ; hebdomadaire (18 déc. 1921-27 mai 1928),,,Trihebdomadaire ; quotidien (6 puis 7 fois par semaine) (1er avr. 1876-15 déc. 1903 – 1er sept. 1914-11 déc. 1916) ; hebdomadaire (18 déc. 1921-27 mai 1928),3.b:94
+frequency_text,1,,Trois fois par semaine ; deux fois par semaine (mai 1845-déc. 1846) ; six jours par semaine (juin-sept. 1859 ; 1er sept. 1888-3 mars 1895),,,Trois fois par semaine ; deux fois par semaine (mai 1845-déc. 1846) ; six jours par semaine (juin-sept. 1859 – 1er sept. 1888-3 mars 1895),3.b:95
+frequency_text,1,,Trois fois par semaine ; quotidien (16 déc. 1894-3 août 1895 ; 13-14 déc. 1900 ; 16-17 févr. 1903),,,Trois fois par semaine ; quotidien (16 déc. 1894-3 août 1895 – 13-14 déc. 1900 – 16-17 févr. 1903),3.b:96
+frequency_text,1,,Trois fois par semaine ; quotidien (26 sept. 1870-11 juil. 1871 ; 16 janv. 1886-1944),,,Trois fois par semaine ; quotidien (26 sept. 1870-11 juil. 1871 – 16 janv. 1886-1944),3.b:97
+frequency_text,1,,Trois fois par semaine ; six fois par semaine (11 mars 1848-29 janv. 1869 ; 13 févr. 1869-31 mars 1871),,,Trois fois par semaine ; six fois par semaine (11 mars 1848-29 janv. 1869 – 13 févr. 1869-31 mars 1871),3.b:98
+no_issn_period,1,,1802-180.,,,1802-,2.e:38
+no_issn_period,1,,1851-185.,,,1851-,2.e:39
+no_issn_period,1,,1910-191.,,,1910-,2.e:40
+no_issn_period,1,,180.-1810,,,-1810,2.e:41
+no_issn_period,1,,1818-182.,,,1818-,2.e:42
+no_issn_period,1,,1804-181.,,,1804-,2.e:43
+no_issn_period,1,,1906-190.,,,1906-,2.e:44
+no_issn_period,1,,1850-185.,,,1850-,2.e:45
+no_issn_period,1,,188.-1889,,,-1889,2.e:46
+no_issn_period,1,,1878-187.,,,1878-,2.e:47
+no_issn_period,1,,1817-181.,,,1817-,2.e:48
+no_issn_period,1,,1906-190.,,,1906-,2.e:49
+no_issn_period,1,,1830-183.,,,1860-,2.e:50
+no_issn_period,1,,194.-194.,,,.,2.e:51
+no_issn_period,1,,189.,,,.,2.e:52
+no_issn_period,1,,183.-1839,,,-1939,2.e:53
+no_issn_period,1,,18..-1...,,,.,2.e:54
+no_issn_period,1,,1833-183.,,,1833-,2.e:55

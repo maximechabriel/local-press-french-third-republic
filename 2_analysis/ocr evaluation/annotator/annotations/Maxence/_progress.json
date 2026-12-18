@@ -1,0 +1,2228 @@
+{
+ "sample_seed": 42,
+ "position": 49,
+ "pages": {
+  "1901_Maine-et-Loire_5_False": {
+   "opened_at": "2026-10-28T13:45:42.271Z",
+   "status": "validated",
+   "edited": false,
+   "n_rows": 13,
+   "comment": "",
+   "updated": "2026-10-29T09:56:32.840Z"
+  },
+  "1911_Manche_3_True": {
+   "opened_at": "2026-10-28T13:58:12.699Z",
+   "status": "validated",
+   "edited": true,
+   "n_rows": 13,
+   "comment": "",
+   "updated": "2026-10-29T09:56:33.130Z"
+  },
+  "1888_Calvados_0_False": {
+   "opened_at": "2026-10-28T14:23:37.826Z",
+   "status": "validated",
+   "edited": false,
+   "n_rows": 0,
+   "comment": "",
+   "updated": "2026-10-29T09:56:33.307Z"
+  },
+  "1910_Charente-Inférieure_1_False": {
+   "opened_at": "2026-10-28T14:23:54.376Z",
+   "status": "validated",
+   "edited": true,
+   "n_rows": 21,
+   "comment": "Chaque ligne est dupliquée (elle est existe deux fois de manière identique). Il faut donc supprimer la moitié des lignes.",
+   "updated": "2026-10-29T09:56:33.504Z"
+  },
+  "1885_Oise_1_False": {
+   "opened_at": "2026-10-28T14:33:05.425Z",
+   "status": "validated",
+   "edited": true,
+   "n_rows": 7,
+   "comment": "Il n'y a pas la date de fondation mais c'est possible de la retrouver car il est indiquée depuis combien d'années le journal publie \"3e année\", \"16e année\"",
+   "updated": "2026-10-29T09:56:33.932Z"
+  },
+  "1894_Seine-et-Oise_5_False": {
+   "opened_at": "2026-10-28T14:42:05.152Z",
+   "status": "validated",
+   "edited": true,
+   "n_rows": 11,
+   "comment": "",
+   "updated": "2026-10-29T09:56:34.326Z"
+  },
+  "1891_Algérie_3_False": {
+   "opened_at": "2026-10-28T14:49:04.528Z",
+   "status": "validated",
+   "edited": true,
+   "n_rows": 16,
+   "comment": "Année de fondation pas inscrite mais possible de la connaitre en utilisant l'année de l'annuaire",
+   "updated": "2026-10-29T09:56:34.474Z"
+  },
+  "1893_Loiret_0_False": {
+   "opened_at": "2026-10-28T14:52:45.936Z",
+   "status": "validated",
+   "edited": false,
+   "n_rows": 9,
+   "comment": "",
+   "updated": "2026-10-29T09:56:34.693Z"
+  },
+  "1881_Gironde_8_False": {
+   "opened_at": "2026-10-28T14:56:26.628Z",
+   "status": "validated",
+   "edited": false,
+   "n_rows": 0,
+   "comment": "",
+   "updated": "2026-10-29T09:56:35.005Z"
+  },
+  "1886_Mayenne_0_False": {
+   "opened_at": "2026-10-28T14:56:36.793Z",
+   "status": "validated",
+   "edited": true,
+   "n_rows": 6,
+   "comment": "Le LLM n'a pas reconnu les informations de la page",
+   "updated": "2026-10-29T09:56:35.265Z"
+  },
+  "1908_Seine_5_False": {
+   "opened_at": "2026-10-28T15:05:28.756Z",
+   "status": "validated",
+   "edited": true,
+   "n_rows": 19,
+   "comment": "",
+   "updated": "2026-10-29T09:56:35.569Z"
+  },
+  "1884_Morbihan_0_False": {
+   "opened_at": "2026-10-28T15:14:58.210Z",
+   "status": "validated",
+   "edited": false,
+   "n_rows": 0,
+   "comment": "",
+   "updated": "2026-10-29T09:56:36.029Z"
+  },
+  "1887_Garonne (Haute-)_5_True": {
+   "opened_at": "2026-10-28T15:15:05.316Z",
+   "status": "validated",
+   "edited": true,
+   "n_rows": 13,
+   "comment": "",
+   "updated": "2026-10-29T09:56:36.696Z"
+  },
+  "1885_Marne_3_False": {
+   "opened_at": "2026-10-28T15:22:44.002Z",
+   "status": "validated",
+   "edited": true,
+   "n_rows": 10,
+   "comment": "",
+   "updated": "2026-10-29T09:56:37.175Z"
+  },
+  "1893_Corrèze_0_False": {
+   "opened_at": "2026-10-28T15:26:32.247Z",
+   "status": "validated",
+   "edited": true,
+   "n_rows": 9,
+   "comment": "",
+   "updated": "2026-10-29T09:56:37.707Z"
+  },
+  "1908_Nord_20_False": {
+   "opened_at": "2026-10-28T15:33:01.284Z",
+   "status": "validated",
+   "edited": true,
+   "n_rows": 20,
+   "comment": "",
+   "updated": "2026-10-29T09:56:38.268Z"
+  },
+  "1890_Loir-et-Cher_2_True": {
+   "opened_at": "2026-10-28T15:39:41.524Z",
+   "status": "validated",
+   "edited": true,
+   "n_rows": 6,
+   "comment": "",
+   "updated": "2026-10-29T09:56:38.744Z"
+  },
+  "1891_Nord_0_False": {
+   "opened_at": "2026-10-28T15:42:08.979Z",
+   "status": "validated",
+   "edited": false,
+   "n_rows": 0,
+   "comment": "",
+   "updated": "2026-10-29T09:56:39.267Z"
+  },
+  "1887_Loire_0_False": {
+   "opened_at": "2026-10-28T15:42:18.986Z",
+   "status": "validated",
+   "edited": true,
+   "n_rows": 5,
+   "comment": "The LLM did not recognize the newspapers on this page",
+   "updated": "2026-10-29T09:56:39.846Z"
+  },
+  "1907_Morbihan_2_True": {
+   "opened_at": "2026-10-28T15:47:23.470Z",
+   "status": "validated",
+   "edited": true,
+   "n_rows": 14,
+   "comment": "",
+   "updated": "2026-10-29T09:56:40.322Z"
+  },
+  "1913_Ardennes_2_False": {
+   "opened_at": "2026-10-28T15:50:53.234Z",
+   "status": "validated",
+   "edited": true,
+   "n_rows": 7,
+   "comment": "",
+   "updated": "2026-10-29T09:56:41.240Z"
+  },
+  "1892_Saône (Haute-)_2_True": {
+   "opened_at": "2026-10-28T16:07:29.964Z",
+   "status": "validated",
+   "edited": false,
+   "n_rows": 7,
+   "comment": "",
+   "updated": "2026-10-29T09:56:41.732Z"
+  },
+  "1895_Oise_4_False": {
+   "opened_at": "2026-10-28T16:12:25.791Z",
+   "status": "validated",
+   "edited": true,
+   "n_rows": 10,
+   "comment": "",
+   "updated": "2026-10-29T09:56:42.271Z"
+  },
+  "1883_Manche_2_True": {
+   "opened_at": "2026-10-28T16:16:48.152Z",
+   "status": "validated",
+   "edited": true,
+   "n_rows": 9,
+   "comment": "",
+   "updated": "2026-10-29T09:56:42.741Z"
+  },
+  "1911_Loire (Haute-)_0_False": {
+   "opened_at": "2026-10-28T16:20:00.913Z",
+   "status": "validated",
+   "edited": false,
+   "n_rows": 0,
+   "comment": "",
+   "updated": "2026-10-29T09:56:43.150Z"
+  },
+  "1898_Saône (Haute-)_1_False": {
+   "opened_at": "2026-10-28T16:20:06.735Z",
+   "status": "validated",
+   "edited": true,
+   "n_rows": 10,
+   "comment": "",
+   "updated": "2026-10-29T09:56:43.647Z"
+  },
+  "1889_Gard_4_False": {
+   "opened_at": "2026-10-28T16:31:23.947Z",
+   "status": "validated",
+   "edited": false,
+   "n_rows": 11,
+   "comment": "",
+   "updated": "2026-10-29T09:56:44.140Z"
+  },
+  "1913_Ardèche_0_False": {
+   "opened_at": "2026-10-28T16:38:27.689Z",
+   "status": "validated",
+   "edited": false,
+   "n_rows": 0,
+   "comment": "",
+   "updated": "2026-10-29T09:56:44.595Z"
+  },
+  "1912_Seine-Inférieure_10_False": {
+   "opened_at": "2026-10-28T16:38:32.409Z",
+   "status": "validated",
+   "edited": false,
+   "n_rows": 4,
+   "comment": "",
+   "updated": "2026-10-29T09:56:45.049Z"
+  },
+  "1889_Ardennes_3_True": {
+   "opened_at": "2026-10-28T16:45:16.389Z",
+   "status": "validated",
+   "edited": true,
+   "n_rows": 13,
+   "comment": "",
+   "updated": "2026-10-29T09:56:45.496Z"
+  },
+  "1909_Seine_9_False": {
+   "opened_at": "2026-10-28T16:50:12.691Z",
+   "status": "validated",
+   "edited": true,
+   "n_rows": 18,
+   "comment": "",
+   "updated": "2026-10-29T09:58:11.236Z"
+  },
+  "1880_Cher_0_True": {
+   "opened_at": "2026-10-28T17:06:46.928Z",
+   "status": "validated",
+   "edited": false,
+   "n_rows": 1,
+   "comment": "",
+   "updated": "2026-10-29T09:58:12.592Z"
+  },
+  "1898_Maine-et-Loire_1_False": {
+   "opened_at": "2026-10-28T17:06:57.177Z",
+   "status": "validated",
+   "edited": true,
+   "n_rows": 6,
+   "comment": "",
+   "updated": "2026-10-29T09:58:13.860Z"
+  },
+  "1896_Nord_1_False": {
+   "opened_at": "2026-10-28T17:10:35.557Z",
+   "status": "validated",
+   "edited": false,
+   "n_rows": 0,
+   "comment": "",
+   "updated": "2026-10-29T09:58:14.516Z"
+  },
+  "1881_Ardèche_1_True": {
+   "opened_at": "2026-10-28T17:10:43.320Z",
+   "status": "validated",
+   "edited": true,
+   "n_rows": 6,
+   "comment": "",
+   "updated": "2026-10-29T09:58:15.222Z"
+  },
+  "1903_Gers_3_True": {
+   "opened_at": "2026-10-28T17:16:43.435Z",
+   "status": "validated",
+   "edited": true,
+   "n_rows": 2,
+   "comment": "",
+   "updated": "2026-10-28T17:29:22.238Z"
+  },
+  "1897_Sarthe_3_False": {
+   "opened_at": "2026-10-28T17:17:14.725Z",
+   "status": "validated",
+   "edited": false,
+   "n_rows": 0,
+   "comment": "",
+   "updated": "2026-10-28T17:29:22.628Z"
+  },
+  "1903_Cantal_2_False": {
+   "opened_at": "2026-10-28T17:17:17.941Z",
+   "status": "validated",
+   "edited": false,
+   "n_rows": 11,
+   "comment": "",
+   "updated": "2026-10-28T17:29:23.106Z"
+  },
+  "1892_Allier_3_False": {
+   "opened_at": "2026-10-28T17:22:37.140Z",
+   "status": "validated",
+   "edited": true,
+   "n_rows": 13,
+   "comment": "",
+   "updated": "2026-10-28T17:29:23.630Z"
+  },
+  "1900_Rhône_9_False": {
+   "opened_at": "2026-10-28T17:28:46.788Z",
+   "status": "validated",
+   "edited": false,
+   "n_rows": 0,
+   "comment": "",
+   "updated": "2026-10-28T17:29:42.558Z"
+  },
+  "1882_Seine_1_False": {
+   "opened_at": "2026-10-28T17:28:49.898Z",
+   "status": "validated",
+   "edited": true,
+   "n_rows": 2,
+   "comment": "",
+   "updated": "2026-10-28T17:30:11.014Z"
+  },
+  "1910_Alpes (Basses-)_0_False": {
+   "opened_at": "2026-10-28T17:30:11.032Z",
+   "status": "validated",
+   "edited": false,
+   "n_rows": 0,
+   "comment": "",
+   "updated": "2026-10-28T17:30:16.105Z"
+  },
+  "1914_Corrèze_2_True": {
+   "opened_at": "2026-10-28T17:30:16.125Z",
+   "status": "validated",
+   "edited": true,
+   "n_rows": 5,
+   "comment": "",
+   "updated": "2026-10-28T17:32:01.608Z"
+  },
+  "1914_Côte-d'Or_2_False": {
+   "opened_at": "2026-10-28T17:32:01.628Z",
+   "status": "validated",
+   "comment": "",
+   "updated": "2026-10-28T17:40:25.816Z",
+   "edited": true,
+   "n_rows": 17
+  },
+  "1894_Oise_4_False": {
+   "opened_at": "2026-10-28T17:34:18.442Z",
+   "status": "validated",
+   "comment": "",
+   "updated": "2026-10-28T17:42:47.980Z",
+   "edited": true,
+   "n_rows": 9
+  },
+  "1880_Nièvre_1_True": {
+   "opened_at": "2026-10-28T17:34:23.539Z",
+   "status": "validated",
+   "comment": "",
+   "updated": "2026-10-28T17:44:57.935Z",
+   "edited": false,
+   "n_rows": 8
+  },
+  "1882_Alpes-Maritimes_3_False": {
+   "opened_at": "2026-10-28T17:34:25.456Z",
+   "status": "validated",
+   "comment": "",
+   "updated": "2026-10-28T17:49:22.706Z",
+   "edited": false,
+   "n_rows": 9
+  },
+  "1886_Seine-et-Oise_6_False": {
+   "opened_at": "2026-10-28T17:34:28.808Z",
+   "status": "validated",
+   "comment": "",
+   "updated": "2026-10-28T18:07:54.913Z",
+   "edited": true,
+   "n_rows": 9
+  },
+  "1888_Vosges_1_False": {
+   "opened_at": "2026-10-28T17:34:33.441Z",
+   "status": "validated",
+   "comment": "",
+   "updated": "2026-10-28T18:09:03.844Z",
+   "edited": true,
+   "n_rows": 4
+  },
+  "1883_Hérault_1_False": {
+   "opened_at": "2026-10-28T17:34:37.319Z",
+   "status": "validated",
+   "edited": false,
+   "n_rows": 0,
+   "comment": "",
+   "updated": "2026-10-29T10:02:27.621Z"
+  }
+ },
+ "log": [
+  {
+   "time": "2026-10-28T13:45:42.271Z",
+   "page": "1901_Maine-et-Loire_5_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T13:58:12.680Z",
+   "page": "1901_Maine-et-Loire_5_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-28T13:58:12.699Z",
+   "page": "1911_Manche_3_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T14:23:37.805Z",
+   "page": "1911_Manche_3_True",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-28T14:23:37.826Z",
+   "page": "1888_Calvados_0_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T14:23:54.356Z",
+   "page": "1888_Calvados_0_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-28T14:23:54.376Z",
+   "page": "1910_Charente-Inférieure_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T14:33:05.400Z",
+   "page": "1910_Charente-Inférieure_1_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-28T14:33:05.425Z",
+   "page": "1885_Oise_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T14:42:05.128Z",
+   "page": "1885_Oise_1_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-28T14:42:05.152Z",
+   "page": "1894_Seine-et-Oise_5_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T14:49:04.510Z",
+   "page": "1894_Seine-et-Oise_5_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-28T14:49:04.528Z",
+   "page": "1891_Algérie_3_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T14:52:45.917Z",
+   "page": "1891_Algérie_3_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-28T14:52:45.936Z",
+   "page": "1893_Loiret_0_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T14:56:26.609Z",
+   "page": "1893_Loiret_0_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-28T14:56:26.628Z",
+   "page": "1881_Gironde_8_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T14:56:36.773Z",
+   "page": "1881_Gironde_8_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-28T14:56:36.793Z",
+   "page": "1886_Mayenne_0_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T15:05:28.737Z",
+   "page": "1886_Mayenne_0_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-28T15:05:28.756Z",
+   "page": "1908_Seine_5_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T15:14:58.187Z",
+   "page": "1908_Seine_5_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-28T15:14:58.210Z",
+   "page": "1884_Morbihan_0_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T15:15:05.296Z",
+   "page": "1884_Morbihan_0_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-28T15:15:05.316Z",
+   "page": "1887_Garonne (Haute-)_5_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T15:22:43.983Z",
+   "page": "1887_Garonne (Haute-)_5_True",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-28T15:22:44.002Z",
+   "page": "1885_Marne_3_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T15:26:32.225Z",
+   "page": "1885_Marne_3_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-28T15:26:32.247Z",
+   "page": "1893_Corrèze_0_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T15:33:01.264Z",
+   "page": "1893_Corrèze_0_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-28T15:33:01.284Z",
+   "page": "1908_Nord_20_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T15:39:41.505Z",
+   "page": "1908_Nord_20_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-28T15:39:41.524Z",
+   "page": "1890_Loir-et-Cher_2_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T15:42:08.956Z",
+   "page": "1890_Loir-et-Cher_2_True",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-28T15:42:08.979Z",
+   "page": "1891_Nord_0_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T15:42:18.969Z",
+   "page": "1891_Nord_0_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-28T15:42:18.986Z",
+   "page": "1887_Loire_0_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T15:47:23.449Z",
+   "page": "1887_Loire_0_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-28T15:47:23.470Z",
+   "page": "1907_Morbihan_2_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T15:50:53.214Z",
+   "page": "1907_Morbihan_2_True",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-28T15:50:53.234Z",
+   "page": "1913_Ardennes_2_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T16:07:29.942Z",
+   "page": "1913_Ardennes_2_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-28T16:07:29.964Z",
+   "page": "1892_Saône (Haute-)_2_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T16:12:25.773Z",
+   "page": "1892_Saône (Haute-)_2_True",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-28T16:12:25.791Z",
+   "page": "1895_Oise_4_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T16:16:48.130Z",
+   "page": "1895_Oise_4_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-28T16:16:48.152Z",
+   "page": "1883_Manche_2_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T16:20:00.893Z",
+   "page": "1883_Manche_2_True",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-28T16:20:00.913Z",
+   "page": "1911_Loire (Haute-)_0_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T16:20:06.716Z",
+   "page": "1911_Loire (Haute-)_0_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-28T16:20:06.735Z",
+   "page": "1898_Saône (Haute-)_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T16:31:23.926Z",
+   "page": "1898_Saône (Haute-)_1_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-28T16:31:23.947Z",
+   "page": "1889_Gard_4_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T16:38:27.668Z",
+   "page": "1889_Gard_4_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-28T16:38:27.689Z",
+   "page": "1913_Ardèche_0_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T16:38:32.391Z",
+   "page": "1913_Ardèche_0_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-28T16:38:32.409Z",
+   "page": "1912_Seine-Inférieure_10_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T16:45:16.371Z",
+   "page": "1912_Seine-Inférieure_10_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-28T16:45:16.389Z",
+   "page": "1889_Ardennes_3_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T16:50:12.670Z",
+   "page": "1889_Ardennes_3_True",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-28T16:50:12.691Z",
+   "page": "1909_Seine_9_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T17:06:46.910Z",
+   "page": "1909_Seine_9_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-28T17:06:46.928Z",
+   "page": "1880_Cher_0_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T17:06:57.149Z",
+   "page": "1880_Cher_0_True",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-28T17:06:57.177Z",
+   "page": "1898_Maine-et-Loire_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T17:10:35.534Z",
+   "page": "1898_Maine-et-Loire_1_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-28T17:10:35.557Z",
+   "page": "1896_Nord_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T17:10:43.300Z",
+   "page": "1896_Nord_1_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-28T17:10:43.320Z",
+   "page": "1881_Ardèche_1_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T17:16:43.415Z",
+   "page": "1881_Ardèche_1_True",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-28T17:16:43.435Z",
+   "page": "1903_Gers_3_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T17:17:14.703Z",
+   "page": "1903_Gers_3_True",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-28T17:17:14.725Z",
+   "page": "1897_Sarthe_3_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T17:17:17.924Z",
+   "page": "1897_Sarthe_3_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-28T17:17:17.941Z",
+   "page": "1903_Cantal_2_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T17:22:37.119Z",
+   "page": "1903_Cantal_2_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-28T17:22:37.140Z",
+   "page": "1892_Allier_3_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T17:28:46.766Z",
+   "page": "1892_Allier_3_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-28T17:28:46.788Z",
+   "page": "1900_Rhône_9_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T17:28:49.878Z",
+   "page": "1900_Rhône_9_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-28T17:28:49.898Z",
+   "page": "1882_Seine_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T17:29:12.598Z",
+   "page": "1900_Rhône_9_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T17:29:13.125Z",
+   "page": "1892_Allier_3_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T17:29:13.544Z",
+   "page": "1903_Cantal_2_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T17:29:13.980Z",
+   "page": "1897_Sarthe_3_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T17:29:14.438Z",
+   "page": "1903_Gers_3_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T17:29:15.160Z",
+   "page": "1881_Ardèche_1_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T17:29:21.760Z",
+   "page": "1881_Ardèche_1_True",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-28T17:29:21.782Z",
+   "page": "1903_Gers_3_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T17:29:22.238Z",
+   "page": "1903_Gers_3_True",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-28T17:29:22.258Z",
+   "page": "1897_Sarthe_3_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T17:29:22.628Z",
+   "page": "1897_Sarthe_3_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-28T17:29:22.648Z",
+   "page": "1903_Cantal_2_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T17:29:23.106Z",
+   "page": "1903_Cantal_2_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-28T17:29:23.125Z",
+   "page": "1892_Allier_3_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T17:29:23.630Z",
+   "page": "1892_Allier_3_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-28T17:29:23.649Z",
+   "page": "1900_Rhône_9_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T17:29:42.558Z",
+   "page": "1900_Rhône_9_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-28T17:29:42.579Z",
+   "page": "1882_Seine_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T17:30:11.014Z",
+   "page": "1882_Seine_1_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-28T17:30:11.032Z",
+   "page": "1910_Alpes (Basses-)_0_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T17:30:16.105Z",
+   "page": "1910_Alpes (Basses-)_0_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-28T17:30:16.125Z",
+   "page": "1914_Corrèze_2_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T17:32:01.608Z",
+   "page": "1914_Corrèze_2_True",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-28T17:32:01.628Z",
+   "page": "1914_Côte-d'Or_2_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T17:34:18.422Z",
+   "page": "1914_Côte-d'Or_2_False",
+   "action": "skip"
+  },
+  {
+   "time": "2026-10-28T17:34:18.442Z",
+   "page": "1894_Oise_4_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T17:34:20.634Z",
+   "page": "1914_Côte-d'Or_2_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T17:34:21.844Z",
+   "page": "1914_Côte-d'Or_2_False",
+   "action": "skip"
+  },
+  {
+   "time": "2026-10-28T17:34:21.863Z",
+   "page": "1894_Oise_4_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T17:34:23.518Z",
+   "page": "1894_Oise_4_False",
+   "action": "skip"
+  },
+  {
+   "time": "2026-10-28T17:34:23.539Z",
+   "page": "1880_Nièvre_1_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T17:34:24.360Z",
+   "page": "1880_Nièvre_1_True",
+   "action": "skip"
+  },
+  {
+   "time": "2026-10-28T17:34:25.456Z",
+   "page": "1882_Alpes-Maritimes_3_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T17:34:28.788Z",
+   "page": "1882_Alpes-Maritimes_3_False",
+   "action": "skip"
+  },
+  {
+   "time": "2026-10-28T17:34:28.808Z",
+   "page": "1886_Seine-et-Oise_6_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T17:34:33.422Z",
+   "page": "1886_Seine-et-Oise_6_False",
+   "action": "skip"
+  },
+  {
+   "time": "2026-10-28T17:34:33.441Z",
+   "page": "1888_Vosges_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T17:34:37.302Z",
+   "page": "1888_Vosges_1_False",
+   "action": "skip"
+  },
+  {
+   "time": "2026-10-28T17:34:37.319Z",
+   "page": "1883_Hérault_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T17:34:41.964Z",
+   "page": "1883_Hérault_1_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-28T17:34:56.031Z",
+   "page": "1914_Côte-d'Or_2_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T17:40:25.816Z",
+   "page": "1914_Côte-d'Or_2_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-28T17:40:25.836Z",
+   "page": "1894_Oise_4_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T17:42:47.980Z",
+   "page": "1894_Oise_4_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-28T17:42:48.000Z",
+   "page": "1880_Nièvre_1_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T17:44:57.935Z",
+   "page": "1880_Nièvre_1_True",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-28T17:44:57.955Z",
+   "page": "1882_Alpes-Maritimes_3_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T17:49:22.706Z",
+   "page": "1882_Alpes-Maritimes_3_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-28T17:49:22.734Z",
+   "page": "1886_Seine-et-Oise_6_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T17:55:19.792Z",
+   "page": "1882_Alpes-Maritimes_3_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T17:55:23.366Z",
+   "page": "1882_Alpes-Maritimes_3_False",
+   "action": "skip"
+  },
+  {
+   "time": "2026-10-28T17:55:23.389Z",
+   "page": "1886_Seine-et-Oise_6_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T18:07:54.913Z",
+   "page": "1886_Seine-et-Oise_6_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-28T18:07:54.932Z",
+   "page": "1888_Vosges_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T18:09:03.844Z",
+   "page": "1888_Vosges_1_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-28T18:09:03.864Z",
+   "page": "1883_Hérault_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-28T18:09:06.556Z",
+   "page": "1883_Hérault_1_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-29T09:39:01.425Z",
+   "page": "1883_Hérault_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:39:02.940Z",
+   "page": "1888_Vosges_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:39:03.632Z",
+   "page": "1886_Seine-et-Oise_6_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:39:04.222Z",
+   "page": "1882_Alpes-Maritimes_3_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:39:04.592Z",
+   "page": "1880_Nièvre_1_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:39:05.282Z",
+   "page": "1894_Oise_4_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:39:05.790Z",
+   "page": "1914_Côte-d'Or_2_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:39:06.252Z",
+   "page": "1914_Corrèze_2_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:39:06.628Z",
+   "page": "1910_Alpes (Basses-)_0_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:39:06.987Z",
+   "page": "1882_Seine_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:39:07.378Z",
+   "page": "1900_Rhône_9_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:39:07.802Z",
+   "page": "1892_Allier_3_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:39:08.191Z",
+   "page": "1903_Cantal_2_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:39:10.307Z",
+   "page": "1897_Sarthe_3_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:39:11.138Z",
+   "page": "1903_Gers_3_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:39:12.122Z",
+   "page": "1881_Ardèche_1_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:39:12.772Z",
+   "page": "1896_Nord_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:39:13.282Z",
+   "page": "1898_Maine-et-Loire_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:39:13.768Z",
+   "page": "1880_Cher_0_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:39:14.254Z",
+   "page": "1909_Seine_9_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:39:14.802Z",
+   "page": "1889_Ardennes_3_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:39:15.350Z",
+   "page": "1912_Seine-Inférieure_10_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:39:15.954Z",
+   "page": "1913_Ardèche_0_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:39:16.494Z",
+   "page": "1889_Gard_4_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:39:16.952Z",
+   "page": "1898_Saône (Haute-)_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:39:17.494Z",
+   "page": "1911_Loire (Haute-)_0_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:39:17.976Z",
+   "page": "1883_Manche_2_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:39:18.384Z",
+   "page": "1895_Oise_4_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:39:18.896Z",
+   "page": "1892_Saône (Haute-)_2_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:39:19.507Z",
+   "page": "1913_Ardennes_2_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:39:20.158Z",
+   "page": "1907_Morbihan_2_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:39:20.650Z",
+   "page": "1887_Loire_0_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:39:52.790Z",
+   "page": "1891_Nord_0_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:39:53.226Z",
+   "page": "1890_Loir-et-Cher_2_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:39:53.756Z",
+   "page": "1908_Nord_20_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:39:54.302Z",
+   "page": "1893_Corrèze_0_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:39:54.882Z",
+   "page": "1885_Marne_3_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:39:55.334Z",
+   "page": "1887_Garonne (Haute-)_5_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:39:55.718Z",
+   "page": "1884_Morbihan_0_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:39:56.102Z",
+   "page": "1908_Seine_5_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:39:56.476Z",
+   "page": "1886_Mayenne_0_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:39:56.884Z",
+   "page": "1881_Gironde_8_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:39:58.860Z",
+   "page": "1881_Gironde_8_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-29T09:39:58.883Z",
+   "page": "1886_Mayenne_0_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:40:39.001Z",
+   "page": "1886_Mayenne_0_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-29T09:40:39.025Z",
+   "page": "1908_Seine_5_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:40:40.737Z",
+   "page": "1908_Seine_5_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-29T09:40:40.760Z",
+   "page": "1884_Morbihan_0_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:40:41.662Z",
+   "page": "1884_Morbihan_0_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-29T09:40:41.688Z",
+   "page": "1887_Garonne (Haute-)_5_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:40:43.256Z",
+   "page": "1884_Morbihan_0_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:40:45.024Z",
+   "page": "1884_Morbihan_0_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-29T09:40:45.046Z",
+   "page": "1887_Garonne (Haute-)_5_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:42:28.394Z",
+   "page": "1887_Garonne (Haute-)_5_True",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-29T09:42:28.420Z",
+   "page": "1885_Marne_3_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:42:30.321Z",
+   "page": "1885_Marne_3_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-29T09:42:30.346Z",
+   "page": "1893_Corrèze_0_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:43:24.479Z",
+   "page": "1885_Marne_3_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:45:03.838Z",
+   "page": "1885_Marne_3_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-29T09:45:03.859Z",
+   "page": "1893_Corrèze_0_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:45:14.878Z",
+   "page": "1893_Corrèze_0_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-29T09:45:14.904Z",
+   "page": "1908_Nord_20_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:47:48.767Z",
+   "page": "1908_Nord_20_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-29T09:47:48.807Z",
+   "page": "1890_Loir-et-Cher_2_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:50:10.871Z",
+   "page": "1890_Loir-et-Cher_2_True",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-29T09:50:10.900Z",
+   "page": "1891_Nord_0_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:50:12.091Z",
+   "page": "1891_Nord_0_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-29T09:50:12.114Z",
+   "page": "1887_Loire_0_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:50:13.969Z",
+   "page": "1887_Loire_0_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-29T09:50:13.993Z",
+   "page": "1907_Morbihan_2_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:54:06.741Z",
+   "page": "1907_Morbihan_2_True",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-29T09:54:06.770Z",
+   "page": "1913_Ardennes_2_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:56:22.283Z",
+   "page": "1907_Morbihan_2_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:56:22.533Z",
+   "page": "1887_Loire_0_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:56:22.713Z",
+   "page": "1891_Nord_0_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:56:22.861Z",
+   "page": "1890_Loir-et-Cher_2_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:56:23.049Z",
+   "page": "1908_Nord_20_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:56:23.205Z",
+   "page": "1893_Corrèze_0_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:56:23.467Z",
+   "page": "1885_Marne_3_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:56:24.119Z",
+   "page": "1887_Garonne (Haute-)_5_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:56:24.556Z",
+   "page": "1884_Morbihan_0_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:56:25.063Z",
+   "page": "1908_Seine_5_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:56:25.587Z",
+   "page": "1886_Mayenne_0_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:56:26.127Z",
+   "page": "1881_Gironde_8_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:56:26.705Z",
+   "page": "1893_Loiret_0_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:56:27.300Z",
+   "page": "1891_Algérie_3_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:56:27.837Z",
+   "page": "1894_Seine-et-Oise_5_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:56:28.353Z",
+   "page": "1885_Oise_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:56:28.845Z",
+   "page": "1910_Charente-Inférieure_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:56:29.415Z",
+   "page": "1888_Calvados_0_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:56:29.885Z",
+   "page": "1911_Manche_3_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:56:30.348Z",
+   "page": "1901_Maine-et-Loire_5_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:56:32.840Z",
+   "page": "1901_Maine-et-Loire_5_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-29T09:56:32.862Z",
+   "page": "1911_Manche_3_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:56:33.130Z",
+   "page": "1911_Manche_3_True",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-29T09:56:33.155Z",
+   "page": "1888_Calvados_0_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:56:33.307Z",
+   "page": "1888_Calvados_0_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-29T09:56:33.329Z",
+   "page": "1910_Charente-Inférieure_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:56:33.504Z",
+   "page": "1910_Charente-Inférieure_1_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-29T09:56:33.530Z",
+   "page": "1885_Oise_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:56:33.932Z",
+   "page": "1885_Oise_1_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-29T09:56:33.954Z",
+   "page": "1894_Seine-et-Oise_5_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:56:34.326Z",
+   "page": "1894_Seine-et-Oise_5_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-29T09:56:34.365Z",
+   "page": "1891_Algérie_3_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:56:34.474Z",
+   "page": "1891_Algérie_3_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-29T09:56:34.501Z",
+   "page": "1893_Loiret_0_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:56:34.693Z",
+   "page": "1893_Loiret_0_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-29T09:56:34.715Z",
+   "page": "1881_Gironde_8_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:56:35.005Z",
+   "page": "1881_Gironde_8_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-29T09:56:35.030Z",
+   "page": "1886_Mayenne_0_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:56:35.265Z",
+   "page": "1886_Mayenne_0_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-29T09:56:35.289Z",
+   "page": "1908_Seine_5_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:56:35.569Z",
+   "page": "1908_Seine_5_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-29T09:56:35.594Z",
+   "page": "1884_Morbihan_0_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:56:36.029Z",
+   "page": "1884_Morbihan_0_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-29T09:56:36.052Z",
+   "page": "1887_Garonne (Haute-)_5_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:56:36.696Z",
+   "page": "1887_Garonne (Haute-)_5_True",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-29T09:56:36.718Z",
+   "page": "1885_Marne_3_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:56:37.175Z",
+   "page": "1885_Marne_3_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-29T09:56:37.199Z",
+   "page": "1893_Corrèze_0_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:56:37.707Z",
+   "page": "1893_Corrèze_0_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-29T09:56:37.733Z",
+   "page": "1908_Nord_20_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:56:38.268Z",
+   "page": "1908_Nord_20_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-29T09:56:38.291Z",
+   "page": "1890_Loir-et-Cher_2_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:56:38.744Z",
+   "page": "1890_Loir-et-Cher_2_True",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-29T09:56:38.769Z",
+   "page": "1891_Nord_0_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:56:39.267Z",
+   "page": "1891_Nord_0_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-29T09:56:39.289Z",
+   "page": "1887_Loire_0_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:56:39.846Z",
+   "page": "1887_Loire_0_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-29T09:56:39.868Z",
+   "page": "1907_Morbihan_2_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:56:40.322Z",
+   "page": "1907_Morbihan_2_True",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-29T09:56:40.353Z",
+   "page": "1913_Ardennes_2_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:56:41.240Z",
+   "page": "1913_Ardennes_2_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-29T09:56:41.263Z",
+   "page": "1892_Saône (Haute-)_2_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:56:41.732Z",
+   "page": "1892_Saône (Haute-)_2_True",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-29T09:56:41.756Z",
+   "page": "1895_Oise_4_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:56:42.271Z",
+   "page": "1895_Oise_4_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-29T09:56:42.295Z",
+   "page": "1883_Manche_2_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:56:42.741Z",
+   "page": "1883_Manche_2_True",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-29T09:56:42.781Z",
+   "page": "1911_Loire (Haute-)_0_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:56:43.150Z",
+   "page": "1911_Loire (Haute-)_0_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-29T09:56:43.174Z",
+   "page": "1898_Saône (Haute-)_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:56:43.647Z",
+   "page": "1898_Saône (Haute-)_1_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-29T09:56:43.668Z",
+   "page": "1889_Gard_4_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:56:44.140Z",
+   "page": "1889_Gard_4_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-29T09:56:44.163Z",
+   "page": "1913_Ardèche_0_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:56:44.595Z",
+   "page": "1913_Ardèche_0_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-29T09:56:44.620Z",
+   "page": "1912_Seine-Inférieure_10_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:56:45.049Z",
+   "page": "1912_Seine-Inférieure_10_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-29T09:56:45.074Z",
+   "page": "1889_Ardennes_3_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:56:45.496Z",
+   "page": "1889_Ardennes_3_True",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-29T09:56:45.519Z",
+   "page": "1909_Seine_9_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:56:46.050Z",
+   "page": "1909_Seine_9_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-29T09:56:46.071Z",
+   "page": "1880_Cher_0_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:56:46.717Z",
+   "page": "1880_Cher_0_True",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-29T09:56:46.739Z",
+   "page": "1898_Maine-et-Loire_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:56:47.276Z",
+   "page": "1898_Maine-et-Loire_1_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-29T09:56:47.299Z",
+   "page": "1896_Nord_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:56:47.809Z",
+   "page": "1896_Nord_1_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-29T09:56:47.834Z",
+   "page": "1881_Ardèche_1_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:57:45.117Z",
+   "page": "1896_Nord_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:57:45.741Z",
+   "page": "1898_Maine-et-Loire_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:57:46.731Z",
+   "page": "1880_Cher_0_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:57:47.238Z",
+   "page": "1909_Seine_9_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:57:47.702Z",
+   "page": "1889_Ardennes_3_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:58:06.519Z",
+   "page": "1889_Ardennes_3_True",
+   "action": "skip"
+  },
+  {
+   "time": "2026-10-29T09:58:06.547Z",
+   "page": "1909_Seine_9_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:58:11.236Z",
+   "page": "1909_Seine_9_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-29T09:58:11.259Z",
+   "page": "1880_Cher_0_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:58:12.592Z",
+   "page": "1880_Cher_0_True",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-29T09:58:12.619Z",
+   "page": "1898_Maine-et-Loire_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:58:13.860Z",
+   "page": "1898_Maine-et-Loire_1_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-29T09:58:13.886Z",
+   "page": "1896_Nord_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:58:14.516Z",
+   "page": "1896_Nord_1_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-29T09:58:14.536Z",
+   "page": "1881_Ardèche_1_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:58:15.222Z",
+   "page": "1881_Ardèche_1_True",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-29T09:58:15.249Z",
+   "page": "1903_Gers_3_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:58:16.717Z",
+   "page": "1881_Ardèche_1_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:58:16.995Z",
+   "page": "1896_Nord_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:58:17.341Z",
+   "page": "1898_Maine-et-Loire_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:58:17.687Z",
+   "page": "1880_Cher_0_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:58:18.212Z",
+   "page": "1909_Seine_9_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:58:18.789Z",
+   "page": "1889_Ardennes_3_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:58:58.017Z",
+   "page": "1889_Ardennes_3_True",
+   "action": "skip"
+  },
+  {
+   "time": "2026-10-29T09:58:58.041Z",
+   "page": "1909_Seine_9_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:58:58.757Z",
+   "page": "1909_Seine_9_False",
+   "action": "skip"
+  },
+  {
+   "time": "2026-10-29T09:58:58.790Z",
+   "page": "1880_Cher_0_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:58:59.335Z",
+   "page": "1880_Cher_0_True",
+   "action": "skip"
+  },
+  {
+   "time": "2026-10-29T09:58:59.358Z",
+   "page": "1898_Maine-et-Loire_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:58:59.979Z",
+   "page": "1898_Maine-et-Loire_1_False",
+   "action": "skip"
+  },
+  {
+   "time": "2026-10-29T09:59:00.003Z",
+   "page": "1896_Nord_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:59:00.475Z",
+   "page": "1896_Nord_1_False",
+   "action": "skip"
+  },
+  {
+   "time": "2026-10-29T09:59:00.497Z",
+   "page": "1881_Ardèche_1_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:59:01.044Z",
+   "page": "1881_Ardèche_1_True",
+   "action": "skip"
+  },
+  {
+   "time": "2026-10-29T09:59:01.066Z",
+   "page": "1903_Gers_3_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:59:01.658Z",
+   "page": "1903_Gers_3_True",
+   "action": "skip"
+  },
+  {
+   "time": "2026-10-29T09:59:01.683Z",
+   "page": "1897_Sarthe_3_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:59:02.247Z",
+   "page": "1897_Sarthe_3_False",
+   "action": "skip"
+  },
+  {
+   "time": "2026-10-29T09:59:02.476Z",
+   "page": "1903_Cantal_2_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:59:03.144Z",
+   "page": "1903_Cantal_2_False",
+   "action": "skip"
+  },
+  {
+   "time": "2026-10-29T09:59:03.162Z",
+   "page": "1892_Allier_3_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:59:03.841Z",
+   "page": "1892_Allier_3_False",
+   "action": "skip"
+  },
+  {
+   "time": "2026-10-29T09:59:03.871Z",
+   "page": "1900_Rhône_9_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:59:04.465Z",
+   "page": "1900_Rhône_9_False",
+   "action": "skip"
+  },
+  {
+   "time": "2026-10-29T09:59:04.494Z",
+   "page": "1882_Seine_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:59:18.745Z",
+   "page": "1882_Seine_1_False",
+   "action": "skip"
+  },
+  {
+   "time": "2026-10-29T09:59:18.771Z",
+   "page": "1910_Alpes (Basses-)_0_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:59:19.315Z",
+   "page": "1910_Alpes (Basses-)_0_False",
+   "action": "skip"
+  },
+  {
+   "time": "2026-10-29T09:59:19.340Z",
+   "page": "1914_Corrèze_2_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:59:19.971Z",
+   "page": "1914_Corrèze_2_True",
+   "action": "skip"
+  },
+  {
+   "time": "2026-10-29T09:59:19.992Z",
+   "page": "1914_Côte-d'Or_2_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:59:20.519Z",
+   "page": "1914_Côte-d'Or_2_False",
+   "action": "skip"
+  },
+  {
+   "time": "2026-10-29T09:59:20.539Z",
+   "page": "1894_Oise_4_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:59:21.043Z",
+   "page": "1894_Oise_4_False",
+   "action": "skip"
+  },
+  {
+   "time": "2026-10-29T09:59:21.067Z",
+   "page": "1880_Nièvre_1_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:59:21.545Z",
+   "page": "1880_Nièvre_1_True",
+   "action": "skip"
+  },
+  {
+   "time": "2026-10-29T09:59:21.573Z",
+   "page": "1882_Alpes-Maritimes_3_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:59:22.033Z",
+   "page": "1882_Alpes-Maritimes_3_False",
+   "action": "skip"
+  },
+  {
+   "time": "2026-10-29T09:59:22.066Z",
+   "page": "1886_Seine-et-Oise_6_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:59:22.665Z",
+   "page": "1886_Seine-et-Oise_6_False",
+   "action": "skip"
+  },
+  {
+   "time": "2026-10-29T09:59:22.683Z",
+   "page": "1888_Vosges_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:59:23.138Z",
+   "page": "1888_Vosges_1_False",
+   "action": "skip"
+  },
+  {
+   "time": "2026-10-29T09:59:23.162Z",
+   "page": "1883_Hérault_1_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-10-29T09:59:23.691Z",
+   "page": "1883_Hérault_1_False",
+   "action": "skip"
+  },
+  {
+   "time": "2026-10-29T09:59:27.223Z",
+   "page": "1883_Hérault_1_False",
+   "action": "validate"
+  },
+  {
+   "time": "2026-10-29T10:02:27.621Z",
+   "page": "1883_Hérault_1_False",
+   "action": "validate"
+  }
+ ]
+}

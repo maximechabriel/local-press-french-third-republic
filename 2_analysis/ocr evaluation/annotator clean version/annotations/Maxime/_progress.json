@@ -1,0 +1,44 @@
+{
+ "sample_seed": 42,
+ "position": 0,
+ "pages": {
+  "1903_Ille-et-Vilaine_2_False": {
+   "opened_at": "2026-11-23T19:05:32.078Z"
+  },
+  "1884_Loiret_3_True": {
+   "opened_at": "2026-11-23T19:23:45.502Z"
+  }
+ },
+ "log": [
+  {
+   "time": "2026-11-23T19:05:32.078Z",
+   "page": "1903_Ille-et-Vilaine_2_False",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-23T19:23:45.502Z",
+   "page": "1884_Loiret_3_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-23T19:24:42.947Z",
+   "page": "1884_Loiret_3_True",
+   "action": "raw_output"
+  },
+  {
+   "time": "2026-11-23T19:30:42.018Z",
+   "page": "1884_Loiret_3_True",
+   "action": "open"
+  },
+  {
+   "time": "2026-11-23T19:31:08.375Z",
+   "page": "1884_Loiret_3_True",
+   "action": "raw_output"
+  },
+  {
+   "time": "2026-11-25T15:35:58.273Z",
+   "page": "1884_Loiret_3_True",
+   "action": "open"
+  }
+ ]
+}

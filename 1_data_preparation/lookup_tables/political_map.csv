@@ -1,0 +1,53 @@
+var_name,first_seen,last_seen,party_name,monarchiste,republicain,socialiste,conservateur,legitimiste,orleaniste,bonapartiste,nationaliste
+pvoixREPMOD,1871,1871,Républicains modérés,0,1,0,0,0,0,0,0
+pvoixDIV,1871,1914,Divers / Indépendants,0,0,0,0,0,0,0,0
+pvoixCONS,1871,1910,Conservateurs / Droite,0,0,0,1,0,0,0,0
+pvoixREPCONS,1876,1876,Républicains conservateurs,0,1,0,1,0,0,0,0
+pvoixRAD,1871,1906,Radicaux,0,1,0,0,0,0,0,0
+pvoixREP,1871,1906,Républicains,0,1,0,0,0,0,0,0
+pvoixLIB,1871,1910,Libéraux,0,1,0,0,0,0,0,0
+pvoixBON,1871,1898,Bonapartistes,1,0,0,1,0,0,1,0
+pvoixPLEB,1871,1871,Plébiscitaires,1,0,0,0,0,0,1,0
+pvoixMON,1871,1906,Monarchistes,1,0,0,1,0,1,0,0
+pvoixLEG,1871,1881,Légitimistes,1,0,0,1,1,0,0,0
+pvoixCLE,1871,1876,Clericaliste,0,1,0,1,0,0,0,0
+pvoixCONST,1876,1876,Constitutionnels,1,0,0,1,0,1,0,0
+pvoixCENT,1876,1881,Centre,0,1,0,0,0,0,0,0
+pvoixCED,1876,1876,Centre-droit,0,1,0,0,0,0,0,0
+pvoixSOCOUV,1881,1881,Socialistes ouvriers,0,0,1,0,0,0,0,0
+pvoixUR,1881,1881,Union républicaine,0,1,0,0,0,0,0,0
+pvoixDVG,1881,1881,Divers gauche,0,1,0,0,0,0,0,0
+pvoixREAC,1881,1906,Réactionnaires / Droite,1,0,0,1,0,0,0,0
+pvoixSOC,1885,1906,Socialistes,0,0,1,0,0,0,0,0
+pvoixRADREP,1885,1885,Radicaux républicains,0,1,0,0,0,0,0,0
+pvoixOPP,1885,1898,Opportuniste,0,1,0,0,0,0,0,0
+pvoixREPIND,1885,1885,Républicains indépendants,0,1,0,0,0,0,0,0
+pvoixRADSOC,1889,1914,Radicaux-socialistes,0,1,1,0,0,0,0,0
+pvoixRADDIV,1889,1910,Radicaux divers,0,1,0,0,0,0,0,0
+pvoixREPDIV,1889,1902,Républicains divers,0,1,0,0,0,0,0,0
+pvoixREVIS,1889,1898,Révisionnistes,0,1,0,0,0,0,0,0
+pvoixBOUL,1889,1893,Boulangistes,0,1,0,0,0,0,0,1
+pvoixSOCREV,1893,1898,Socialistes révisionnistes,0,1,1,0,0,0,0,0
+pvoixREPLIB,1893,1906,Républicains libéraux,0,1,0,0,0,0,0,0
+pvoixRALLIE,1893,1902,Ralliés catholiques,0,1,0,0,0,0,0,0
+pvoixANT,1898,1898,,0,0,0,0,0,0,0,0
+pvoixSOCGUES,1902,1902,Socialistes guesdistes,0,0,1,0,0,0,0,0
+pvoixRADDIS,1902,1902,Radicaux dissidents,0,1,0,0,0,0,0,0
+pvoixREPMIN,1902,1902,Républicains minoritaires,0,1,0,0,0,0,0,0
+pvoixNATI,1902,1906,Nationalistes,0,1,0,0,0,0,0,1
+pvoixPLEBI,1902,1906,Plébiscitaires,1,0,0,1,0,0,1,0
+pvoixSOCUNI,1906,1906,Socialistes unifiés,0,0,1,0,0,0,0,0
+pvoixREPPROG,1906,1906,Républicains progressistes,0,1,0,0,0,0,0,0
+pvoixPROG,1906,1910,Progressistes,0,1,0,0,0,0,0,0
+pvoixSFIO,1910,1914,SFIO (Section française de l’Internationale ouvrière),0,1,1,0,0,0,0,0
+pvoixSOCIND,1910,1910,Socialistes indépendants,0,0,1,0,0,0,0,0
+pvoixRADIND,1910,1914,Radicaux indépendants,0,1,0,0,0,0,0,0
+pvoixRADARD,1910,1910,Radicaux (Alliance Républicaine Démocratique),0,1,0,0,0,0,0,0
+pvoixARD,1910,1910,Alliance républicaine démocratique,0,1,0,0,0,0,0,0
+pvoixFRARD,1910,1910,Fédération républicaine (Alliance Républicaine Démocratique),0,1,0,0,0,0,0,0
+pvoixFR,1910,1910,Fédération républicaine,0,1,0,0,0,0,0,0
+pvoixFRLIB,1910,1910,Fédération républicaine libérale,0,1,0,0,0,0,0,0
+pvoixREPSOC,1914,1914,Républicains socialistes,0,1,1,0,0,0,0,0
+pvoixADPRD,1914,1914,Alliance démocratique / Parti radical démocratique,0,1,0,0,0,0,0,0
+pvoixFRPR,1914,1914,Fédération républicaine progressiste,0,1,0,0,0,0,0,0
+pvoixALP,1914,1914,Alliance libérale populaire,0,1,0,0,0,0,0,0

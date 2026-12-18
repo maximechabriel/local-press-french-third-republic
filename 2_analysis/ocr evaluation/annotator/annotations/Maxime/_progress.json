@@ -1,0 +1,16 @@
+{
+ "sample_seed": 42,
+ "position": 0,
+ "pages": {
+  "1901_Maine-et-Loire_5_False": {
+   "opened_at": "2026-11-25T16:45:51.192Z"
+  }
+ },
+ "log": [
+  {
+   "time": "2026-11-25T16:45:51.192Z",
+   "page": "1901_Maine-et-Loire_5_False",
+   "action": "open"
+  }
+ ]
+}

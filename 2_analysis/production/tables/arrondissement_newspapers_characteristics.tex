@@ -1,0 +1,53 @@
+\begin{table}[!htbp]\centering
+\def\sym#1{\ifmmode^{#1}\else\(^{#1}\)\fi}
+\caption{Number of Newspapers and Socio-demographic Characteristics, at the Arrondissement-Level}
+\small
+\begin{threeparttable}
+\begin{tabular}{l*{6}{c}}
+\hline\hline
+ & \multicolumn{6}{c}{Newspapers (count)} \\
+ & \multicolumn{5}{c}{Pooled Cross-Section} & Panel \\
+\cline{2-6} \cline{7-7}
+ & (1) & (2) & (3) & (4) & (5) & (6) \\
+\hline
+Population (log) & 1.345\sym{***} & 1.083\sym{***} & 0.917\sym{***} & 0.917\sym{***} & 0.927\sym{***} & 0.257\sym{*} \\
+ & (0.079) & (0.071) & (0.064) & (0.062) & (0.058) & (0.153) \\
+[0.5em]
+Share of Literate &  & 0.483\sym{***} & 0.449\sym{***} & 0.449\sym{***} & 0.459\sym{***} & 0.071 \\
+ &  & (0.027) & (0.027) & (0.027) & (0.027) & (0.046) \\
+[0.5em]
+Share of Foreigners &  & 0.111\sym{**} & 0.105\sym{**} & 0.105\sym{**} & 0.097\sym{**} & -0.013 \\
+ &  & (0.050) & (0.043) & (0.043) & (0.043) & (0.023) \\
+[0.5em]
+Share living in a Village &  &  & -0.217\sym{***} & -0.217\sym{***} & -0.148\sym{***} & -0.185\sym{*} \\
+ &  &  & (0.042) & (0.043) & (0.045) & (0.095) \\
+[0.5em]
+Share living in a Town &  &  & -0.103\sym{***} & -0.103\sym{***} & -0.060\sym{*} & 0.027 \\
+ &  &  & (0.034) & (0.035) & (0.033) & (0.044) \\
+[0.5em]
+Share living in a Suburb &  &  & -0.177\sym{***} & -0.177\sym{***} & -0.131\sym{**} & 0.075 \\
+ &  &  & (0.052) & (0.052) & (0.051) & (0.125) \\
+[0.5em]
+Income per Capita &  &  &  & -0.001 & 0.068 & 0.098\sym{*} \\
+ &  &  &  & (0.032) & (0.044) & (0.058) \\
+[0.5em]
+Distance to Paris (log) &  &  &  &  & 0.199\sym{***} &  \\
+ &  &  &  &  & (0.072) &  \\
+\hline
+Mean outcome & 10.542 & 10.542 & 10.542 & 10.542 & 10.542 & 10.542 \\
+\hline
+Year FE &  &  &  &  &  & \ding{51} \\
+Arrondissement FE &  &  &  &  &  & \ding{51} \\
+\hline
+Observations & 11,396 & 11,396 & 11,396 & 11,396 & 11,396 & 11,396 \\
+Pseudo R2 & 0.455 & 0.585 & 0.602 & 0.602 & 0.606 & 0.731 \\
+Within pseudo R2 &  &  &  &  &  & 0.003 \\
+\hline\hline
+\end{tabular}
+\begin{tablenotes}
+\tiny
+\item \textit{Notes:} Pseudo Maximum Likelihood Estimator (PPML) regressions. The dependent variable is the number of newspapers of the \textit{PLA} database in the \textit{arrondissement} and year (1871--1914, 259 \textit{arrondissements}); newspapers listed in several municipalities are split across them, so that each newspaper counts once. All variables are expressed as z-scores, except population and distance to Paris, which are log-transformed. The reference category for the territory bins is the share of individuals living in a metropole (\textit{Village} = communes belonging to agglomerations with fewer than 2,000 inhabitants, \textit{Town} = communes belonging to agglomerations between 2,000 and 100,000 inhabitants, \textit{Suburb} = secondary communes of agglomerations with more than 100,000 inhabitants, \textit{Metropole} = main communes of agglomerations with more than 100,000 inhabitants.) The \textit{Income per Capita} variable is defined as the average per capita income of the arrondissement, expressed as a ratio of the average per capita income of metropolitan France. \textit{Distance to Paris} is the log of the distance (km) between the centroid of the arrondissement and Paris; being time-invariant, it is absorbed by the arrondissement fixed effects in the panel specification. Standard errors are reported in parentheses and are clustered at the arrondissement level. \sym{*} \(p<0.10\), \sym{**} \(p<0.05\), \sym{***} \(p<0.01\).
+\end{tablenotes}
+\end{threeparttable}
+\label{tab:arrondissement-characteristics}
+\end{table}

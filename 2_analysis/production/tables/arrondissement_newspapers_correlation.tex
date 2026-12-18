@@ -1,0 +1,22 @@
+\begin{table}[!htbp]\centering
+\def\sym#1{\ifmmode^{#1}\else\(^{#1}\)\fi}
+\caption{Correlation Coefficients between Newspaper Density (per 10,000 inhabitants) over the Period}
+\small
+\begin{threeparttable}
+\begin{tabular}{l*{4}{c}}
+\hline\hline
+ & 1871 & 1885 & 1900 & 1914 \\
+\hline
+1871 & 1 &  &  &  \\
+1885 & 0.775\sym{***} & 1 &  &  \\
+1900 & 0.716\sym{***} & 0.832\sym{***} & 1 &  \\
+1914 & 0.670\sym{***} & 0.751\sym{***} & 0.868\sym{***} & 1 \\
+\hline\hline
+\end{tabular}
+\begin{tablenotes}
+\footnotesize
+\item \textit{Notes:} This table shows the correlation coefficients between the measures of newspaper density (per 10,000 inhabitants) over the period, across the 259 \textit{arrondissements}. Newspapers listed in several municipalities are split across them, so that each newspaper counts once. Figures are computed using the \textit{PLA} database and 2014 INSEE administrative boundaries. \sym{*} \(p<0.10\), \sym{**} \(p<0.05\), \sym{***} \(p<0.01\).
+\end{tablenotes}
+\end{threeparttable}
+\label{tab:corr-arr}
+\end{table}

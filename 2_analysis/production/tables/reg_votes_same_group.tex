@@ -1,0 +1,35 @@
+\begin{table}[!htbp]\centering
+\def\sym#1{\ifmmode^{#1}\else\(^{#1}\)\fi}
+\caption{Newspaper Share and Vote Share of the Same Political Group}
+\small
+\begin{threeparttable}
+\begin{tabular}{l*{3}{c}}
+\hline\hline
+ & \multicolumn{3}{c}{Vote share of the family (\%)} \\
+\cline{2-4}
+ & (1) & (2) & (3) \\
+\hline
+News. (\%) same family & 0.339\sym{***} & 0.189\sym{***} & 0.049\sym{**} \\
+ & (0.027) & (0.029) & (0.021) \\
+[0.5em]
+News. Count (log) & 0.885\sym{***} & 0.245 & -0.654 \\
+ & (0.233) & (0.232) & (0.465) \\
+\hline
+Mean outcome & 37.1 & 37.1 & 37.1 \\
+\hline
+Family FE & \ding{51} &  &  \\
+Family $\times$ Year FE &  & \ding{51} & \ding{51} \\
+Family $\times$ \textit{Arrondissement} FE &  &  & \ding{51} \\
+\hline
+Observations & 6,228 & 6,228 & 6,222 \\
+R2 & 0.621 & 0.717 & 0.852 \\
+Within R2 & 0.082 & 0.031 & 0.002 \\
+\hline\hline
+\end{tabular}
+\begin{tablenotes}
+\tiny
+\item \textit{Notes:} Observations are at the \textit{arrondissement} $\times$ legislative election $\times$ political family level, for the Republican, Conservative and Socialist families. The sample is the one of Table \ref{tab:votes_newspapers}. The outcome is the vote share of the family at the election; the main regressor is the share of political newspapers of the same family in the \textit{FND} in the election year (1913 for the 1914 election). Newspapers with several orientations are split equally across them. Conservative newspapers include Monarchist ones. Standard errors are reported in parentheses and are clustered at the \textit{arrondissement} level. Source: \textit{FND}. \sym{*} \(p<0.10\), \sym{**} \(p<0.05\), \sym{***} \(p<0.01\).
+\end{tablenotes}
+\end{threeparttable}
+\label{tab:same_same}
+\end{table}

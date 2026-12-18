@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Annuaire annotator — cleaned data</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="bar">
+  <div class="brand">Annuaire annotator <span class="badge">cleaned data</span></div>
+  <div id="meta" class="meta"></div>
+  <div class="spacer"></div>
+  <div id="progress" class="progress"></div>
+  <button id="who" class="ghost" title="Change annotator"></button>
+  <button id="helpBtn" class="ghost icon" title="Help & shortcuts">?</button>
+</header>
+
+<main id="main">
+  <section id="viewer">
+    <div id="stage"><img id="page" alt="" draggable="false"></div>
+    <div class="zoom">
+      <button id="zoomOut" title="Zoom out (-)">−</button>
+      <span id="zoomLvl">100%</span>
+      <button id="zoomIn" title="Zoom in (+)">+</button>
+      <button id="fitW" title="Fit width (W)">Width</button>
+      <button id="fitP" title="Fit page (F)">Page</button>
+    </div>
+  </section>
+
+  <div id="divider" title="Drag to resize"></div>
+
+  <section id="editor">
+    <div class="tools">
+      <div class="colwrap">
+        <button id="colsBtn" class="ghost" title="Choose which variables to show (all are always saved)">Columns ▾</button>
+        <div id="colPanel" class="colpanel hidden"></div>
+      </div>
+      <button id="addRow" title="Add an empty row at the end">+ Row</button>
+      <span class="viewsw" title="Switch between the cleaned table you annotate and the raw LLM output (R)">
+        <button id="viewClean" class="seg on">Clean</button><button id="viewRaw" class="seg">Raw</button>
+      </span>
+      <button id="revert" class="ghost" title="Discard edits on this page and reload the cleaned data">Reset page</button>
+      <span id="dirty" class="muted"></span>
+      <input id="comment" type="text" placeholder="Page comment (optional)…">
+      <div class="spacer"></div>
+      <button id="prev" class="ghost" title="Previous page (Alt+←)">← Previous</button>
+      <button id="skip" title="Skip this page (Alt+→)">Skip</button>
+      <button id="validate" class="primary" title="Validate this page (Ctrl+Enter)">Validate ✓</button>
+    </div>
+    <div id="tableWrap"><table id="grid"><thead></thead><tbody></tbody></table></div>
+    <div id="rawWrap" class="hidden">
+      <p class="rawnote muted">What the LLM read off this page, before cleaning
+        (<code>annuaire_raw.csv</code> + <code>annuaire_raw_failed.csv</code>)<span id="rawPage"></span>.
+        Reference only: nothing here is annotated or saved. Rows tagged <span class="tag failed">failed</span>
+        come from <code>annuaire_raw_failed.csv</code>, where the LLM's CSV line could not be parsed
+        cleanly and was repaired heuristically.</p>
+      <table id="rawGrid"><thead></thead><tbody></tbody></table>
+    </div>
+  </section>
+</main>
+
+<div id="done" class="overlay hidden">
+  <div class="card">
+    <h2>End of the sample</h2>
+    <p id="doneText"></p>
+    <div class="row">
+      <button id="doneBack" class="ghost">← Back to last page</button>
+      <button id="doneSkipped" class="primary">Review skipped / unfinished pages</button>
+    </div>
+  </div>
+</div>
+
+<div id="login" class="overlay hidden">
+  <form class="card" id="loginForm">
+    <h2>Who is annotating?</h2>
+    <p class="muted">Your annotations are saved in <code>annotations/&lt;your name&gt;/</code>.</p>
+    <input id="nameInput" type="text" maxlength="40" placeholder="Your name" autocomplete="off" required>
+    <div class="row"><button class="primary" type="submit">Start</button></div>
+  </form>
+</div>
+
+<div id="help" class="overlay hidden">
+  <div class="card">
+    <h2>How it works</h2>
+    <ul>
+      <li>Correct the table so it matches the page image. Click any cell to edit it. Edited cells are highlighted.</li>
+      <li>Nothing is saved until you click <b>Validate</b>: it writes the table to <code>annotations/&lt;name&gt;/&lt;page&gt;.csv</code> (with or without edits). The cleaned dataset is never modified.</li>
+      <li><b>Skip</b>, <b>Previous</b> or closing the tab discards edits that were not validated (you are asked first).</li>
+      <li><b>Columns ▾</b> chooses which variables are shown, by group: <b>Raw</b> (read off the page), <b>Cleaned</b> (rewritten by the cleaning script: clean_titre, ville, prices, periodnum), <b>Codings</b> (the TRUE/FALSE political and speciality variables) and <b>Derived</b> (ids and geography). All variables are saved whatever is shown.</li>
+      <li>The table you annotate is the cleaned dataset (<code>data/2_temp_data/annuaire_clean.csv</code>).</li>
+      <li>TRUE/FALSE cells are edited by clicking them: TRUE → FALSE → empty.</li>
+      <li><b>Clean | Raw</b> switches the table between the cleaned data you annotate and what the LLM originally read off this page. The raw view is a reading aid only — those rows are never annotated or saved, and editing is disabled while it is shown.</li>
+    </ul>
+    <h3>Shortcuts</h3>
+    <table class="keys">
+      <tr><td><kbd>Ctrl</kbd>+<kbd>Enter</kbd></td><td>Validate</td></tr>
+      <tr><td><kbd>Alt</kbd>+<kbd>→</kbd></td><td>Skip</td></tr>
+      <tr><td><kbd>Alt</kbd>+<kbd>←</kbd></td><td>Previous page</td></tr>
+      <tr><td>Mouse wheel / drag</td><td>Zoom / pan the image</td></tr>
+      <tr><td><kbd>+</kbd> <kbd>−</kbd> <kbd>W</kbd> <kbd>F</kbd></td><td>Zoom in / out / fit width / fit page (outside the table)</td></tr>
+      <tr><td><kbd>Tab</kbd>, <kbd>Enter</kbd></td><td>Next cell / cell below</td></tr>
+      <tr><td><kbd>R</kbd></td><td>Switch between the clean and raw view (outside the table)</td></tr>
+    </table>
+    <div class="row"><button id="helpClose" class="primary">Close</button></div>
+  </div>
+</div>
+
+<div id="toast" class="toast"></div>
+
+<script src="manifest.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

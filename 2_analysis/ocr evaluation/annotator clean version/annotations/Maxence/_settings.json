@@ -1,0 +1,28 @@
+{
+ "sig": "49:clean_row,file_row_id,file,ville_annuaire,titre,periodicite,prix_abonnement1,prix_abonnement2,prix_numero,orientation_pol,specialite,redacteur,directeur,gerant,imprimeur,agence_pub,prix_ann,prix_recl,tirage,fondation,description,year,Page,file_page_number,year_annuaire,dep_num,annuaire_id_yn,ville,com,arrondissement,clean_titre,temp_id,annuaire_id,periodnum,agriculture_spe,bonapartist_pol,centrist_pol,conservative_pol,culture_spe,economic_spe,legitimist_pol,monarchist_pol,nationalist_pol,orleanist_pol,religious_spe,republican_pol,socialist_pol,worker_spe,political",
+ "columns": [
+  "file_row_id",
+  "year",
+  "ville_annuaire",
+  "titre",
+  "clean_titre",
+  "ville",
+  "periodnum",
+  "orientation_pol",
+  "periodicite",
+  "specialite",
+  "gerant",
+  "directeur",
+  "redacteur",
+  "imprimeur",
+  "agence_pub",
+  "prix_abonnement1",
+  "prix_numero",
+  "tirage",
+  "prix_abonnement2",
+  "prix_recl",
+  "prix_ann",
+  "fondation",
+  "description"
+ ]
+}
