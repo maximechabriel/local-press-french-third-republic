@@ -2,7 +2,7 @@
 
 Maxence Castiello, Maxime Chabriel
 
-The data paper of this project can be found [here](https://maximechabriel.github.io/local-press-french-third-republic/CASTIELLO_CHABRIEL_2026.pdf) and its online appendix [here](https://maximechabriel.github.io/local-press-french-third-republic/online_appendix.html).
+The data paper (draft) of this project can be found [here](https://maximechabriel.github.io/local-press-french-third-republic/CASTIELLO_CHABRIEL_2026.pdf) and its online appendix [here](https://maximechabriel.github.io/local-press-french-third-republic/online_appendix.html).
 
 We do not have a DOI yet, but please make sure to reference our work with a link to this project if you use any of our data. ❤️
 
