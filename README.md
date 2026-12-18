@@ -2,7 +2,7 @@
 
 Maxence Castiello, Maxime Chabriel
 
-The Online Appendix of the paper can be found [here](https://maximechabriel.github.io/local-press-french-third-republic/online_appendix.html).
+The data paper of this project can be found [here](https://maximechabriel.github.io/local-press-french-third-republic/CASTIELLO_CHABRIEL_2026.pdf) and its online appendix [here](https://maximechabriel.github.io/local-press-french-third-republic/online_appendix.html).
 
 Despite the central role of local newspapers in French society and politics during the Third Republic, systematic data on the press of this period have been lacking. We construct two complementary panel datasets of French local newspapers for 1871–1914, together with a crosswalk linking them, drawing on (i) an online inventory of publications and (ii) annual press directories. The datasets cover about 19,000 titles geolocated at the municipality level, recording detailed information such as founding date, frequency, political leaning, circulation, prices and key personnel. These datasets open new avenues for research into the geography, institutional structure, and political economy of the French press at a fine geographic scale. We present some insights into the potential applications underlying these datasets, documenting the temporal dynamics and spatial disparities of the newspaper market and studying the relationship between local newspaper supply and electoral results.
 
